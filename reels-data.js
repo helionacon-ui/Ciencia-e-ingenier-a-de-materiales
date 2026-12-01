@@ -16,6 +16,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de introducción a la ciencia e ingeniería de materiales. Objetivo: Clasificar los materiales en sus familias, relacionar estructura-propiedades-procesado-comportamiento y comparar densidades, rigideces y temperaturas de servicio. La ciencia de materiales estudia la relación estructura → propiedades → procesado → comportamiento en servicio : cambiar la microestructura (tamaño de grano, fases, defectos) cambia las propiedades sin cambiar la composición."
 },
 {
+"t": "img",
+"src": "reels-img/t1-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En el mapa de Ashby las líneas guía con pendiente constante permiten comparar índices como E/ρ para diseñar piezas ligeras y rígidas.",
+"say": "Mira esta figura del tema. En el mapa de Ashby las líneas guía con pendiente constante permiten comparar índices como E/ρ para diseñar piezas ligeras y rígidas."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -55,15 +63,28 @@ window.REELS = [
 "say": "Vamos con las cuatro familias y qué las hace distintas. Los materiales se agrupan según su enlace : metales (enlace metálico: buenos conductores, dúctiles, tenaces), cerámicos (iónico/covalente: duros, frágiles, aislantes, resistentes al calor), polímeros (cadenas covalentes con enlaces débiles entre ellas: ligeros, aislantes, blandos, se ablandan con el calor) y compuestos (combinan dos de los anteriores para sumar sus ventajas, p. ej. fibra de vidrio en resina). Casi toda propiedad (conductividad, fragilidad, punto de fusión) se explica con un solo hecho: cómo están unidos los átomos."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t1-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La naturaleza del enlace explica por qué los metales conducen y se deforman, y por qué los cerámicos son duros pero frágiles.",
+"say": "Mira esta figura del tema. La naturaleza del enlace explica por qué los metales conducen y se deforman, y por qué los cerámicos son duros pero frágiles."
+},
+{
+"t": "mapa",
+"head": "Las cuatro familias y qué las…",
 "items": [
-"Los materiales se agrupan según su enlace : metales (enlace metálico: buenos conductores…",
-"Casi toda propiedad (conductividad, fragilidad, punto de fusión) se explica con un solo hecho…"
+"Los materiales se agrupan según su enlace : metales (enlace metálico: buenos…",
+"Casi toda propiedad (conductividad, fragilidad, punto de fusión) se explica con…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: los materiales se agrupan según su enlace : metales (enlace metálico: buenos conductores, dúctiles, tenaces), cerámicos (iónico/covalente: duros, frágiles, aislantes, resistentes al calor), polímeros (cadenas covalentes con enlaces débiles entre ellas: ligeros, aislantes, blandos, se ablandan con el calor) y compuestos (combinan dos de los anteriores para sumar sus ventajas, p. ej. fibra de vidrio en resina). La segunda: casi toda propiedad (conductividad, fragilidad, punto de fusión) se explica con un solo hecho: cómo están unidos los átomos."
+"say": "La primera idea es esta: los materiales se agrupan según su enlace : metales (enlace metálico: buenos conductores, dúctiles, tenaces), cerámicos (iónico/covalente: duros, frágiles, aislantes, resistentes al calor), polímeros (cadenas covalentes con enlaces débiles entre ellas: ligeros, aislantes, blandos, se ablandan con el calor) y compuestos (combinan dos de los anteriores para sumar sus ventajas, p. ej. fibra de vidrio en resina). La segunda: casi toda propiedad (conductividad, fragilidad, punto de fusión) se explica con un solo hecho: cómo están unidos los átomos.",
+"_head": "En pocas ideas",
+"_items": [
+"Los materiales se agrupan según su enlace : metales (enlace metálico: buenos conductores…",
+"Casi toda propiedad (conductividad, fragilidad, punto de fusión) se explica con un solo hecho…"
+]
 },
 {
 "t": "end",
@@ -92,16 +113,22 @@ window.REELS = [
 "say": "Vamos con propiedades y cómo se elige un material. Elegir material es un compromiso entre propiedades (mecánicas, térmicas, eléctricas…), procesado (¿se puede fundir, soldar, mecanizar?), coste y medio ambiente. Un recurso útil son las propiedades específicas, divididas por la densidad, por ejemplo la resistencia específica σ_{y}/ρ: si la pieza debe ser ligera (aviación), manda esa cifra y no la resistencia a secas."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Propiedades y cómo se elige un…",
 "items": [
-"Elegir material es un compromiso entre propiedades (mecánicas, térmicas, eléctricas…)…",
-"Un recurso útil son las propiedades específicas , divididas por la densidad, por ejemplo la…",
-"Estructura → procesado → propiedades → comportamiento en servicio: es el «tetraedro» de la…"
+"Elegir material es un compromiso entre propiedades (mecánicas, térmicas…",
+"Un recurso útil son las propiedades específicas , divididas por la densidad…",
+"Estructura → procesado → propiedades → comportamiento en servicio: es el…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: elegir material es un compromiso entre propiedades (mecánicas, térmicas, eléctricas…), procesado (¿se puede fundir, soldar, mecanizar?), coste y medio ambiente. La segunda: un recurso útil son las propiedades específicas, divididas por la densidad, por ejemplo la resistencia específica σ_{y}/ρ: si la pieza debe ser ligera (aviación), manda esa cifra y no la resistencia a secas. Y la tercera: estructura → procesado → propiedades → comportamiento en servicio: es el «tetraedro» de la ciencia de materiales."
+"say": "La primera idea es esta: elegir material es un compromiso entre propiedades (mecánicas, térmicas, eléctricas…), procesado (¿se puede fundir, soldar, mecanizar?), coste y medio ambiente. La segunda: un recurso útil son las propiedades específicas, divididas por la densidad, por ejemplo la resistencia específica σ_{y}/ρ: si la pieza debe ser ligera (aviación), manda esa cifra y no la resistencia a secas. Y la tercera: estructura → procesado → propiedades → comportamiento en servicio: es el «tetraedro» de la ciencia de materiales.",
+"_head": "En pocas ideas",
+"_items": [
+"Elegir material es un compromiso entre propiedades (mecánicas, térmicas, eléctricas…)…",
+"Un recurso útil son las propiedades específicas , divididas por la densidad, por ejemplo la…",
+"Estructura → procesado → propiedades → comportamiento en servicio: es el «tetraedro» de la…"
+]
 },
 {
 "t": "end",
@@ -129,6 +156,14 @@ window.REELS = [
 "d": 6,
 "cap": "El mismo acero puede ser blando o duro según el tratamiento térmico: la composición es la misma, la estructura no.",
 "say": "Vamos con la idea central: estructura → propiedades → procesado. Las propiedades de un material no dependen solo de de qué está hecho, sino de cómo están ordenados sus átomos y de lo que se le ha hecho (procesado). El mismo acero puede ser blando o duro según el tratamiento térmico: la composición es la misma, la estructura no."
+},
+{
+"t": "img",
+"src": "reels-img/t1-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
 },
 {
 "t": "steps",
@@ -266,16 +301,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Cuestiones 6 y 7 del tema 1) Ordenar de mayor a menor densidad: Al puro, aleación Al-Cu, aleación de Mg, PE de baja densidad, policarbonato, acero al carbono, aleación Cu-Ni. Y ordenar por temperatura máxima de servicio. ✓ Ver solución paso a paso Densidad : Cu-Ni (≈8,9) > acero al C (7,85) > Al-Cu (2,8) > Al puro (2,70) > Mg (1,74) > policarbonato (1,20) > PE-BD (0,92)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Cuestiones 6 y 7 del tema 1) Ordenar de mayor a menor densidad: Al puro, aleación…",
-"Y ordenar por temperatura máxima de servicio. ✓ Ver solución paso a paso Densidad : Cu-Ni…",
+"Enunciado (Cuestiones 6 y 7 del tema 1) Ordenar de mayor a menor densidad: Al…",
+"Y ordenar por temperatura máxima de servicio. ✓ Ver solución paso a paso…",
 "Regla: metales pesados > ligeros > polímeros."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Cuestiones 6 y 7 del tema 1) Ordenar de mayor a menor densidad: Al puro, aleación Al-Cu, aleación de Mg, PE de baja densidad, policarbonato, acero al carbono, aleación Cu-Ni. La segunda: Y ordenar por temperatura máxima de servicio. ✓ Ver solución paso a paso Densidad : Cu-Ni (≈8,9) > acero al C (7,85) > Al-Cu (2,8) > Al puro (2,70) > Mg (1,74) > policarbonato (1,20) > PE-BD (0,92). Y la tercera: regla: metales pesados > ligeros > polímeros."
+"say": "La primera idea es esta: enunciado (Cuestiones 6 y 7 del tema 1) Ordenar de mayor a menor densidad: Al puro, aleación Al-Cu, aleación de Mg, PE de baja densidad, policarbonato, acero al carbono, aleación Cu-Ni. La segunda: Y ordenar por temperatura máxima de servicio. ✓ Ver solución paso a paso Densidad : Cu-Ni (≈8,9) > acero al C (7,85) > Al-Cu (2,8) > Al puro (2,70) > Mg (1,74) > policarbonato (1,20) > PE-BD (0,92). Y la tercera: regla: metales pesados > ligeros > polímeros.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Cuestiones 6 y 7 del tema 1) Ordenar de mayor a menor densidad: Al puro, aleación…",
+"Y ordenar por temperatura máxima de servicio. ✓ Ver solución paso a paso Densidad : Cu-Ni…",
+"Regla: metales pesados > ligeros > polímeros."
+]
 },
 {
 "t": "end",
@@ -344,16 +385,30 @@ window.REELS = [
 "say": "Vamos con celdas unidad y cuántos átomos hay dentro. Un cristal es la repetición periódica de una celda unidad. Las tres de los metales: BCC (cúbica centrada en el cuerpo, 2 átomos por celda, contacto en la diagonal del cubo: a=4R/√3), FCC (cúbica centrada en las caras, 4 átomos, contacto en la diagonal de cara: a=4R/√2) y HCP (hexagonal compacta, 6 átomos)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t2-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "FCC y HC son compactos (74 %); BCC deja más huecos. Por eso los metales FCC suelen ser más dúctiles.",
+"say": "Mira esta figura del tema. FCC y HC son compactos (74 %); BCC deja más huecos. Por eso los metales FCC suelen ser más dúctiles."
+},
+{
+"t": "mapa",
+"head": "Celdas unidad y cuántos átomos…",
 "items": [
 "Un cristal es la repetición periódica de una celda unidad.",
-"Las tres de los metales: BCC (cúbica centrada en el cuerpo, 2 átomos por celda, contacto en la…",
-"Para contar átomos en una celda: cada vértice aporta 1/8, cada cara 1/2 y el centro 1."
+"Las tres de los metales: BCC (cúbica centrada en el cuerpo, 2 átomos por celda…",
+"Para contar átomos en una celda: cada vértice aporta 1/8, cada cara 1/2 y el…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un cristal es la repetición periódica de una celda unidad. La segunda: las tres de los metales: BCC (cúbica centrada en el cuerpo, 2 átomos por celda, contacto en la diagonal del cubo: a=4R/√3), FCC (cúbica centrada en las caras, 4 átomos, contacto en la diagonal de cara: a=4R/√2) y HCP (hexagonal compacta, 6 átomos). Y la tercera: para contar átomos en una celda: cada vértice aporta 1/8, cada cara 1/2 y el centro 1."
+"say": "La primera idea es esta: un cristal es la repetición periódica de una celda unidad. La segunda: las tres de los metales: BCC (cúbica centrada en el cuerpo, 2 átomos por celda, contacto en la diagonal del cubo: a=4R/√3), FCC (cúbica centrada en las caras, 4 átomos, contacto en la diagonal de cara: a=4R/√2) y HCP (hexagonal compacta, 6 átomos). Y la tercera: para contar átomos en una celda: cada vértice aporta 1/8, cada cara 1/2 y el centro 1.",
+"_head": "En pocas ideas",
+"_items": [
+"Un cristal es la repetición periódica de una celda unidad.",
+"Las tres de los metales: BCC (cúbica centrada en el cuerpo, 2 átomos por celda, contacto en la…",
+"Para contar átomos en una celda: cada vértice aporta 1/8, cada cara 1/2 y el centro 1."
+]
 },
 {
 "t": "end",
@@ -383,16 +438,30 @@ window.REELS = [
 "say": "Vamos con densidad teórica, planos y direcciones. Con la celda se calcula la densidad: ρ=nA/(V_{c}N_{A}) (con A la masa atómica en g/mol, V_{c}=a^{3} en cm³). Para describir un plano se usan los índices de Miller : (1) halla dónde corta a los ejes (en múltiplos de a), (2) toma los inversos, (3) multiplica hasta tener enteros y (4) escribe (hkl)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t2-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Densidad teórica, planos y…",
 "items": [
-"Con la celda se calcula la densidad: ρ=nA/(V_{c}N_{A}) (con A la masa atómica en g/mol…",
-"Para describir un plano se usan los índices de Miller : (1) halla dónde corta a los ejes (en…",
+"Con la celda se calcula la densidad: ρ=nA/(V_{c}N_{A}) (con A la masa atómica…",
+"Para describir un plano se usan los índices de Miller : (1) halla dónde corta a…",
 "Un plano paralelo a un eje lo corta en el infinito: su índice es 0."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: con la celda se calcula la densidad: ρ=nA/(V_{c}N_{A}) (con A la masa atómica en g/mol, V_{c}=a^{3} en cm³). La segunda: para describir un plano se usan los índices de Miller : (1) halla dónde corta a los ejes (en múltiplos de a), (2) toma los inversos, (3) multiplica hasta tener enteros y (4) escribe (hkl). Y la tercera: un plano paralelo a un eje lo corta en el infinito: su índice es 0."
+"say": "La primera idea es esta: con la celda se calcula la densidad: ρ=nA/(V_{c}N_{A}) (con A la masa atómica en g/mol, V_{c}=a^{3} en cm³). La segunda: para describir un plano se usan los índices de Miller : (1) halla dónde corta a los ejes (en múltiplos de a), (2) toma los inversos, (3) multiplica hasta tener enteros y (4) escribe (hkl). Y la tercera: un plano paralelo a un eje lo corta en el infinito: su índice es 0.",
+"_head": "En pocas ideas",
+"_items": [
+"Con la celda se calcula la densidad: ρ=nA/(V_{c}N_{A}) (con A la masa atómica en g/mol…",
+"Para describir un plano se usan los índices de Miller : (1) halla dónde corta a los ejes (en…",
+"Un plano paralelo a un eje lo corta en el infinito: su índice es 0."
+]
 },
 {
 "t": "end",
@@ -479,6 +548,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con direcciones y planos: los índices de Miller."
+},
+{
+"t": "img",
+"src": "reels-img/t2-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Tomar los cortes con los ejes, invertirlos y quitar denominadores. Un plano paralelo a un eje tiene índice 0 en esa dirección.",
+"say": "Mira esta figura del tema. Tomar los cortes con los ejes, invertirlos y quitar denominadores. Un plano paralelo a un eje tiene índice 0 en esa dirección."
 },
 {
 "t": "steps",
@@ -582,16 +659,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Problemas 11 y 12 del tema 2) a) Calcular el cambio teórico de volumen por átomo en la transformación Fe-α → Fe-γ a 910 °C a partir de los parámetros de red (a_{α}=0,291 nm, a_{γ}=0,3647 nm). b) Calcular el radio del iridio sabiendo que es FCC, con ρ = 22,4 g/cm³ y A = 192,2 g/mol. ✓ Ver solución paso a paso a) Volumen por átomo: Fe-α (BCC, n = 2): (0,291^{3})/2=0,01232 nm³. Fe-γ (FCC, n = 4): (0,3647^{3})/4=0,01213 nm³."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Problemas 11 y 12 del tema 2) a) Calcular el cambio teórico de volumen por átomo en…",
+"Enunciado (Problemas 11 y 12 del tema 2) a) Calcular el cambio teórico de…",
 "Fe-γ (FCC, n = 4): (0,3647^{3})/4=0,01213 nm³.",
-"(Δ V)/V=(0,01213-0,01232)/0,01232=-1,54 %: se contrae al calentar, porque la FCC empaqueta…"
+"(Δ V)/V=(0,01213-0,01232)/0,01232=-1,54 %: se contrae al calentar, porque la…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Problemas 11 y 12 del tema 2) a) Calcular el cambio teórico de volumen por átomo en la transformación Fe-α → Fe-γ a 910 °C a partir de los parámetros de red (a_{α}=0,291 nm, a_{γ}=0,3647 nm). b) Calcular el radio del iridio sabiendo que es FCC, con ρ = 22,4 g/cm³ y A = 192,2 g/mol. ✓ Ver solución paso a paso a) Volumen por átomo: Fe-α (BCC, n = 2): (0,291^{3})/2=0,01232 nm³. La segunda: fe-γ (FCC, n = 4): (0,3647^{3})/4=0,01213 nm³. Y la tercera: (Δ V)/V=(0,01213-0,01232)/0,01232=-1,54 %: se contrae al calentar, porque la FCC empaqueta mejor (0,74 frente a 0,68)."
+"say": "La primera idea es esta: enunciado (Problemas 11 y 12 del tema 2) a) Calcular el cambio teórico de volumen por átomo en la transformación Fe-α → Fe-γ a 910 °C a partir de los parámetros de red (a_{α}=0,291 nm, a_{γ}=0,3647 nm). b) Calcular el radio del iridio sabiendo que es FCC, con ρ = 22,4 g/cm³ y A = 192,2 g/mol. ✓ Ver solución paso a paso a) Volumen por átomo: Fe-α (BCC, n = 2): (0,291^{3})/2=0,01232 nm³. La segunda: fe-γ (FCC, n = 4): (0,3647^{3})/4=0,01213 nm³. Y la tercera: (Δ V)/V=(0,01213-0,01232)/0,01232=-1,54 %: se contrae al calentar, porque la FCC empaqueta mejor (0,74 frente a 0,68).",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Problemas 11 y 12 del tema 2) a) Calcular el cambio teórico de volumen por átomo en…",
+"Fe-γ (FCC, n = 4): (0,3647^{3})/4=0,01213 nm³.",
+"(Δ V)/V=(0,01213-0,01232)/0,01232=-1,54 %: se contrae al calentar, porque la FCC empaqueta…"
+]
 },
 {
 "t": "end",
@@ -661,16 +744,22 @@ window.REELS = [
 "say": "Vamos con defectos: por qué los cristales reales no son perfectos. Los defectos puntuales (vacantes, intersticiales, sustitucionales), lineales (dislocaciones) y superficiales (bordes de grano) controlan casi todas las propiedades mecánicas. Las vacantes siempre existen y su número crece exponencialmente con la temperatura: N_{v}=Ne^{-Q_{v}/kT}, con N=ρ N_{A}/A sitios por unidad de volumen."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Defectos: por qué los cristales…",
 "items": [
-"Los defectos puntuales (vacantes, intersticiales, sustitucionales), lineales (dislocaciones) y…",
-"Las vacantes siempre existen y su número crece exponencialmente con la temperatura…",
-"Las dislocaciones explican por qué los metales son miles de veces más blandos que lo previsto…"
+"Los defectos puntuales (vacantes, intersticiales, sustitucionales), lineales…",
+"Las vacantes siempre existen y su número crece exponencialmente con la…",
+"Las dislocaciones explican por qué los metales son miles de veces más blandos…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: los defectos puntuales (vacantes, intersticiales, sustitucionales), lineales (dislocaciones) y superficiales (bordes de grano) controlan casi todas las propiedades mecánicas. La segunda: las vacantes siempre existen y su número crece exponencialmente con la temperatura: N_{v}=Ne^{-Q_{v}/kT}, con N=ρ N_{A}/A sitios por unidad de volumen. Y la tercera: las dislocaciones explican por qué los metales son miles de veces más blandos que lo previsto para un cristal perfecto: el deslizamiento ocurre moviendo dislocaciones."
+"say": "La primera idea es esta: los defectos puntuales (vacantes, intersticiales, sustitucionales), lineales (dislocaciones) y superficiales (bordes de grano) controlan casi todas las propiedades mecánicas. La segunda: las vacantes siempre existen y su número crece exponencialmente con la temperatura: N_{v}=Ne^{-Q_{v}/kT}, con N=ρ N_{A}/A sitios por unidad de volumen. Y la tercera: las dislocaciones explican por qué los metales son miles de veces más blandos que lo previsto para un cristal perfecto: el deslizamiento ocurre moviendo dislocaciones.",
+"_head": "En pocas ideas",
+"_items": [
+"Los defectos puntuales (vacantes, intersticiales, sustitucionales), lineales (dislocaciones) y…",
+"Las vacantes siempre existen y su número crece exponencialmente con la temperatura…",
+"Las dislocaciones explican por qué los metales son miles de veces más blandos que lo previsto…"
+]
 },
 {
 "t": "end",
@@ -700,16 +789,30 @@ window.REELS = [
 "say": "Vamos con endurecer es frenar dislocaciones. Todo mecanismo de endurecimiento consiste en obstaculizar el movimiento de las dislocaciones : afino de grano (más bordes; Hall–Petch: σ_{y}=σ_{0}+kd^{-1/2}), solución sólida (átomos extraños distorsionan la red), acritud (la deformación en frío multiplica dislocaciones que se estorban) y precipitación (partículas duras). La acritud se mide con el porcentaje de trabajo en frío %CW=(A_{0}-A_{f})/A_{0}·100, y se elimina recociendo (recuperación, recristalización, crecimiento de grano)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t3-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Los límites de grano frenan las dislocaciones; reducir el tamaño de grano es la forma más «limpia» de endurecer un metal.",
+"say": "Mira esta figura del tema. Los límites de grano frenan las dislocaciones; reducir el tamaño de grano es la forma más «limpia» de endurecer un metal."
+},
+{
+"t": "mapa",
+"head": "Endurecer es frenar…",
 "items": [
-"Todo mecanismo de endurecimiento consiste en obstaculizar el movimiento de las dislocaciones …",
-"La acritud se mide con el porcentaje de trabajo en frío %CW=(A_{0}-A_{f})/A_{0}·100, y se…",
+"Todo mecanismo de endurecimiento consiste en obstaculizar el movimiento de las…",
+"La acritud se mide con el porcentaje de trabajo en frío…",
 "El tamaño de grano ASTM n cumple N=2^{n-1} granos/pulg² a 100×."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: todo mecanismo de endurecimiento consiste en obstaculizar el movimiento de las dislocaciones : afino de grano (más bordes; Hall–Petch: σ_{y}=σ_{0}+kd^{-1/2}), solución sólida (átomos extraños distorsionan la red), acritud (la deformación en frío multiplica dislocaciones que se estorban) y precipitación (partículas duras). La segunda: la acritud se mide con el porcentaje de trabajo en frío %CW=(A_{0}-A_{f})/A_{0}·100, y se elimina recociendo (recuperación, recristalización, crecimiento de grano). Y la tercera: el tamaño de grano ASTM n cumple N=2^{n-1} granos/pulg² a 100×."
+"say": "La primera idea es esta: todo mecanismo de endurecimiento consiste en obstaculizar el movimiento de las dislocaciones : afino de grano (más bordes; Hall–Petch: σ_{y}=σ_{0}+kd^{-1/2}), solución sólida (átomos extraños distorsionan la red), acritud (la deformación en frío multiplica dislocaciones que se estorban) y precipitación (partículas duras). La segunda: la acritud se mide con el porcentaje de trabajo en frío %CW=(A_{0}-A_{f})/A_{0}·100, y se elimina recociendo (recuperación, recristalización, crecimiento de grano). Y la tercera: el tamaño de grano ASTM n cumple N=2^{n-1} granos/pulg² a 100×.",
+"_head": "En pocas ideas",
+"_items": [
+"Todo mecanismo de endurecimiento consiste en obstaculizar el movimiento de las dislocaciones …",
+"La acritud se mide con el porcentaje de trabajo en frío %CW=(A_{0}-A_{f})/A_{0}·100, y se…",
+"El tamaño de grano ASTM n cumple N=2^{n-1} granos/pulg² a 100×."
+]
 },
 {
 "t": "end",
@@ -779,6 +882,14 @@ window.REELS = [
 "say": "Vamos con defectos cristalinos. La concentración de vacantes crece exponencialmente con la temperatura."
 },
 {
+"t": "img",
+"src": "reels-img/t3-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sin defectos, deformar un metal exigiría romper todos los enlaces de un plano a la vez; el movimiento de dislocaciones lo hace fácil.",
+"say": "Mira esta figura del tema. Sin defectos, deformar un metal exigiría romper todos los enlaces de un plano a la vez; el movimiento de dislocaciones lo hace fácil."
+},
+{
 "t": "tex",
 "label": "La fórmula clave",
 "tex": [
@@ -838,6 +949,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t3-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -885,16 +1004,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Problemas 2, 10 y 11 del tema 3) a) Vacantes por m³ en Fe puro a 1000 °C (ρ = 7,87 g/cm³, A = 55,85, Q_{v} = 205,5 kJ/mol). b) Si se cuentan 63 granos por pulgada² a 100×, ¿tamaño de grano ASTM? c) Un latón tiene σ_{y} = 160 MPa con d = 8 µm y 111 MPa con d = 20 µm: ¿cuánto valdría con 14 µm? ✓ Ver solución paso a paso a) N=(ρ N_{A})/A=(7,87×10^{6}·6,022×10^{23})/55,85=8,49×10^{28} sitios/m³. N_{v}=8,49×10^{28}e^{-205500/(8,314·1273)}=3,14×10^{20} m⁻³."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Problemas 2, 10 y 11 del tema 3) a) Vacantes por m³ en Fe puro a 1000 °C (ρ = 7,87…",
+"Enunciado (Problemas 2, 10 y 11 del tema 3) a) Vacantes por m³ en Fe puro a…",
 "N_{v}=8,49×10^{28}e^{-205500/(8,314·1273)}=3,14×10^{20} m⁻³.",
-"A 1539 °C sube a 1,01×10^{23} m⁻³: 320 veces más por solo 540 °C. b) N=2^{n-1}⇒ 63=2^{n-1}⇒…"
+"A 1539 °C sube a 1,01×10^{23} m⁻³: 320 veces más por solo 540 °C. b) N=2^{n-1}⇒…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Problemas 2, 10 y 11 del tema 3) a) Vacantes por m³ en Fe puro a 1000 °C (ρ = 7,87 g/cm³, A = 55,85, Q_{v} = 205,5 kJ/mol). b) Si se cuentan 63 granos por pulgada² a 100×, ¿tamaño de grano ASTM? c) Un latón tiene σ_{y} = 160 MPa con d = 8 µm y 111 MPa con d = 20 µm: ¿cuánto valdría con 14 µm? ✓ Ver solución paso a paso a) N=(ρ N_{A})/A=(7,87×10^{6}·6,022×10^{23})/55,85=8,49×10^{28} sitios/m³. La segunda: n_{v}=8,49×10^{28}e^{-205500/(8,314·1273)}=3,14×10^{20} m⁻³. Y la tercera: A 1539 °C sube a 1,01×10^{23} m⁻³: 320 veces más por solo 540 °C. b) N=2^{n-1}⇒ 63=2^{n-1}⇒ n-1=log_{2} 63=5,98⇒n=7. c) Hall-Petch con d^{-1/2}: 8^{-1/2}=0,3536, 20^{-1/2}=0,2236."
+"say": "La primera idea es esta: enunciado (Problemas 2, 10 y 11 del tema 3) a) Vacantes por m³ en Fe puro a 1000 °C (ρ = 7,87 g/cm³, A = 55,85, Q_{v} = 205,5 kJ/mol). b) Si se cuentan 63 granos por pulgada² a 100×, ¿tamaño de grano ASTM? c) Un latón tiene σ_{y} = 160 MPa con d = 8 µm y 111 MPa con d = 20 µm: ¿cuánto valdría con 14 µm? ✓ Ver solución paso a paso a) N=(ρ N_{A})/A=(7,87×10^{6}·6,022×10^{23})/55,85=8,49×10^{28} sitios/m³. La segunda: n_{v}=8,49×10^{28}e^{-205500/(8,314·1273)}=3,14×10^{20} m⁻³. Y la tercera: A 1539 °C sube a 1,01×10^{23} m⁻³: 320 veces más por solo 540 °C. b) N=2^{n-1}⇒ 63=2^{n-1}⇒ n-1=log_{2} 63=5,98⇒n=7. c) Hall-Petch con d^{-1/2}: 8^{-1/2}=0,3536, 20^{-1/2}=0,2236.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Problemas 2, 10 y 11 del tema 3) a) Vacantes por m³ en Fe puro a 1000 °C (ρ = 7,87…",
+"N_{v}=8,49×10^{28}e^{-205500/(8,314·1273)}=3,14×10^{20} m⁻³.",
+"A 1539 °C sube a 1,01×10^{23} m⁻³: 320 veces más por solo 540 °C. b) N=2^{n-1}⇒ 63=2^{n-1}⇒…"
+]
 },
 {
 "t": "end",
@@ -924,16 +1049,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de difusión en estado sólido. Objetivo: Distinguir los mecanismos de difusión, aplicar la primera y la segunda ley de Fick (con la función error) y la dependencia de D con la temperatura (Arrhenius). Difusión: transporte de materia por movimiento atómico."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Difusión en estado sólido",
 "items": [
-"Objetivo: Distinguir los mecanismos de difusión, aplicar la primera y la segunda ley de Fick…",
+"Objetivo: Distinguir los mecanismos de difusión, aplicar la primera y la…",
 "Difusión: transporte de materia por movimiento atómico.",
 "Necesita huecos (vacantes o intersticios) y energía (temperatura)."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Distinguir los mecanismos de difusión, aplicar la primera y la segunda ley de Fick (con la función error) y la dependencia de D con la temperatura (Arrhenius). La segunda: difusión: transporte de materia por movimiento atómico. Y la tercera: necesita huecos (vacantes o intersticios) y energía (temperatura)."
+"say": "La primera idea es esta: objetivo: Distinguir los mecanismos de difusión, aplicar la primera y la segunda ley de Fick (con la función error) y la dependencia de D con la temperatura (Arrhenius). La segunda: difusión: transporte de materia por movimiento atómico. Y la tercera: necesita huecos (vacantes o intersticios) y energía (temperatura).",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Distinguir los mecanismos de difusión, aplicar la primera y la segunda ley de Fick…",
+"Difusión: transporte de materia por movimiento atómico.",
+"Necesita huecos (vacantes o intersticios) y energía (temperatura)."
+]
 },
 {
 "t": "end",
@@ -963,16 +1094,30 @@ window.REELS = [
 "say": "Vamos con difusión: átomos que se mueven por el sólido. Los átomos de un sólido no están quietos: saltan a posiciones vecinas (vía vacantes o intersticios) y, con el tiempo, se mezclan. La 1.ª ley de Fick da el flujo en régimen estacionario: J=-DdC/dx (el flujo va de la zona concentrada a la diluida, de ahí el signo −)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t4-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Cada curva es el perfil tras un tiempo creciente (t₁ < t₂ < t₃); la superficie mantiene la concentración Cs y el interior se va enriqueciendo.",
+"say": "Mira esta figura del tema. Cada curva es el perfil tras un tiempo creciente (t₁ < t₂ < t₃); la superficie mantiene la concentración Cs y el interior se va enriqueciendo."
+},
+{
+"t": "mapa",
+"head": "Difusión: átomos que se mueven…",
 "items": [
-"Los átomos de un sólido no están quietos: saltan a posiciones vecinas (vía vacantes o…",
-"La 1.ª ley de Fick da el flujo en régimen estacionario: J=-DdC/dx (el flujo va de la zona…",
-"La 2.ª ley describe cómo evoluciona la concentración con el tiempo; para un sólido…"
+"Los átomos de un sólido no están quietos: saltan a posiciones vecinas (vía…",
+"La 1.ª ley de Fick da el flujo en régimen estacionario: J=-DdC/dx (el flujo va…",
+"La 2.ª ley describe cómo evoluciona la concentración con el tiempo; para un…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: los átomos de un sólido no están quietos: saltan a posiciones vecinas (vía vacantes o intersticios) y, con el tiempo, se mezclan. La segunda: la 1.ª ley de Fick da el flujo en régimen estacionario: J=-DdC/dx (el flujo va de la zona concentrada a la diluida, de ahí el signo −). Y la tercera: la 2.ª ley describe cómo evoluciona la concentración con el tiempo; para un sólido semiinfinito con superficie a C_{s} constante tiene la solución con la función error."
+"say": "La primera idea es esta: los átomos de un sólido no están quietos: saltan a posiciones vecinas (vía vacantes o intersticios) y, con el tiempo, se mezclan. La segunda: la 1.ª ley de Fick da el flujo en régimen estacionario: J=-DdC/dx (el flujo va de la zona concentrada a la diluida, de ahí el signo −). Y la tercera: la 2.ª ley describe cómo evoluciona la concentración con el tiempo; para un sólido semiinfinito con superficie a C_{s} constante tiene la solución con la función error.",
+"_head": "En pocas ideas",
+"_items": [
+"Los átomos de un sólido no están quietos: saltan a posiciones vecinas (vía vacantes o…",
+"La 1.ª ley de Fick da el flujo en régimen estacionario: J=-DdC/dx (el flujo va de la zona…",
+"La 2.ª ley describe cómo evoluciona la concentración con el tiempo; para un sólido…"
+]
 },
 {
 "t": "end",
@@ -1002,16 +1147,30 @@ window.REELS = [
 "say": "Vamos con el coeficiente D y la temperatura. D crece exponencialmente con la temperatura: D=D_{0}e^{-Q/RT}, donde Q es la energía de activación del salto. Una consecuencia práctica: una pequeña subida de temperatura acelera enormemente la difusión (cementación a 950 °C en lugar de 850 °C ahorra horas)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t4-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Si se representa ln D frente a 1/T sale una recta; su pendiente da la energía de activación del proceso.",
+"say": "Mira esta figura del tema. Si se representa ln D frente a 1/T sale una recta; su pendiente da la energía de activación del proceso."
+},
+{
+"t": "mapa",
+"head": "El coeficiente D y la…",
 "items": [
-"D crece exponencialmente con la temperatura: D=D_{0}e^{-Q/RT}, donde Q es la energía de…",
-"Una consecuencia práctica: una pequeña subida de temperatura acelera enormemente la difusión…",
-"Para igual perfil de concentración, se cumple x^{2}/(Dt)= cte; así, a la misma profundidad…"
+"D crece exponencialmente con la temperatura: D=D_{0}e^{-Q/RT}, donde Q es la…",
+"Una consecuencia práctica: una pequeña subida de temperatura acelera…",
+"Para igual perfil de concentración, se cumple x^{2}/(Dt)= cte; así, a la misma…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: D crece exponencialmente con la temperatura: D=D_{0}e^{-Q/RT}, donde Q es la energía de activación del salto. La segunda: una consecuencia práctica: una pequeña subida de temperatura acelera enormemente la difusión (cementación a 950 °C en lugar de 850 °C ahorra horas). Y la tercera: para igual perfil de concentración, se cumple x^{2}/(Dt)= cte; así, a la misma profundidad D_{1}t_{1}=D_{2}t_{2}."
+"say": "La primera idea es esta: D crece exponencialmente con la temperatura: D=D_{0}e^{-Q/RT}, donde Q es la energía de activación del salto. La segunda: una consecuencia práctica: una pequeña subida de temperatura acelera enormemente la difusión (cementación a 950 °C en lugar de 850 °C ahorra horas). Y la tercera: para igual perfil de concentración, se cumple x^{2}/(Dt)= cte; así, a la misma profundidad D_{1}t_{1}=D_{2}t_{2}.",
+"_head": "En pocas ideas",
+"_items": [
+"D crece exponencialmente con la temperatura: D=D_{0}e^{-Q/RT}, donde Q es la energía de…",
+"Una consecuencia práctica: una pequeña subida de temperatura acelera enormemente la difusión…",
+"Para igual perfil de concentración, se cumple x^{2}/(Dt)= cte; así, a la misma profundidad…"
+]
 },
 {
 "t": "end",
@@ -1077,6 +1236,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con las leyes de Fick."
+},
+{
+"t": "img",
+"src": "reels-img/t4-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
 },
 {
 "t": "tex",
@@ -1198,16 +1365,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Problemas 1 y 5 del tema 4) a) Un acero con 0,25 %C se cementa a 450 °C manteniendo la superficie a 1,20 %C. Con Arrhenius: ln3=Q/R(1/1273-1/(T_{2})) ⇒ 1,0986=136000/8,314(7,855×10^{-4}-1/(T_{2})) ⇒ 1/(T_{2})=7,184×10^{-4} ⇒ T_{2}=1392 K = 1119 °C ✓."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Problemas 1 y 5 del tema 4) a) Un acero con 0,25 %C se cementa a 450 °C manteniendo…",
-"¿Cuánto tiempo hace falta para llegar al 0,80 %C a 0,5 mm (D = 1,6·10⁻¹¹ m²/s)? b) ¿A qué…",
-"Con Arrhenius: ln3=Q/R(1/1273-1/(T_{2})) ⇒ 1,0986=136000/8,314(7,855×10^{-4}-1/(T_{2})) ⇒…"
+"Enunciado (Problemas 1 y 5 del tema 4) a) Un acero con 0,25 %C se cementa a 450…",
+"¿Cuánto tiempo hace falta para llegar al 0,80 %C a 0,5 mm (D = 1,6·10⁻¹¹ m²/s)?…",
+"Con Arrhenius: ln3=Q/R(1/1273-1/(T_{2})) ⇒…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Problemas 1 y 5 del tema 4) a) Un acero con 0,25 %C se cementa a 450 °C manteniendo la superficie a 1,20 %C. La segunda: ¿Cuánto tiempo hace falta para llegar al 0,80 %C a 0,5 mm (D = 1,6·10⁻¹¹ m²/s)? b) ¿A qué temperatura 4 horas de cementación del Fe-γ equivalen a 12 horas a 1000 °C (Q = 136 kJ/mol)? ✓ Ver solución paso a paso a) (C_{x}-C_{0})/(C_{s}-C_{0})=(0,80-0,25)/(1,20-0,25)=0,5789=1-erf(z)⇒erf(z)=0,4211⇒ z≈0,392. z=x/(2√Dt)⇒ t=(x^{2})/(4z^{2}D)=((5×10^{-4})^{2})/(4·0,392^{2}·1,6×10^{-11})=2,54×10^{4} s = 7 h 3 min ✓. b) Mismo perfil a la misma profundidad ⇒ D_{1}t_{1}=D_{2}t_{2} ⇒ (D_{2})/(D_{1})=12/4=3. Y la tercera: con Arrhenius: ln3=Q/R(1/1273-1/(T_{2})) ⇒ 1,0986=136000/8,314(7,855×10^{-4}-1/(T_{2})) ⇒ 1/(T_{2})=7,184×10^{-4} ⇒ T_{2}=1392 K = 1119 °C ✓."
+"say": "La primera idea es esta: enunciado (Problemas 1 y 5 del tema 4) a) Un acero con 0,25 %C se cementa a 450 °C manteniendo la superficie a 1,20 %C. La segunda: ¿Cuánto tiempo hace falta para llegar al 0,80 %C a 0,5 mm (D = 1,6·10⁻¹¹ m²/s)? b) ¿A qué temperatura 4 horas de cementación del Fe-γ equivalen a 12 horas a 1000 °C (Q = 136 kJ/mol)? ✓ Ver solución paso a paso a) (C_{x}-C_{0})/(C_{s}-C_{0})=(0,80-0,25)/(1,20-0,25)=0,5789=1-erf(z)⇒erf(z)=0,4211⇒ z≈0,392. z=x/(2√Dt)⇒ t=(x^{2})/(4z^{2}D)=((5×10^{-4})^{2})/(4·0,392^{2}·1,6×10^{-11})=2,54×10^{4} s = 7 h 3 min ✓. b) Mismo perfil a la misma profundidad ⇒ D_{1}t_{1}=D_{2}t_{2} ⇒ (D_{2})/(D_{1})=12/4=3. Y la tercera: con Arrhenius: ln3=Q/R(1/1273-1/(T_{2})) ⇒ 1,0986=136000/8,314(7,855×10^{-4}-1/(T_{2})) ⇒ 1/(T_{2})=7,184×10^{-4} ⇒ T_{2}=1392 K = 1119 °C ✓.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Problemas 1 y 5 del tema 4) a) Un acero con 0,25 %C se cementa a 450 °C manteniendo…",
+"¿Cuánto tiempo hace falta para llegar al 0,80 %C a 0,5 mm (D = 1,6·10⁻¹¹ m²/s)? b) ¿A qué…",
+"Con Arrhenius: ln3=Q/R(1/1273-1/(T_{2})) ⇒ 1,0986=136000/8,314(7,855×10^{-4}-1/(T_{2})) ⇒…"
+]
 },
 {
 "t": "end",
@@ -1235,6 +1408,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: Interpretar la curva tensión-deformación del ensayo de tracción (E, Rp0,2, Rm, A, Z), calcular con dureza, resiliencia Charpy, temperatura…",
 "say": "En un minuto, lo esencial de propiedades mecánicas. Objetivo: Interpretar la curva tensión-deformación del ensayo de tracción (E, Rp0,2, Rm, A, Z), calcular con dureza, resiliencia Charpy, temperatura de transición dúctil-frágil, fatiga y fluencia. Ensayo de tracción: (UNE-EN ISO 6892-1)."
+},
+{
+"t": "img",
+"src": "reels-img/t5-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La pendiente da la rigidez, el codo el límite elástico y el pico la resistencia a tracción; la deformación final mide lo dúctil que es.",
+"say": "Mira esta figura del tema. La pendiente da la rigidez, el codo el límite elástico y el pico la resistencia a tracción; la deformación final mide lo dúctil que es."
 },
 {
 "t": "steps",
@@ -1277,16 +1458,22 @@ window.REELS = [
 "say": "Vamos con el ensayo de tracción y lo que se lee en él. Se estira una probeta de sección S_{0} y longitud L_{0} hasta romper, midiendo fuerza y alargamiento. Se normaliza: tensión σ=F/S_{0} y deformación ε=Δ L/L_{0}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "El ensayo de tracción y lo que…",
 "items": [
-"Se estira una probeta de sección S_{0} y longitud L_{0} hasta romper, midiendo fuerza y…",
+"Se estira una probeta de sección S_{0} y longitud L_{0} hasta romper, midiendo…",
 "Se normaliza: tensión σ=F/S_{0} y deformación ε=Δ L/L_{0}.",
 "En la zona elástica (reversible), σ=Eε (ley de Hooke, con E el módulo de Young)."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: se estira una probeta de sección S_{0} y longitud L_{0} hasta romper, midiendo fuerza y alargamiento. La segunda: se normaliza: tensión σ=F/S_{0} y deformación ε=Δ L/L_{0}. Y la tercera: en la zona elástica (reversible), σ=Eε (ley de Hooke, con E el módulo de Young)."
+"say": "La primera idea es esta: se estira una probeta de sección S_{0} y longitud L_{0} hasta romper, midiendo fuerza y alargamiento. La segunda: se normaliza: tensión σ=F/S_{0} y deformación ε=Δ L/L_{0}. Y la tercera: en la zona elástica (reversible), σ=Eε (ley de Hooke, con E el módulo de Young).",
+"_head": "En pocas ideas",
+"_items": [
+"Se estira una probeta de sección S_{0} y longitud L_{0} hasta romper, midiendo fuerza y…",
+"Se normaliza: tensión σ=F/S_{0} y deformación ε=Δ L/L_{0}.",
+"En la zona elástica (reversible), σ=Eε (ley de Hooke, con E el módulo de Young)."
+]
 },
 {
 "t": "end",
@@ -1316,16 +1503,30 @@ window.REELS = [
 "say": "Vamos con ductilidad, dureza, resiliencia. La ductilidad se mide con el alargamiento A=(L_{f}-L_{0})/L_{0} y la estricción Z=(S_{0}-S_{f})/S_{0}. La dureza (Brinell HB, Vickers, Rockwell) mide la resistencia a ser rayado o penetrado, y en aceros se relaciona con la resistencia: R_{m}≈3,5HB (MPa)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t5-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Un material frágil puede ser muy resistente pero absorbe poca energía; uno dúctil aguanta más hasta romper.",
+"say": "Mira esta figura del tema. Un material frágil puede ser muy resistente pero absorbe poca energía; uno dúctil aguanta más hasta romper."
+},
+{
+"t": "mapa",
+"head": "Ductilidad, dureza, resiliencia",
 "items": [
 "La ductilidad se mide con el alargamiento A=(L_{f}-L_{0})/L_{0} y la estricción…",
-"La dureza (Brinell HB, Vickers, Rockwell) mide la resistencia a ser rayado o penetrado, y en…",
-"La resiliencia (ensayo Charpy) es la energía absorbida al romper una probeta entallada de un…"
+"La dureza (Brinell HB, Vickers, Rockwell) mide la resistencia a ser rayado o…",
+"La resiliencia (ensayo Charpy) es la energía absorbida al romper una probeta…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la ductilidad se mide con el alargamiento A=(L_{f}-L_{0})/L_{0} y la estricción Z=(S_{0}-S_{f})/S_{0}. La segunda: la dureza (Brinell HB, Vickers, Rockwell) mide la resistencia a ser rayado o penetrado, y en aceros se relaciona con la resistencia: R_{m}≈3,5HB (MPa). Y la tercera: la resiliencia (ensayo Charpy) es la energía absorbida al romper una probeta entallada de un golpe: indica la tenacidad y revela la transición dúctil-frágil con la temperatura."
+"say": "La primera idea es esta: la ductilidad se mide con el alargamiento A=(L_{f}-L_{0})/L_{0} y la estricción Z=(S_{0}-S_{f})/S_{0}. La segunda: la dureza (Brinell HB, Vickers, Rockwell) mide la resistencia a ser rayado o penetrado, y en aceros se relaciona con la resistencia: R_{m}≈3,5HB (MPa). Y la tercera: la resiliencia (ensayo Charpy) es la energía absorbida al romper una probeta entallada de un golpe: indica la tenacidad y revela la transición dúctil-frágil con la temperatura.",
+"_head": "En pocas ideas",
+"_items": [
+"La ductilidad se mide con el alargamiento A=(L_{f}-L_{0})/L_{0} y la estricción…",
+"La dureza (Brinell HB, Vickers, Rockwell) mide la resistencia a ser rayado o penetrado, y en…",
+"La resiliencia (ensayo Charpy) es la energía absorbida al romper una probeta entallada de un…"
+]
 },
 {
 "t": "end",
@@ -1403,6 +1604,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con cómo se lee el ensayo de tracción."
+},
+{
+"t": "img",
+"src": "reels-img/t5-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: A₀, σ, ε, E y límite elástico.",
+"say": "Mira esta figura del tema. Sube el paso: A₀, σ, ε, E y límite elástico."
 },
 {
 "t": "steps",
@@ -1508,16 +1717,30 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Problema 3 del tema 5, estilo examen) Probeta de acero de d = 13,8 mm y L_{0} = 100 mm. Con 58 400 N el alargamiento es 0,42 mm (0,21 mm permanente tras descargar); F_{max} = 107 500 N; tras la rotura L_{f} = 128,3 mm y d_{f} = 12,51 mm."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t5-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Problema 3 del tema 5, estilo examen) Probeta de acero de d = 13,8 mm y L_{0} = 100…",
-"Con 58 400 N el alargamiento es 0,42 mm (0,21 mm permanente tras descargar); F_{max} = 107 500…",
+"Enunciado (Problema 3 del tema 5, estilo examen) Probeta de acero de d = 13,8…",
+"Con 58 400 N el alargamiento es 0,42 mm (0,21 mm permanente tras descargar)…",
 "Con el tramo elástico (5000 N → 0,016 mm)."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Problema 3 del tema 5, estilo examen) Probeta de acero de d = 13,8 mm y L_{0} = 100 mm. La segunda: con 58 400 N el alargamiento es 0,42 mm (0,21 mm permanente tras descargar); F_{max} = 107 500 N; tras la rotura L_{f} = 128,3 mm y d_{f} = 12,51 mm. Y la tercera: con el tramo elástico (5000 N → 0,016 mm)."
+"say": "La primera idea es esta: enunciado (Problema 3 del tema 5, estilo examen) Probeta de acero de d = 13,8 mm y L_{0} = 100 mm. La segunda: con 58 400 N el alargamiento es 0,42 mm (0,21 mm permanente tras descargar); F_{max} = 107 500 N; tras la rotura L_{f} = 128,3 mm y d_{f} = 12,51 mm. Y la tercera: con el tramo elástico (5000 N → 0,016 mm).",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Problema 3 del tema 5, estilo examen) Probeta de acero de d = 13,8 mm y L_{0} = 100…",
+"Con 58 400 N el alargamiento es 0,42 mm (0,21 mm permanente tras descargar); F_{max} = 107 500…",
+"Con el tramo elástico (5000 N → 0,016 mm)."
+]
 },
 {
 "t": "end",
@@ -1547,16 +1770,22 @@ window.REELS = [
 "say": "Vamos con ensayo de tracción: tensión, deformación y módulo de Young. Del ensayo se obtienen la tensión nominal y la deformación unitaria; la pendiente del tramo elástico es el módulo E. Vídeos para aprender y practicar."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Ensayo de tracción: tensión…",
 "items": [
-"Del ensayo se obtienen la tensión nominal y la deformación unitaria; la pendiente del tramo…",
+"Del ensayo se obtienen la tensión nominal y la deformación unitaria; la…",
 "Vídeos para aprender y practicar",
-"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: del ensayo se obtienen la tensión nominal y la deformación unitaria; la pendiente del tramo elástico es el módulo E. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso."
+"say": "La primera idea es esta: del ensayo se obtienen la tensión nominal y la deformación unitaria; la pendiente del tramo elástico es el módulo E. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso.",
+"_head": "En pocas ideas",
+"_items": [
+"Del ensayo se obtienen la tensión nominal y la deformación unitaria; la pendiente del tramo…",
+"Vídeos para aprender y practicar",
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+]
 },
 {
 "t": "end",
@@ -1584,6 +1813,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: Leer diagramas binarios (isomorfos y eutécticos), aplicar la regla de la palanca y la regla de las fases, distinguir fases de…",
 "say": "En un minuto, lo esencial de aleaciones metálicas y diagramas de fase. Objetivo: Leer diagramas binarios (isomorfos y eutécticos), aplicar la regla de la palanca y la regla de las fases, distinguir fases de constituyentes y calcular porcentajes de superficie al microscopio. Disolución sólida: sustitucional (reglas de Hume-Rothery: radios que no difieran más del 15 %, misma estructura, valencia y electronegatividad parecidas → solubilidad total, como Cu-Ni) o intersticial (átomos pequeños)."
+},
+{
+"t": "img",
+"src": "reels-img/t6-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En el punto eutéctico el líquido solidifica a temperatura constante dando una mezcla fina de las dos fases sólidas.",
+"say": "Mira esta figura del tema. En el punto eutéctico el líquido solidifica a temperatura constante dando una mezcla fina de las dos fases sólidas."
 },
 {
 "t": "steps",
@@ -1624,16 +1861,30 @@ window.REELS = [
 "say": "Vamos con leer un diagrama de fases. Un diagrama de fases dice qué fases hay en equilibrio a cada temperatura y composición. Regla de Gibbs a presión constante: P+F=C+1 (fases + grados de libertad = componentes + 1)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t6-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Leer un diagrama de fases",
 "items": [
-"Un diagrama de fases dice qué fases hay en equilibrio a cada temperatura y composición.",
-"Reglas de lectura: (1) en un campo monofásico , la composición de la fase es la de la…",
-"Regla de Gibbs a presión constante: P+F=C+1 (fases + grados de libertad = componentes + 1)."
+"Un diagrama de fases dice qué fases hay en equilibrio a cada temperatura y…",
+"Reglas de lectura: (1) en un campo monofásico , la composición de la fase es la…",
+"Regla de Gibbs a presión constante: P+F=C+1 (fases + grados de libertad =…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un diagrama de fases dice qué fases hay en equilibrio a cada temperatura y composición. La segunda: reglas de lectura: (1) en un campo monofásico, la composición de la fase es la de la aleación; (2) en un campo bifásico, se traza una isoterma («línea de reparto»): sus cortes con las líneas de límite dan las composiciones de las dos fases; (3) las cantidades relativas salen de la regla de la palanca. Y la tercera: regla de Gibbs a presión constante: P+F=C+1 (fases + grados de libertad = componentes + 1)."
+"say": "La primera idea es esta: un diagrama de fases dice qué fases hay en equilibrio a cada temperatura y composición. La segunda: reglas de lectura: (1) en un campo monofásico, la composición de la fase es la de la aleación; (2) en un campo bifásico, se traza una isoterma («línea de reparto»): sus cortes con las líneas de límite dan las composiciones de las dos fases; (3) las cantidades relativas salen de la regla de la palanca. Y la tercera: regla de Gibbs a presión constante: P+F=C+1 (fases + grados de libertad = componentes + 1).",
+"_head": "En pocas ideas",
+"_items": [
+"Un diagrama de fases dice qué fases hay en equilibrio a cada temperatura y composición.",
+"Reglas de lectura: (1) en un campo monofásico , la composición de la fase es la de la…",
+"Regla de Gibbs a presión constante: P+F=C+1 (fases + grados de libertad = componentes + 1)."
+]
 },
 {
 "t": "end",
@@ -1663,16 +1914,22 @@ window.REELS = [
 "say": "Vamos con regla de la palanca y reacciones invariantes. Palanca: el porcentaje de una fase es el brazo del lado opuesto dividido por el segmento total. La composición de la aleación es el fulcro: cuanto más cerca está de una fase, más cantidad hay de ella."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Regla de la palanca y…",
 "items": [
-"Palanca: el porcentaje de una fase es el brazo del lado opuesto dividido por el segmento total.",
-"La composición de la aleación es el fulcro: cuanto más cerca está de una fase, más cantidad…",
-"Reacciones invariantes: eutéctica (líquido → sólido₁ + sólido₂ al enfriar), eutectoide (sólido…"
+"Palanca: el porcentaje de una fase es el brazo del lado opuesto dividido por el…",
+"La composición de la aleación es el fulcro: cuanto más cerca está de una fase…",
+"Reacciones invariantes: eutéctica (líquido → sólido₁ + sólido₂ al enfriar)…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: palanca: el porcentaje de una fase es el brazo del lado opuesto dividido por el segmento total. La segunda: la composición de la aleación es el fulcro: cuanto más cerca está de una fase, más cantidad hay de ella. Y la tercera: reacciones invariantes: eutéctica (líquido → sólido₁ + sólido₂ al enfriar), eutectoide (sólido → sólido₁ + sólido₂), peritéctica (líquido + sólido → otro sólido)."
+"say": "La primera idea es esta: palanca: el porcentaje de una fase es el brazo del lado opuesto dividido por el segmento total. La segunda: la composición de la aleación es el fulcro: cuanto más cerca está de una fase, más cantidad hay de ella. Y la tercera: reacciones invariantes: eutéctica (líquido → sólido₁ + sólido₂ al enfriar), eutectoide (sólido → sólido₁ + sólido₂), peritéctica (líquido + sólido → otro sólido).",
+"_head": "En pocas ideas",
+"_items": [
+"Palanca: el porcentaje de una fase es el brazo del lado opuesto dividido por el segmento total.",
+"La composición de la aleación es el fulcro: cuanto más cerca está de una fase, más cantidad…",
+"Reacciones invariantes: eutéctica (líquido → sólido₁ + sólido₂ al enfriar), eutectoide (sólido…"
+]
 },
 {
 "t": "end",
@@ -1838,6 +2095,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t6-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Se traza la isoterma, se leen las composiciones de las fases en sus extremos (Cα y C_L) y la palanca da la proporción de cada una.",
+"say": "Mira esta figura del tema. Se traza la isoterma, se leen las composiciones de las fases en sus extremos (Cα y C_L) y la palanca da la proporción de cada una."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1886,15 +2151,28 @@ window.REELS = [
 "say": "Vamos con regla de la palanca paso a paso. En la zona de dos fases, la línea de unión a la temperatura dada dice qué composición tiene cada fase. Las cantidades salen de la regla de la palanca: cada fase pesa lo que se aleja la composición global de la otra."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t6-10.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: aparece la línea de unión, la composición de cada fase y las fracciones W_L y W_α, que deben sumar 1.",
+"say": "Mira esta figura del tema. Sube el paso: aparece la línea de unión, la composición de cada fase y las fracciones W_L y W_α, que deben sumar 1."
+},
+{
+"t": "mapa",
+"head": "Regla de la palanca paso a paso",
 "items": [
-"En la zona de dos fases, la línea de unión a la temperatura dada dice qué composición tiene…",
-"Las cantidades salen de la regla de la palanca: cada fase pesa lo que se aleja la composición…"
+"En la zona de dos fases, la línea de unión a la temperatura dada dice qué…",
+"Las cantidades salen de la regla de la palanca: cada fase pesa lo que se aleja…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en la zona de dos fases, la línea de unión a la temperatura dada dice qué composición tiene cada fase. La segunda: las cantidades salen de la regla de la palanca: cada fase pesa lo que se aleja la composición global de la otra."
+"say": "La primera idea es esta: en la zona de dos fases, la línea de unión a la temperatura dada dice qué composición tiene cada fase. La segunda: las cantidades salen de la regla de la palanca: cada fase pesa lo que se aleja la composición global de la otra.",
+"_head": "En pocas ideas",
+"_items": [
+"En la zona de dos fases, la línea de unión a la temperatura dada dice qué composición tiene…",
+"Las cantidades salen de la regla de la palanca: cada fase pesa lo que se aleja la composición…"
+]
 },
 {
 "t": "text",
@@ -1931,16 +2209,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Problemas 1 y 3 del tema 6) a) Cu-Ni al 40 % Ni a 1250 °C: con C_{L} = 32 % y C_{α} = 43 %, hallar fases y masa líquida en 600 kg. b) Pb-Ag (insolubles) con eutéctico a 304 °C y 2,5 % Ag: porcentaje de fases en la eutéctica, su densidad, y superficies en una aleación con 25 % Ag (δ_{Pb} = 11340, δ_{Ag} = 10500 kg/m³). ✓ Ver solución paso a paso a) Palanca: %L=(43-40)/(43-32)×100=27,3 % y %α=(40-32)/11×100=72,7 %. En 600 kg: 0,273·600=164 kg de líquido ✓. b) En la eutéctica (2,5 % Ag) las fases son Pb y Ag puros: %Ag=2,5 %, %Pb=97,5 %."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Problemas 1 y 3 del tema 6) a) Cu-Ni al 40 % Ni a 1250 °C: con C_{L} = 32 % y C_{α}…",
-"En 600 kg: 0,273·600=164 kg de líquido ✓. b) En la eutéctica (2,5 % Ag) las fases son Pb y Ag…",
+"Enunciado (Problemas 1 y 3 del tema 6) a) Cu-Ni al 40 % Ni a 1250 °C: con C_{L}…",
+"En 600 kg: 0,273·600=164 kg de líquido ✓. b) En la eutéctica (2,5 % Ag) las…",
 "Densidad: δ_{E}=0,975·11340+0,025·10500=11319 kg/m^{3} ✓."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Problemas 1 y 3 del tema 6) a) Cu-Ni al 40 % Ni a 1250 °C: con C_{L} = 32 % y C_{α} = 43 %, hallar fases y masa líquida en 600 kg. b) Pb-Ag (insolubles) con eutéctico a 304 °C y 2,5 % Ag: porcentaje de fases en la eutéctica, su densidad, y superficies en una aleación con 25 % Ag (δ_{Pb} = 11340, δ_{Ag} = 10500 kg/m³). ✓ Ver solución paso a paso a) Palanca: %L=(43-40)/(43-32)×100=27,3 % y %α=(40-32)/11×100=72,7 %. La segunda: en 600 kg: 0,273·600=164 kg de líquido ✓. b) En la eutéctica (2,5 % Ag) las fases son Pb y Ag puros: %Ag=2,5 %, %Pb=97,5 %. Y la tercera: densidad: δ_{E}=0,975·11340+0,025·10500=11319 kg/m^{3} ✓."
+"say": "La primera idea es esta: enunciado (Problemas 1 y 3 del tema 6) a) Cu-Ni al 40 % Ni a 1250 °C: con C_{L} = 32 % y C_{α} = 43 %, hallar fases y masa líquida en 600 kg. b) Pb-Ag (insolubles) con eutéctico a 304 °C y 2,5 % Ag: porcentaje de fases en la eutéctica, su densidad, y superficies en una aleación con 25 % Ag (δ_{Pb} = 11340, δ_{Ag} = 10500 kg/m³). ✓ Ver solución paso a paso a) Palanca: %L=(43-40)/(43-32)×100=27,3 % y %α=(40-32)/11×100=72,7 %. La segunda: en 600 kg: 0,273·600=164 kg de líquido ✓. b) En la eutéctica (2,5 % Ag) las fases son Pb y Ag puros: %Ag=2,5 %, %Pb=97,5 %. Y la tercera: densidad: δ_{E}=0,975·11340+0,025·10500=11319 kg/m^{3} ✓.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Problemas 1 y 3 del tema 6) a) Cu-Ni al 40 % Ni a 1250 °C: con C_{L} = 32 % y C_{α}…",
+"En 600 kg: 0,273·600=164 kg de líquido ✓. b) En la eutéctica (2,5 % Ag) las fases son Pb y Ag…",
+"Densidad: δ_{E}=0,975·11340+0,025·10500=11319 kg/m^{3} ✓."
+]
 },
 {
 "t": "end",
@@ -1968,6 +2252,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: Leer el diagrama Fe-Fe₃C, identificar aceros y fundiciones, aplicar la palanca para hallar fases y constituyentes a cualquier temperatura y…",
 "say": "En un minuto, lo esencial de diagrama hierro-carbono. Objetivo: Leer el diagrama Fe-Fe₃C, identificar aceros y fundiciones, aplicar la palanca para hallar fases y constituyentes a cualquier temperatura y deducir la composición a partir de la microestructura. Microconstituyentes: ferrita (blanda y dúctil), cementita (dura y frágil), perlita (eutectoide), más ferrita o cementita proeutectoide según el lado del diagrama."
+},
+{
+"t": "img",
+"src": "reels-img/t7-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "La horizontal a 727 °C marca la transformación eutectoide de la austenita en perlita; el contenido en carbono decide qué se forma primero.",
+"say": "Mira esta figura del tema. La horizontal a 727 °C marca la transformación eutectoide de la austenita en perlita; el contenido en carbono decide qué se forma primero."
 },
 {
 "t": "steps",
@@ -2010,16 +2302,30 @@ window.REELS = [
 "say": "Vamos con el diagrama Fe–Fe₃C en tres puntos. Solo hay que recordar tres puntos: el eutectoide (0,77 %C, 727 °C: la austenita se transforma en perlita), el eutéctico (4,3 %C, 1148 °C: el líquido se transforma en ledeburita) y el límite del carburo (6,67 %C, cementita Fe₃C). Fases: ferrita α (BCC, casi sin carbono, blanda), austenita γ (FCC, disuelve hasta 2,1 %C, solo a alta temperatura), cementita (dura y frágil)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t7-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Al microscopio, la perlita se ve como colonias de láminas alternas; su separación depende de la velocidad de enfriamiento.",
+"say": "Mira esta figura del tema. Al microscopio, la perlita se ve como colonias de láminas alternas; su separación depende de la velocidad de enfriamiento."
+},
+{
+"t": "mapa",
+"head": "El diagrama Fe–Fe₃C en tres…",
 "items": [
-"Solo hay que recordar tres puntos: el eutectoide (0,77 %C, 727 °C: la austenita se transforma…",
-"Fases: ferrita α (BCC, casi sin carbono, blanda), austenita γ (FCC, disuelve hasta 2,1 %C…",
+"Solo hay que recordar tres puntos: el eutectoide (0,77 %C, 727 °C: la austenita…",
+"Fases: ferrita α (BCC, casi sin carbono, blanda), austenita γ (FCC, disuelve…",
 "Los aceros tienen < 2,1 %C; las fundiciones, más."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: solo hay que recordar tres puntos: el eutectoide (0,77 %C, 727 °C: la austenita se transforma en perlita), el eutéctico (4,3 %C, 1148 °C: el líquido se transforma en ledeburita) y el límite del carburo (6,67 %C, cementita Fe₃C). La segunda: fases: ferrita α (BCC, casi sin carbono, blanda), austenita γ (FCC, disuelve hasta 2,1 %C, solo a alta temperatura), cementita (dura y frágil). Y la tercera: los aceros tienen < 2,1 %C; las fundiciones, más."
+"say": "La primera idea es esta: solo hay que recordar tres puntos: el eutectoide (0,77 %C, 727 °C: la austenita se transforma en perlita), el eutéctico (4,3 %C, 1148 °C: el líquido se transforma en ledeburita) y el límite del carburo (6,67 %C, cementita Fe₃C). La segunda: fases: ferrita α (BCC, casi sin carbono, blanda), austenita γ (FCC, disuelve hasta 2,1 %C, solo a alta temperatura), cementita (dura y frágil). Y la tercera: los aceros tienen < 2,1 %C; las fundiciones, más.",
+"_head": "En pocas ideas",
+"_items": [
+"Solo hay que recordar tres puntos: el eutectoide (0,77 %C, 727 °C: la austenita se transforma…",
+"Fases: ferrita α (BCC, casi sin carbono, blanda), austenita γ (FCC, disuelve hasta 2,1 %C…",
+"Los aceros tienen < 2,1 %C; las fundiciones, más."
+]
 },
 {
 "t": "end",
@@ -2049,16 +2355,30 @@ window.REELS = [
 "say": "Vamos con microestructuras a temperatura ambiente. La perlita es una mezcla laminar de ferrita (88,9 %) y cementita (11,1 %). Un acero hipoeutectoide (< 0,77 %C) tiene ferrita proeutectoide + perlita; uno eutectoide, solo perlita; uno hipereutectoide, cementita proeutectoide en los bordes + perlita."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t7-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Microestructuras a temperatura…",
 "items": [
 "La perlita es una mezcla laminar de ferrita (88,9 %) y cementita (11,1 %).",
-"Un acero hipoeutectoide (< 0,77 %C) tiene ferrita proeutectoide + perlita; uno eutectoide …",
-"Las cantidades se calculan con la palanca justo por encima de 727 °C para los «constituyentes»…"
+"Un acero hipoeutectoide (< 0,77 %C) tiene ferrita proeutectoide + perlita; uno…",
+"Las cantidades se calculan con la palanca justo por encima de 727 °C para los…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la perlita es una mezcla laminar de ferrita (88,9 %) y cementita (11,1 %). La segunda: un acero hipoeutectoide (< 0,77 %C) tiene ferrita proeutectoide + perlita; uno eutectoide, solo perlita; uno hipereutectoide, cementita proeutectoide en los bordes + perlita. Y la tercera: las cantidades se calculan con la palanca justo por encima de 727 °C para los «constituyentes» (proeutectoide y perlita) y a temperatura ambiente para las «fases» (α y Fe₃C)."
+"say": "La primera idea es esta: la perlita es una mezcla laminar de ferrita (88,9 %) y cementita (11,1 %). La segunda: un acero hipoeutectoide (< 0,77 %C) tiene ferrita proeutectoide + perlita; uno eutectoide, solo perlita; uno hipereutectoide, cementita proeutectoide en los bordes + perlita. Y la tercera: las cantidades se calculan con la palanca justo por encima de 727 °C para los «constituyentes» (proeutectoide y perlita) y a temperatura ambiente para las «fases» (α y Fe₃C).",
+"_head": "En pocas ideas",
+"_items": [
+"La perlita es una mezcla laminar de ferrita (88,9 %) y cementita (11,1 %).",
+"Un acero hipoeutectoide (< 0,77 %C) tiene ferrita proeutectoide + perlita; uno eutectoide …",
+"Las cantidades se calculan con la palanca justo por encima de 727 °C para los «constituyentes»…"
+]
 },
 {
 "t": "end",
@@ -2223,16 +2543,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Problemas 3 y 4 del tema 7) a) Acero hipoeutectoide de 0,4 %C enfriado desde 940 °C hasta justo por encima de 727 °C: % de austenita y de ferrita proeutectoide; y justo por debajo, % de ferrita eutectoide y de cementita. b) Acero hipereutectoide de 1,2 %C: cementita proeutectoide y austenita por encima de 727 °C. ✓ Ver solución paso a paso a) Por ENCIMA de 727 °C (fases α y γ, extremos 0,022 y 0,77): %γ=(0,4-0,022)/(0,77-0,022)×100=50,5 % (el enunciado da 51,2 % usando 0,76) y %α_{pro}=49,5 % (48,8 %). Por DEBAJO: toda la austenita pasa a perlita."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Problemas 3 y 4 del tema 7) a) Acero hipoeutectoide de 0,4 %C enfriado desde 940 °C…",
+"Enunciado (Problemas 3 y 4 del tema 7) a) Acero hipoeutectoide de 0,4 %C…",
 "Por DEBAJO: toda la austenita pasa a perlita.",
-"Fases totales: %Fe_{3}C=(0,4-0,022)/6,648×100=5,7 % ✓ y %α_{total}=94,3 %, de la cual la…"
+"Fases totales: %Fe_{3}C=(0,4-0,022)/6,648×100=5,7 % ✓ y %α_{total}=94,3 %, de…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Problemas 3 y 4 del tema 7) a) Acero hipoeutectoide de 0,4 %C enfriado desde 940 °C hasta justo por encima de 727 °C: % de austenita y de ferrita proeutectoide; y justo por debajo, % de ferrita eutectoide y de cementita. b) Acero hipereutectoide de 1,2 %C: cementita proeutectoide y austenita por encima de 727 °C. ✓ Ver solución paso a paso a) Por ENCIMA de 727 °C (fases α y γ, extremos 0,022 y 0,77): %γ=(0,4-0,022)/(0,77-0,022)×100=50,5 % (el enunciado da 51,2 % usando 0,76) y %α_{pro}=49,5 % (48,8 %). La segunda: por DEBAJO: toda la austenita pasa a perlita. Y la tercera: fases totales: %Fe_{3}C=(0,4-0,022)/6,648×100=5,7 % ✓ y %α_{total}=94,3 %, de la cual la eutectoide (dentro de la perlita) es 94,3-49,5=44,8 % (45,5 % oficial). b) Hipereutectoide 1,2 %C por encima de 727 °C (extremos 0,77 y 6,67): %Fe_{3}C_{pro}=(1,2-0,77)/(6,67-0,77)×100=7,3 % ✓ y %γ=92,7 % ✓."
+"say": "La primera idea es esta: enunciado (Problemas 3 y 4 del tema 7) a) Acero hipoeutectoide de 0,4 %C enfriado desde 940 °C hasta justo por encima de 727 °C: % de austenita y de ferrita proeutectoide; y justo por debajo, % de ferrita eutectoide y de cementita. b) Acero hipereutectoide de 1,2 %C: cementita proeutectoide y austenita por encima de 727 °C. ✓ Ver solución paso a paso a) Por ENCIMA de 727 °C (fases α y γ, extremos 0,022 y 0,77): %γ=(0,4-0,022)/(0,77-0,022)×100=50,5 % (el enunciado da 51,2 % usando 0,76) y %α_{pro}=49,5 % (48,8 %). La segunda: por DEBAJO: toda la austenita pasa a perlita. Y la tercera: fases totales: %Fe_{3}C=(0,4-0,022)/6,648×100=5,7 % ✓ y %α_{total}=94,3 %, de la cual la eutectoide (dentro de la perlita) es 94,3-49,5=44,8 % (45,5 % oficial). b) Hipereutectoide 1,2 %C por encima de 727 °C (extremos 0,77 y 6,67): %Fe_{3}C_{pro}=(1,2-0,77)/(6,67-0,77)×100=7,3 % ✓ y %γ=92,7 % ✓.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Problemas 3 y 4 del tema 7) a) Acero hipoeutectoide de 0,4 %C enfriado desde 940 °C…",
+"Por DEBAJO: toda la austenita pasa a perlita.",
+"Fases totales: %Fe_{3}C=(0,4-0,022)/6,648×100=5,7 % ✓ y %α_{total}=94,3 %, de la cual la…"
+]
 },
 {
 "t": "end",
@@ -2260,6 +2586,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: Interpretar las curvas TTT y CCT, describir recocido, normalizado, temple y revenido, explicar martensita y bainita, y manejar…",
 "say": "En un minuto, lo esencial de tratamientos térmicos. Objetivo: Interpretar las curvas TTT y CCT, describir recocido, normalizado, temple y revenido, explicar martensita y bainita, y manejar templabilidad y el ensayo Jominy. Los tratamientos térmicos modifican la microestructura sin cambiar la composición."
+},
+{
+"t": "img",
+"src": "reels-img/t8-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El revenido libera tensiones y precipita carburos; se elige la temperatura según la combinación dureza-tenacidad deseada.",
+"say": "Mira esta figura del tema. El revenido libera tensiones y precipita carburos; se elige la temperatura según la combinación dureza-tenacidad deseada."
 },
 {
 "t": "steps",
@@ -2302,16 +2636,30 @@ window.REELS = [
 "say": "Vamos con los tres grandes tratamientos térmicos. Un tratamiento térmico es un ciclo de calentamiento, permanencia y enfriamiento que cambia la estructura sin cambiar la forma. Recocido : calentar y enfriar lentamente en el horno (blanda, homogénea, sin tensiones)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t8-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Los tres grandes tratamientos…",
 "items": [
-"Un tratamiento térmico es un ciclo de calentamiento, permanencia y enfriamiento que cambia la…",
-"Recocido : calentar y enfriar lentamente en el horno (blanda, homogénea, sin tensiones).",
+"Un tratamiento térmico es un ciclo de calentamiento, permanencia y enfriamiento…",
+"Recocido : calentar y enfriar lentamente en el horno (blanda, homogénea, sin…",
 "Normalizado : enfriar al aire (grano fino, resistencia algo mayor)."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un tratamiento térmico es un ciclo de calentamiento, permanencia y enfriamiento que cambia la estructura sin cambiar la forma. La segunda: recocido : calentar y enfriar lentamente en el horno (blanda, homogénea, sin tensiones). Y la tercera: normalizado : enfriar al aire (grano fino, resistencia algo mayor)."
+"say": "La primera idea es esta: un tratamiento térmico es un ciclo de calentamiento, permanencia y enfriamiento que cambia la estructura sin cambiar la forma. La segunda: recocido : calentar y enfriar lentamente en el horno (blanda, homogénea, sin tensiones). Y la tercera: normalizado : enfriar al aire (grano fino, resistencia algo mayor).",
+"_head": "En pocas ideas",
+"_items": [
+"Un tratamiento térmico es un ciclo de calentamiento, permanencia y enfriamiento que cambia la…",
+"Recocido : calentar y enfriar lentamente en el horno (blanda, homogénea, sin tensiones).",
+"Normalizado : enfriar al aire (grano fino, resistencia algo mayor)."
+]
 },
 {
 "t": "end",
@@ -2341,16 +2689,30 @@ window.REELS = [
 "say": "Vamos con curvas TTT y templabilidad. La curva TTT (o curva en «S») indica en qué tiempo y a qué temperatura se transforma la austenita en perlita o bainita. Para obtener martensita hay que enfriar tan deprisa que se evite la «nariz» de la curva: la velocidad crítica de temple."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t8-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Para obtener martensita hay que enfriar tan deprisa que la trayectoria no toque la zona donde se forman perlita y bainita.",
+"say": "Mira esta figura del tema. Para obtener martensita hay que enfriar tan deprisa que la trayectoria no toque la zona donde se forman perlita y bainita."
+},
+{
+"t": "mapa",
+"head": "Curvas TTT y templabilidad",
 "items": [
-"La curva TTT (o curva en «S») indica en qué tiempo y a qué temperatura se transforma la…",
-"Para obtener martensita hay que enfriar tan deprisa que se evite la «nariz» de la curva: la…",
-"Por debajo de la temperatura M_{s} la austenita se transforma en martensita sin difusión."
+"La curva TTT (o curva en «S») indica en qué tiempo y a qué temperatura se…",
+"Para obtener martensita hay que enfriar tan deprisa que se evite la «nariz» de…",
+"Por debajo de la temperatura M_{s} la austenita se transforma en martensita sin…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la curva TTT (o curva en «S») indica en qué tiempo y a qué temperatura se transforma la austenita en perlita o bainita. La segunda: para obtener martensita hay que enfriar tan deprisa que se evite la «nariz» de la curva: la velocidad crítica de temple. Y la tercera: por debajo de la temperatura M_{s} la austenita se transforma en martensita sin difusión."
+"say": "La primera idea es esta: la curva TTT (o curva en «S») indica en qué tiempo y a qué temperatura se transforma la austenita en perlita o bainita. La segunda: para obtener martensita hay que enfriar tan deprisa que se evite la «nariz» de la curva: la velocidad crítica de temple. Y la tercera: por debajo de la temperatura M_{s} la austenita se transforma en martensita sin difusión.",
+"_head": "En pocas ideas",
+"_items": [
+"La curva TTT (o curva en «S») indica en qué tiempo y a qué temperatura se transforma la…",
+"Para obtener martensita hay que enfriar tan deprisa que se evite la «nariz» de la curva: la…",
+"Por debajo de la temperatura M_{s} la austenita se transforma en martensita sin difusión."
+]
 },
 {
 "t": "end",
@@ -2515,16 +2877,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Problemas 1 y 2 del tema 8, con solución oficial) a) Con la TTT de un acero eutectoide, describir el tratamiento isotérmico para obtener 32 HRc. b) Austenizar a 750 °C, enfriar rápido a 250 °C, mantener 15 min y enfriar al aire: ¿se obtiene bainita? ✓ Ver solución paso a paso a) 32 HRc corresponde a transformación a 650 °C, donde el inicio de la perlita (Ps) está a 4 s y el final (Pf) a 40 s. Microestructura final: perlita de tamaño medio, 32 HRc. b) Tras austenizar hay 100 % γ."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Problemas 1 y 2 del tema 8, con solución oficial) a) Con la TTT de un acero…",
-"Tratamiento: 1) austenizar por encima de 727 °C, 1 h (100 % austenita); 2) enfriar rápido a…",
-"Microestructura final: perlita de tamaño medio , 32 HRc. b) Tras austenizar hay 100 % γ."
+"Enunciado (Problemas 1 y 2 del tema 8, con solución oficial) a) Con la TTT de…",
+"Tratamiento: 1) austenizar por encima de 727 °C, 1 h (100 % austenita); 2)…",
+"Microestructura final: perlita de tamaño medio , 32 HRc. b) Tras austenizar hay…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Problemas 1 y 2 del tema 8, con solución oficial) a) Con la TTT de un acero eutectoide, describir el tratamiento isotérmico para obtener 32 HRc. b) Austenizar a 750 °C, enfriar rápido a 250 °C, mantener 15 min y enfriar al aire: ¿se obtiene bainita? ✓ Ver solución paso a paso a) 32 HRc corresponde a transformación a 650 °C, donde el inicio de la perlita (Ps) está a 4 s y el final (Pf) a 40 s. La segunda: tratamiento: 1) austenizar por encima de 727 °C, 1 h (100 % austenita); 2) enfriar rápido a 650 °C y mantener al menos 40 s (a los 4 s empieza a nuclear la perlita y a los 40-50 s está completa: 100 % perlita media); 3) enfriar al aire hasta ambiente, sin cambios. Y la tercera: microestructura final: perlita de tamaño medio, 32 HRc. b) Tras austenizar hay 100 % γ."
+"say": "La primera idea es esta: enunciado (Problemas 1 y 2 del tema 8, con solución oficial) a) Con la TTT de un acero eutectoide, describir el tratamiento isotérmico para obtener 32 HRc. b) Austenizar a 750 °C, enfriar rápido a 250 °C, mantener 15 min y enfriar al aire: ¿se obtiene bainita? ✓ Ver solución paso a paso a) 32 HRc corresponde a transformación a 650 °C, donde el inicio de la perlita (Ps) está a 4 s y el final (Pf) a 40 s. La segunda: tratamiento: 1) austenizar por encima de 727 °C, 1 h (100 % austenita); 2) enfriar rápido a 650 °C y mantener al menos 40 s (a los 4 s empieza a nuclear la perlita y a los 40-50 s está completa: 100 % perlita media); 3) enfriar al aire hasta ambiente, sin cambios. Y la tercera: microestructura final: perlita de tamaño medio, 32 HRc. b) Tras austenizar hay 100 % γ.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Problemas 1 y 2 del tema 8, con solución oficial) a) Con la TTT de un acero…",
+"Tratamiento: 1) austenizar por encima de 727 °C, 1 h (100 % austenita); 2) enfriar rápido a…",
+"Microestructura final: perlita de tamaño medio , 32 HRc. b) Tras austenizar hay 100 % γ."
+]
 },
 {
 "t": "end",
@@ -2594,16 +2962,30 @@ window.REELS = [
 "say": "Vamos con designación de aceros. En la norma UNE/EN, un acero al carbono se designa por su contenido en carbono: C45 → 0,45 %C. En los aleados, el primer número es el %C ×100 y las letras indican los aleantes, con cifras que son su % multiplicado por un factor (4 para Cr, Co, Mn, Ni, Si, W; 10 para Al, Cu, Mo, Ti, V; 100 para P, S, C, N): 34CrMo4 → 0,34 %C, 4/4 = 1 % Cr y Mo."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t9-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Pequeñas variaciones en el contenido de carbono cambian mucho las propiedades; por eso se clasifican por %C.",
+"say": "Mira esta figura del tema. Pequeñas variaciones en el contenido de carbono cambian mucho las propiedades; por eso se clasifican por %C."
+},
+{
+"t": "mapa",
+"head": "Designación de aceros",
 "items": [
-"En la norma UNE/EN, un acero al carbono se designa por su contenido en carbono: C45 → 0,45 %C.",
-"En los aleados , el primer número es el %C ×100 y las letras indican los aleantes, con cifras…",
-"Los inoxidables llevan al menos 10,5 % de Cr, que forma una capa pasiva de óxido."
+"En la norma UNE/EN, un acero al carbono se designa por su contenido en carbono…",
+"En los aleados , el primer número es el %C ×100 y las letras indican los…",
+"Los inoxidables llevan al menos 10,5 % de Cr, que forma una capa pasiva de…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en la norma UNE/EN, un acero al carbono se designa por su contenido en carbono: C45 → 0,45 %C. La segunda: en los aleados, el primer número es el %C ×100 y las letras indican los aleantes, con cifras que son su % multiplicado por un factor (4 para Cr, Co, Mn, Ni, Si, W; 10 para Al, Cu, Mo, Ti, V; 100 para P, S, C, N): 34CrMo4 → 0,34 %C, 4/4 = 1 % Cr y Mo. Y la tercera: los inoxidables llevan al menos 10,5 % de Cr, que forma una capa pasiva de óxido."
+"say": "La primera idea es esta: en la norma UNE/EN, un acero al carbono se designa por su contenido en carbono: C45 → 0,45 %C. La segunda: en los aleados, el primer número es el %C ×100 y las letras indican los aleantes, con cifras que son su % multiplicado por un factor (4 para Cr, Co, Mn, Ni, Si, W; 10 para Al, Cu, Mo, Ti, V; 100 para P, S, C, N): 34CrMo4 → 0,34 %C, 4/4 = 1 % Cr y Mo. Y la tercera: los inoxidables llevan al menos 10,5 % de Cr, que forma una capa pasiva de óxido.",
+"_head": "En pocas ideas",
+"_items": [
+"En la norma UNE/EN, un acero al carbono se designa por su contenido en carbono: C45 → 0,45 %C.",
+"En los aleados , el primer número es el %C ×100 y las letras indican los aleantes, con cifras…",
+"Los inoxidables llevan al menos 10,5 % de Cr, que forma una capa pasiva de óxido."
+]
 },
 {
 "t": "end",
@@ -2633,16 +3015,30 @@ window.REELS = [
 "say": "Vamos con aceros y fundiciones: qué cambia. Los aceros tienen < 2,1 %C y se forjan o laminan; las fundiciones (2,1–6,67 %C) se moldean porque funden a menor temperatura. Los inoxidables, aceros de herramientas y aceros microaleados completan la familia."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t9-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En la fundición gris el grafito aparece en láminas; añadiendo magnesio se obtiene fundición nodular, más tenaz.",
+"say": "Mira esta figura del tema. En la fundición gris el grafito aparece en láminas; añadiendo magnesio se obtiene fundición nodular, más tenaz."
+},
+{
+"t": "mapa",
+"head": "Aceros y fundiciones: qué cambia",
 "items": [
-"Los aceros tienen < 2,1 %C y se forjan o laminan; las fundiciones (2,1–6,67 %C) se moldean…",
-"La forma del carbono las diferencia: gris (láminas de grafito, buena amortiguación y…",
-"Los inoxidables, aceros de herramientas y aceros microaleados completan la familia."
+"Los aceros tienen < 2,1 %C y se forjan o laminan; las fundiciones (2,1–6,67 %C)…",
+"La forma del carbono las diferencia: gris (láminas de grafito, buena…",
+"Los inoxidables, aceros de herramientas y aceros microaleados completan la…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: los aceros tienen < 2,1 %C y se forjan o laminan; las fundiciones (2,1–6,67 %C) se moldean porque funden a menor temperatura. La segunda: la forma del carbono las diferencia: gris (láminas de grafito, buena amortiguación y mecanizado, frágil), nodular (esferas de grafito por adición de Mg: resistente y dúctil), blanca (carbono como cementita: dura y frágil) y maleable (tratada para dar grafito en rosetas). Y la tercera: los inoxidables, aceros de herramientas y aceros microaleados completan la familia."
+"say": "La primera idea es esta: los aceros tienen < 2,1 %C y se forjan o laminan; las fundiciones (2,1–6,67 %C) se moldean porque funden a menor temperatura. La segunda: la forma del carbono las diferencia: gris (láminas de grafito, buena amortiguación y mecanizado, frágil), nodular (esferas de grafito por adición de Mg: resistente y dúctil), blanca (carbono como cementita: dura y frágil) y maleable (tratada para dar grafito en rosetas). Y la tercera: los inoxidables, aceros de herramientas y aceros microaleados completan la familia.",
+"_head": "En pocas ideas",
+"_items": [
+"Los aceros tienen < 2,1 %C y se forjan o laminan; las fundiciones (2,1–6,67 %C) se moldean…",
+"La forma del carbono las diferencia: gris (láminas de grafito, buena amortiguación y…",
+"Los inoxidables, aceros de herramientas y aceros microaleados completan la familia."
+]
 },
 {
 "t": "end",
@@ -2805,16 +3201,30 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Tipo cuestión de examen) Identificar y justificar: a) 42CrMo4; b) X5CrNi18-10; c) S275JR; d) GJS-400-15; y decir qué tratamiento se aplicaría en cada caso. ✓ Ver solución paso a paso a) 42CrMo4 : acero aleado al Cr-Mo con 0,42 %C, medio carbono. Se bonifica (temple + revenido): ejes, bielas, engranajes con alta resistencia y buena tenacidad."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t9-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Tipo cuestión de examen) Identificar y justificar: a) 42CrMo4; b) X5CrNi18-10; c)…",
-"Se bonifica (temple + revenido): ejes, bielas, engranajes con alta resistencia y buena…",
-"El Mo mejora la templabilidad y evita la fragilidad de revenido. b) X5CrNi18-10 : inoxidable…"
+"Enunciado (Tipo cuestión de examen) Identificar y justificar: a) 42CrMo4; b)…",
+"Se bonifica (temple + revenido): ejes, bielas, engranajes con alta resistencia…",
+"El Mo mejora la templabilidad y evita la fragilidad de revenido. b) X5CrNi18-10…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Tipo cuestión de examen) Identificar y justificar: a) 42CrMo4; b) X5CrNi18-10; c) S275JR; d) GJS-400-15; y decir qué tratamiento se aplicaría en cada caso. ✓ Ver solución paso a paso a) 42CrMo4 : acero aleado al Cr-Mo con 0,42 %C, medio carbono. La segunda: se bonifica (temple + revenido): ejes, bielas, engranajes con alta resistencia y buena tenacidad. Y la tercera: el Mo mejora la templabilidad y evita la fragilidad de revenido. b) X5CrNi18-10 : inoxidable austenítico (0,05 %C, 18 %Cr, 10 %Ni), el clásico AISI 304."
+"say": "La primera idea es esta: enunciado (Tipo cuestión de examen) Identificar y justificar: a) 42CrMo4; b) X5CrNi18-10; c) S275JR; d) GJS-400-15; y decir qué tratamiento se aplicaría en cada caso. ✓ Ver solución paso a paso a) 42CrMo4 : acero aleado al Cr-Mo con 0,42 %C, medio carbono. La segunda: se bonifica (temple + revenido): ejes, bielas, engranajes con alta resistencia y buena tenacidad. Y la tercera: el Mo mejora la templabilidad y evita la fragilidad de revenido. b) X5CrNi18-10 : inoxidable austenítico (0,05 %C, 18 %Cr, 10 %Ni), el clásico AISI 304.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Tipo cuestión de examen) Identificar y justificar: a) 42CrMo4; b) X5CrNi18-10; c)…",
+"Se bonifica (temple + revenido): ejes, bielas, engranajes con alta resistencia y buena…",
+"El Mo mejora la templabilidad y evita la fragilidad de revenido. b) X5CrNi18-10 : inoxidable…"
+]
 },
 {
 "t": "end",
@@ -2844,16 +3254,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de aleaciones no férreas. Objetivo: Conocer las familias de aluminio, cobre, titanio, magnesio, níquel y zinc, sus mecanismos de endurecimiento y las aplicaciones típicas. Aluminio: (ρ = 2,7, FCC, no templable por martensita): se endurece por disolución sólida, deformación en frío y, en las series tratables térmicamente, por precipitación (envejecimiento)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Aleaciones no férreas",
 "items": [
-"Objetivo: Conocer las familias de aluminio, cobre, titanio, magnesio, níquel y zinc, sus…",
-"Aluminio: (ρ = 2,7, FCC, no templable por martensita): se endurece por disolución sólida …",
-"Series: 1xxx (puro, conductor), 2xxx (Al-Cu, duraluminio, aeronáutica, tratable), 3xxx…"
+"Objetivo: Conocer las familias de aluminio, cobre, titanio, magnesio, níquel y…",
+"Aluminio: (ρ = 2,7, FCC, no templable por martensita): se endurece por…",
+"Series: 1xxx (puro, conductor), 2xxx (Al-Cu, duraluminio, aeronáutica…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Conocer las familias de aluminio, cobre, titanio, magnesio, níquel y zinc, sus mecanismos de endurecimiento y las aplicaciones típicas. La segunda: aluminio: (ρ = 2,7, FCC, no templable por martensita): se endurece por disolución sólida, deformación en frío y, en las series tratables térmicamente, por precipitación (envejecimiento). Y la tercera: series: 1xxx (puro, conductor), 2xxx (Al-Cu, duraluminio, aeronáutica, tratable), 3xxx (Al-Mn), 4xxx (Al-Si, fundición y soldadura), 5xxx (Al-Mg, marino), 6xxx (Al-Mg-Si, perfiles extruidos, tratable), 7xxx (Al-Zn-Mg, el más resistente, tratable)."
+"say": "La primera idea es esta: objetivo: Conocer las familias de aluminio, cobre, titanio, magnesio, níquel y zinc, sus mecanismos de endurecimiento y las aplicaciones típicas. La segunda: aluminio: (ρ = 2,7, FCC, no templable por martensita): se endurece por disolución sólida, deformación en frío y, en las series tratables térmicamente, por precipitación (envejecimiento). Y la tercera: series: 1xxx (puro, conductor), 2xxx (Al-Cu, duraluminio, aeronáutica, tratable), 3xxx (Al-Mn), 4xxx (Al-Si, fundición y soldadura), 5xxx (Al-Mg, marino), 6xxx (Al-Mg-Si, perfiles extruidos, tratable), 7xxx (Al-Zn-Mg, el más resistente, tratable).",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Conocer las familias de aluminio, cobre, titanio, magnesio, níquel y zinc, sus…",
+"Aluminio: (ρ = 2,7, FCC, no templable por martensita): se endurece por disolución sólida …",
+"Series: 1xxx (puro, conductor), 2xxx (Al-Cu, duraluminio, aeronáutica, tratable), 3xxx…"
+]
 },
 {
 "t": "end",
@@ -2883,16 +3299,22 @@ window.REELS = [
 "say": "Vamos con aluminio, cobre, titanio y magnesio. El aluminio es ligero (2,7 g/cm³), conductor y resistente a la corrosión por su capa de alúmina; se endurece por aleación y tratamiento térmico (series 2xxx Cu, 5xxx Mg, 6xxx Mg-Si, 7xxx Zn). El cobre es el mejor conductor después de la plata; sus aleaciones: latón (Cu–Zn) y bronce (Cu–Sn)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Aluminio, cobre, titanio y…",
 "items": [
-"El aluminio es ligero (2,7 g/cm³), conductor y resistente a la corrosión por su capa de…",
-"El cobre es el mejor conductor después de la plata; sus aleaciones: latón (Cu–Zn) y bronce…",
-"El titanio tiene excelente relación resistencia/peso y resiste la corrosión; el magnesio es el…"
+"El aluminio es ligero (2,7 g/cm³), conductor y resistente a la corrosión por su…",
+"El cobre es el mejor conductor después de la plata; sus aleaciones: latón…",
+"El titanio tiene excelente relación resistencia/peso y resiste la corrosión; el…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el aluminio es ligero (2,7 g/cm³), conductor y resistente a la corrosión por su capa de alúmina; se endurece por aleación y tratamiento térmico (series 2xxx Cu, 5xxx Mg, 6xxx Mg-Si, 7xxx Zn). La segunda: el cobre es el mejor conductor después de la plata; sus aleaciones: latón (Cu–Zn) y bronce (Cu–Sn). Y la tercera: el titanio tiene excelente relación resistencia/peso y resiste la corrosión; el magnesio es el metal estructural más ligero."
+"say": "La primera idea es esta: el aluminio es ligero (2,7 g/cm³), conductor y resistente a la corrosión por su capa de alúmina; se endurece por aleación y tratamiento térmico (series 2xxx Cu, 5xxx Mg, 6xxx Mg-Si, 7xxx Zn). La segunda: el cobre es el mejor conductor después de la plata; sus aleaciones: latón (Cu–Zn) y bronce (Cu–Sn). Y la tercera: el titanio tiene excelente relación resistencia/peso y resiste la corrosión; el magnesio es el metal estructural más ligero.",
+"_head": "En pocas ideas",
+"_items": [
+"El aluminio es ligero (2,7 g/cm³), conductor y resistente a la corrosión por su capa de…",
+"El cobre es el mejor conductor después de la plata; sus aleaciones: latón (Cu–Zn) y bronce…",
+"El titanio tiene excelente relación resistencia/peso y resiste la corrosión; el magnesio es el…"
+]
 },
 {
 "t": "end",
@@ -2922,15 +3344,20 @@ window.REELS = [
 "say": "Vamos con endurecimiento por precipitación. Es el tratamiento clave de las aleaciones de aluminio (T6): (1) solubilización (calentar para disolver el soluto en una sola fase), (2) temple (enfriar rápido: queda una solución sólida sobresaturada) y (3) envejecimiento (a temperatura moderada, precipitan partículas finas que bloquean dislocaciones). Si se envejece demasiado, las partículas engruesan y la aleación se ablanda (sobreenvejecimiento)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Endurecimiento por precipitación",
 "items": [
-"Es el tratamiento clave de las aleaciones de aluminio (T6): (1) solubilización (calentar para…",
+"Es el tratamiento clave de las aleaciones de aluminio (T6): (1) solubilización…",
 "Si se envejece demasiado, las partículas engruesan y la aleación se ablanda…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: es el tratamiento clave de las aleaciones de aluminio (T6): (1) solubilización (calentar para disolver el soluto en una sola fase), (2) temple (enfriar rápido: queda una solución sólida sobresaturada) y (3) envejecimiento (a temperatura moderada, precipitan partículas finas que bloquean dislocaciones). La segunda: si se envejece demasiado, las partículas engruesan y la aleación se ablanda (sobreenvejecimiento)."
+"say": "La primera idea es esta: es el tratamiento clave de las aleaciones de aluminio (T6): (1) solubilización (calentar para disolver el soluto en una sola fase), (2) temple (enfriar rápido: queda una solución sólida sobresaturada) y (3) envejecimiento (a temperatura moderada, precipitan partículas finas que bloquean dislocaciones). La segunda: si se envejece demasiado, las partículas engruesan y la aleación se ablanda (sobreenvejecimiento).",
+"_head": "En pocas ideas",
+"_items": [
+"Es el tratamiento clave de las aleaciones de aluminio (T6): (1) solubilización (calentar para…",
+"Si se envejece demasiado, las partículas engruesan y la aleación se ablanda…"
+]
 },
 {
 "t": "end",
@@ -2957,6 +3384,14 @@ window.REELS = [
 "d": 6,
 "cap": "Designación: la primera cifra indica el aleante principal (2xxx Cu, 5xxx Mg, 6xxx Mg-Si, 7xxx Zn).",
 "say": "Vamos con aleaciones de aluminio. Designación: la primera cifra indica el aleante principal (2xxx Cu, 5xxx Mg, 6xxx Mg-Si, 7xxx Zn)."
+},
+{
+"t": "img",
+"src": "reels-img/t10-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Los precipitados nanométricos del tratamiento de envejecimiento son el origen de la resistencia de aleaciones como el duraluminio.",
+"say": "Mira esta figura del tema. Los precipitados nanométricos del tratamiento de envejecimiento son el origen de la resistencia de aleaciones como el duraluminio."
 },
 {
 "t": "steps",
@@ -3003,6 +3438,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con cobre, titanio, magnesio y otros."
+},
+{
+"t": "img",
+"src": "reels-img/t10-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Las aleaciones no férreas se eligen por una propiedad destacada: ligereza, conductividad, resistencia a la corrosión o comportamiento a alta…",
+"say": "Mira esta figura del tema. Las aleaciones no férreas se eligen por una propiedad destacada: ligereza, conductividad, resistencia a la corrosión o comportamiento a alta temperatura."
 },
 {
 "t": "steps",
@@ -3091,16 +3534,30 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Tipo examen) Hay que fabricar el bastidor de un dron (rigidez máxima con mínimo peso), un radiador (conductividad), una prótesis de cadera y un depósito de agua de mar. Elegir material y justificar. ✓ Ver solución paso a paso Bastidor de dron : compuesto epoxi-carbono (E ≈ 70-150 GPa con ρ ≈ 1,6) o Al 7075-T6 si se exige mecanizado y coste bajo: ambos maximizan E^{1/2}/ρ."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t10-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Tipo examen) Hay que fabricar el bastidor de un dron (rigidez máxima con mínimo…",
-"Elegir material y justificar. ✓ Ver solución paso a paso Bastidor de dron : compuesto…",
-"Radiador : Al puro o 3xxx (buena conductividad térmica, ligero, barato y conformable) o Cu si…"
+"Enunciado (Tipo examen) Hay que fabricar el bastidor de un dron (rigidez máxima…",
+"Elegir material y justificar. ✓ Ver solución paso a paso Bastidor de dron …",
+"Radiador : Al puro o 3xxx (buena conductividad térmica, ligero, barato y…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Tipo examen) Hay que fabricar el bastidor de un dron (rigidez máxima con mínimo peso), un radiador (conductividad), una prótesis de cadera y un depósito de agua de mar. La segunda: elegir material y justificar. ✓ Ver solución paso a paso Bastidor de dron : compuesto epoxi-carbono (E ≈ 70-150 GPa con ρ ≈ 1,6) o Al 7075-T6 si se exige mecanizado y coste bajo: ambos maximizan E^{1/2}/ρ. Y la tercera: radiador : Al puro o 3xxx (buena conductividad térmica, ligero, barato y conformable) o Cu si la conductividad es crítica (más caro y pesado)."
+"say": "La primera idea es esta: enunciado (Tipo examen) Hay que fabricar el bastidor de un dron (rigidez máxima con mínimo peso), un radiador (conductividad), una prótesis de cadera y un depósito de agua de mar. La segunda: elegir material y justificar. ✓ Ver solución paso a paso Bastidor de dron : compuesto epoxi-carbono (E ≈ 70-150 GPa con ρ ≈ 1,6) o Al 7075-T6 si se exige mecanizado y coste bajo: ambos maximizan E^{1/2}/ρ. Y la tercera: radiador : Al puro o 3xxx (buena conductividad térmica, ligero, barato y conformable) o Cu si la conductividad es crítica (más caro y pesado).",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Tipo examen) Hay que fabricar el bastidor de un dron (rigidez máxima con mínimo…",
+"Elegir material y justificar. ✓ Ver solución paso a paso Bastidor de dron : compuesto…",
+"Radiador : Al puro o 3xxx (buena conductividad térmica, ligero, barato y conformable) o Cu si…"
+]
 },
 {
 "t": "end",
@@ -3130,16 +3587,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de polímeros, cerámicos y materiales compuestos. Objetivo: Clasificar polímeros (termoplásticos, termoestables, elastómeros), explicar T_{g} y la cristalinidad, conocer los cerámicos técnicos y aplicar la regla de mezclas en compuestos. Polímeros: macromoléculas de unidades repetidas."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Polímeros, cerámicos y…",
 "items": [
-"Objetivo: Clasificar polímeros (termoplásticos, termoestables, elastómeros), explicar T_{g} y…",
+"Objetivo: Clasificar polímeros (termoplásticos, termoestables, elastómeros)…",
 "Polímeros: macromoléculas de unidades repetidas.",
-"Termoplásticos (cadenas lineales unidas por fuerzas secundarias: PE, PP, PVC, PS, PET, PC, PA…"
+"Termoplásticos (cadenas lineales unidas por fuerzas secundarias: PE, PP, PVC…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Clasificar polímeros (termoplásticos, termoestables, elastómeros), explicar T_{g} y la cristalinidad, conocer los cerámicos técnicos y aplicar la regla de mezclas en compuestos. La segunda: polímeros: macromoléculas de unidades repetidas. Y la tercera: termoplásticos (cadenas lineales unidas por fuerzas secundarias: PE, PP, PVC, PS, PET, PC, PA — se reblandecen al calentar, reciclables, se inyectan); termoestables (red tridimensional con enlaces covalentes cruzados: epoxi, fenólicas, poliéster — no funden, se degradan, no reciclables); elastómeros (cadenas enrolladas con pocos entrecruzamientos por vulcanización : caucho, deformaciones enormes recuperables)."
+"say": "La primera idea es esta: objetivo: Clasificar polímeros (termoplásticos, termoestables, elastómeros), explicar T_{g} y la cristalinidad, conocer los cerámicos técnicos y aplicar la regla de mezclas en compuestos. La segunda: polímeros: macromoléculas de unidades repetidas. Y la tercera: termoplásticos (cadenas lineales unidas por fuerzas secundarias: PE, PP, PVC, PS, PET, PC, PA — se reblandecen al calentar, reciclables, se inyectan); termoestables (red tridimensional con enlaces covalentes cruzados: epoxi, fenólicas, poliéster — no funden, se degradan, no reciclables); elastómeros (cadenas enrolladas con pocos entrecruzamientos por vulcanización : caucho, deformaciones enormes recuperables).",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Clasificar polímeros (termoplásticos, termoestables, elastómeros), explicar T_{g} y…",
+"Polímeros: macromoléculas de unidades repetidas.",
+"Termoplásticos (cadenas lineales unidas por fuerzas secundarias: PE, PP, PVC, PS, PET, PC, PA…"
+]
 },
 {
 "t": "end",
@@ -3169,16 +3632,22 @@ window.REELS = [
 "say": "Vamos con polímeros: cadenas largas. Un polímero es una cadena de muchas unidades repetidas (meros). Su tamaño se mide con el grado de polimerización DP=M_{n}/M_{mero}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Polímeros: cadenas largas",
 "items": [
 "Un polímero es una cadena de muchas unidades repetidas (meros).",
 "Su tamaño se mide con el grado de polimerización DP=M_{n}/M_{mero}.",
-"Los termoplásticos (PE, PVC, PET) se ablandan al calentarlos y se pueden reciclar; los…"
+"Los termoplásticos (PE, PVC, PET) se ablandan al calentarlos y se pueden…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un polímero es una cadena de muchas unidades repetidas (meros). La segunda: su tamaño se mide con el grado de polimerización DP=M_{n}/M_{mero}. Y la tercera: los termoplásticos (PE, PVC, PET) se ablandan al calentarlos y se pueden reciclar; los termoestables (epoxi, baquelita) tienen enlaces cruzados y no se vuelven a fundir; los elastómeros (cauchos) se estiran y recuperan."
+"say": "La primera idea es esta: un polímero es una cadena de muchas unidades repetidas (meros). La segunda: su tamaño se mide con el grado de polimerización DP=M_{n}/M_{mero}. Y la tercera: los termoplásticos (PE, PVC, PET) se ablandan al calentarlos y se pueden reciclar; los termoestables (epoxi, baquelita) tienen enlaces cruzados y no se vuelven a fundir; los elastómeros (cauchos) se estiran y recuperan.",
+"_head": "En pocas ideas",
+"_items": [
+"Un polímero es una cadena de muchas unidades repetidas (meros).",
+"Su tamaño se mide con el grado de polimerización DP=M_{n}/M_{mero}.",
+"Los termoplásticos (PE, PVC, PET) se ablandan al calentarlos y se pueden reciclar; los…"
+]
 },
 {
 "t": "end",
@@ -3208,16 +3677,22 @@ window.REELS = [
 "say": "Vamos con cerámicos y compuestos. Los cerámicos (alúmina, SiC, vidrio) son duros, refractarios y aislantes pero frágiles: se rompen por defectos preexistentes, por lo que su resistencia se trata estadísticamente. Los compuestos combinan una matriz con un refuerzo."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Cerámicos y compuestos",
 "items": [
-"Los cerámicos (alúmina, SiC, vidrio) son duros, refractarios y aislantes pero frágiles: se…",
+"Los cerámicos (alúmina, SiC, vidrio) son duros, refractarios y aislantes pero…",
 "Los compuestos combinan una matriz con un refuerzo.",
-"Con fibras continuas alineadas, el módulo depende de la dirección: isodeformación (carga…"
+"Con fibras continuas alineadas, el módulo depende de la dirección…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: los cerámicos (alúmina, SiC, vidrio) son duros, refractarios y aislantes pero frágiles: se rompen por defectos preexistentes, por lo que su resistencia se trata estadísticamente. La segunda: los compuestos combinan una matriz con un refuerzo. Y la tercera: con fibras continuas alineadas, el módulo depende de la dirección: isodeformación (carga paralela a las fibras) E_{c}=V_{f}E_{f}+V_{m}E_{m}; isotensión (carga perpendicular) 1/E_{c}=V_{f}/E_{f}+V_{m}/E_{m}."
+"say": "La primera idea es esta: los cerámicos (alúmina, SiC, vidrio) son duros, refractarios y aislantes pero frágiles: se rompen por defectos preexistentes, por lo que su resistencia se trata estadísticamente. La segunda: los compuestos combinan una matriz con un refuerzo. Y la tercera: con fibras continuas alineadas, el módulo depende de la dirección: isodeformación (carga paralela a las fibras) E_{c}=V_{f}E_{f}+V_{m}E_{m}; isotensión (carga perpendicular) 1/E_{c}=V_{f}/E_{f}+V_{m}/E_{m}.",
+"_head": "En pocas ideas",
+"_items": [
+"Los cerámicos (alúmina, SiC, vidrio) son duros, refractarios y aislantes pero frágiles: se…",
+"Los compuestos combinan una matriz con un refuerzo.",
+"Con fibras continuas alineadas, el módulo depende de la dirección: isodeformación (carga…"
+]
 },
 {
 "t": "end",
@@ -3245,6 +3720,14 @@ window.REELS = [
 "d": 6,
 "cap": "Las propiedades dependen del peso molecular , el grado de cristalinidad y el entrecruzamiento.",
 "say": "Vamos con polímeros. Las propiedades dependen del peso molecular, el grado de cristalinidad y el entrecruzamiento. La temperatura de transición vítrea T_{g} separa el comportamiento rígido del gomoso."
+},
+{
+"t": "img",
+"src": "reels-img/t11-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El grado de entrecruzamiento marca el comportamiento: sin puentes, termoplástico; muchos, termoestable; pocos, elastómero.",
+"say": "Mira esta figura del tema. El grado de entrecruzamiento marca el comportamiento: sin puentes, termoplástico; muchos, termoestable; pocos, elastómero."
 },
 {
 "t": "steps",
@@ -3284,6 +3767,14 @@ window.REELS = [
 "d": 6,
 "cap": "La resistencia de un cerámico cae al crecer el tamaño de grieta a.",
 "say": "Vamos con cerámicos. La resistencia de un cerámico cae al crecer el tamaño de grieta a. Por eso su resistencia a compresión es mucho mayor que a tracción."
+},
+{
+"t": "img",
+"src": "reels-img/t11-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En la dirección de las fibras el compuesto se comporta casi como el material en paralelo; en la transversal, como en serie.",
+"say": "Mira esta figura del tema. En la dirección de las fibras el compuesto se comporta casi como el material en paralelo; en la transversal, como en serie."
 },
 {
 "t": "tex",
@@ -3393,16 +3884,30 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Tipo examen) Un compuesto de epoxi (E_{m} = 3,5 GPa) con 40 % en volumen de fibra de vidrio (E_{f} = 72 GPa). Calcular el módulo longitudinal y transversal, qué fracción de la carga soporta la fibra y la densidad (ρ_{f} = 2,55, ρ_{m} = 1,20 g/cm³). ✓ Ver solución paso a paso Longitudinal : E_{c}=72·0,4+3,5·0,6=28,8+2,1=30,9 GPa."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t11-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Tipo examen) Un compuesto de epoxi (E_{m} = 3,5 GPa) con 40 % en volumen de fibra…",
-"Calcular el módulo longitudinal y transversal, qué fracción de la carga soporta la fibra y la…",
+"Enunciado (Tipo examen) Un compuesto de epoxi (E_{m} = 3,5 GPa) con 40 % en…",
+"Calcular el módulo longitudinal y transversal, qué fracción de la carga soporta…",
 "Transversal : 1/(E_{c})=0,4/72+0,6/3,5=0,00556+0,17143=0,17699 ⇒ E_{c}=5,65 GPa."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Tipo examen) Un compuesto de epoxi (E_{m} = 3,5 GPa) con 40 % en volumen de fibra de vidrio (E_{f} = 72 GPa). La segunda: calcular el módulo longitudinal y transversal, qué fracción de la carga soporta la fibra y la densidad (ρ_{f} = 2,55, ρ_{m} = 1,20 g/cm³). ✓ Ver solución paso a paso Longitudinal : E_{c}=72·0,4+3,5·0,6=28,8+2,1=30,9 GPa. Y la tercera: transversal : 1/(E_{c})=0,4/72+0,6/3,5=0,00556+0,17143=0,17699 ⇒ E_{c}=5,65 GPa."
+"say": "La primera idea es esta: enunciado (Tipo examen) Un compuesto de epoxi (E_{m} = 3,5 GPa) con 40 % en volumen de fibra de vidrio (E_{f} = 72 GPa). La segunda: calcular el módulo longitudinal y transversal, qué fracción de la carga soporta la fibra y la densidad (ρ_{f} = 2,55, ρ_{m} = 1,20 g/cm³). ✓ Ver solución paso a paso Longitudinal : E_{c}=72·0,4+3,5·0,6=28,8+2,1=30,9 GPa. Y la tercera: transversal : 1/(E_{c})=0,4/72+0,6/3,5=0,00556+0,17143=0,17699 ⇒ E_{c}=5,65 GPa.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Tipo examen) Un compuesto de epoxi (E_{m} = 3,5 GPa) con 40 % en volumen de fibra…",
+"Calcular el módulo longitudinal y transversal, qué fracción de la carga soporta la fibra y la…",
+"Transversal : 1/(E_{c})=0,4/72+0,6/3,5=0,00556+0,17143=0,17699 ⇒ E_{c}=5,65 GPa."
+]
 },
 {
 "t": "end",
@@ -3432,16 +3937,30 @@ window.REELS = [
 "say": "En un minuto, lo esencial de conductividad eléctrica en metales. Objetivo: Relacionar resistividad, movilidad y densidad de portadores, aplicar la regla de Matthiessen y explicar la dependencia con la temperatura, las impurezas y la superconductividad. Ley de Ohm microscópica: J=σ E, con σ=1/ρ."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t12-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Conductividad eléctrica en…",
 "items": [
-"Objetivo: Relacionar resistividad, movilidad y densidad de portadores, aplicar la regla de…",
+"Objetivo: Relacionar resistividad, movilidad y densidad de portadores, aplicar…",
 "Ley de Ohm microscópica: J=σ E, con σ=1/ρ.",
 "Para un conductor: R=ρL/S."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Relacionar resistividad, movilidad y densidad de portadores, aplicar la regla de Matthiessen y explicar la dependencia con la temperatura, las impurezas y la superconductividad. La segunda: ley de Ohm microscópica: J=σ E, con σ=1/ρ. Y la tercera: para un conductor: R=ρL/S."
+"say": "La primera idea es esta: objetivo: Relacionar resistividad, movilidad y densidad de portadores, aplicar la regla de Matthiessen y explicar la dependencia con la temperatura, las impurezas y la superconductividad. La segunda: ley de Ohm microscópica: J=σ E, con σ=1/ρ. Y la tercera: para un conductor: R=ρL/S.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Relacionar resistividad, movilidad y densidad de portadores, aplicar la regla de…",
+"Ley de Ohm microscópica: J=σ E, con σ=1/ρ.",
+"Para un conductor: R=ρL/S."
+]
 },
 {
 "t": "end",
@@ -3471,16 +3990,30 @@ window.REELS = [
 "say": "Vamos con resistividad y conductividad. La resistencia de un conductor depende de su geometría y del material: R=ρL/S (la resistividad ρ en Ω·m es del material; su inversa es la conductividad σ). A nivel microscópico, σ=n|q|μ: número de portadores por su carga y su movilidad (velocidad de arrastre por unidad de campo, v_{d}=μ E)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t12-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Los electrones se dispersan en las vibraciones de la red, en los átomos extraños y en los defectos; cada causa suma su parte.",
+"say": "Mira esta figura del tema. Los electrones se dispersan en las vibraciones de la red, en los átomos extraños y en los defectos; cada causa suma su parte."
+},
+{
+"t": "mapa",
+"head": "Resistividad y conductividad",
 "items": [
-"La resistencia de un conductor depende de su geometría y del material: R=ρL/S (la resistividad…",
-"A nivel microscópico, σ=n|q|μ: número de portadores por su carga y su movilidad (velocidad de…",
+"La resistencia de un conductor depende de su geometría y del material: R=ρL/S…",
+"A nivel microscópico, σ=n|q|μ: número de portadores por su carga y su movilidad…",
 "Los electrones son frenados por vibraciones de la red, impurezas y defectos."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la resistencia de un conductor depende de su geometría y del material: R=ρL/S (la resistividad ρ en Ω·m es del material; su inversa es la conductividad σ). La segunda: A nivel microscópico, σ=n|q|μ: número de portadores por su carga y su movilidad (velocidad de arrastre por unidad de campo, v_{d}=μ E). Y la tercera: los electrones son frenados por vibraciones de la red, impurezas y defectos."
+"say": "La primera idea es esta: la resistencia de un conductor depende de su geometría y del material: R=ρL/S (la resistividad ρ en Ω·m es del material; su inversa es la conductividad σ). La segunda: A nivel microscópico, σ=n|q|μ: número de portadores por su carga y su movilidad (velocidad de arrastre por unidad de campo, v_{d}=μ E). Y la tercera: los electrones son frenados por vibraciones de la red, impurezas y defectos.",
+"_head": "En pocas ideas",
+"_items": [
+"La resistencia de un conductor depende de su geometría y del material: R=ρL/S (la resistividad…",
+"A nivel microscópico, σ=n|q|μ: número de portadores por su carga y su movilidad (velocidad de…",
+"Los electrones son frenados por vibraciones de la red, impurezas y defectos."
+]
 },
 {
 "t": "end",
@@ -3510,16 +4043,22 @@ window.REELS = [
 "say": "Vamos con regla de Matthiessen y Wiedemann–Franz. Matthiessen: las causas de dispersión se suman en la resistividad: ρ=ρ_{t}+ρ_{i}+ρ_{d} (térmica + impurezas + defectos). La térmica crece con la temperatura (ρ=ρ_{20}[1+α(T-20)]); las otras dos no dependen de ella, y por eso la resistividad de un metal impuro tiende a un valor residual a bajas temperaturas."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Regla de Matthiessen y…",
 "items": [
-"Matthiessen: las causas de dispersión se suman en la resistividad: ρ=ρ_{t}+ρ_{i}+ρ_{d}…",
-"La térmica crece con la temperatura (ρ=ρ_{20}[1+α(T-20)]); las otras dos no dependen de ella…",
+"Matthiessen: las causas de dispersión se suman en la resistividad…",
+"La térmica crece con la temperatura (ρ=ρ_{20}[1+α(T-20)]); las otras dos no…",
 "Al aleear aumenta ρ_{i} (por eso el latón conduce peor que el cobre)."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: matthiessen: las causas de dispersión se suman en la resistividad: ρ=ρ_{t}+ρ_{i}+ρ_{d} (térmica + impurezas + defectos). La segunda: la térmica crece con la temperatura (ρ=ρ_{20}[1+α(T-20)]); las otras dos no dependen de ella, y por eso la resistividad de un metal impuro tiende a un valor residual a bajas temperaturas. Y la tercera: al aleear aumenta ρ_{i} (por eso el latón conduce peor que el cobre)."
+"say": "La primera idea es esta: matthiessen: las causas de dispersión se suman en la resistividad: ρ=ρ_{t}+ρ_{i}+ρ_{d} (térmica + impurezas + defectos). La segunda: la térmica crece con la temperatura (ρ=ρ_{20}[1+α(T-20)]); las otras dos no dependen de ella, y por eso la resistividad de un metal impuro tiende a un valor residual a bajas temperaturas. Y la tercera: al aleear aumenta ρ_{i} (por eso el latón conduce peor que el cobre).",
+"_head": "En pocas ideas",
+"_items": [
+"Matthiessen: las causas de dispersión se suman en la resistividad: ρ=ρ_{t}+ρ_{i}+ρ_{d}…",
+"La térmica crece con la temperatura (ρ=ρ_{20}[1+α(T-20)]); las otras dos no dependen de ella…",
+"Al aleear aumenta ρ_{i} (por eso el latón conduce peor que el cobre)."
+]
 },
 {
 "t": "end",
@@ -3585,6 +4124,14 @@ window.REELS = [
 "d": 6,
 "cap": "",
 "say": "Vamos con la resistividad y sus causas."
+},
+{
+"t": "img",
+"src": "reels-img/t12-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Entre colisiones el electrón gana velocidad a favor del campo; los choques con la red lo frenan y fijan una velocidad media.",
+"say": "Mira esta figura del tema. Entre colisiones el electrón gana velocidad a favor del campo; los choques con la red lo frenan y fijan una velocidad media."
 },
 {
 "t": "tex",
@@ -3693,16 +4240,22 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Problema resuelto del bloque IV) Un hilo de cobre de 2 mm de diámetro y 50 m de longitud se conecta a 1,5 V. Con ρ = 1,7·10⁻⁸ Ω·m y n=8,5×10^{28} electrones/m³, hallar R, I, J, la movilidad y la velocidad de deriva. ✓ Ver solución paso a paso S=π(10^{-3})^{2}=3,1416×10^{-6} m²."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Problema resuelto del bloque IV) Un hilo de cobre de 2 mm de diámetro y 50 m de…",
-"Con ρ = 1,7·10⁻⁸ Ω·m y n=8,5×10^{28} electrones/m³, hallar R, I, J, la movilidad y la…",
+"Enunciado (Problema resuelto del bloque IV) Un hilo de cobre de 2 mm de…",
+"Con ρ = 1,7·10⁻⁸ Ω·m y n=8,5×10^{28} electrones/m³, hallar R, I, J, la…",
 "R=(1,7×10^{-8}·50)/(3,1416×10^{-6})=0,271 Ω ⇒ I=1,5/0,271=5,54 A."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Problema resuelto del bloque IV) Un hilo de cobre de 2 mm de diámetro y 50 m de longitud se conecta a 1,5 V. La segunda: con ρ = 1,7·10⁻⁸ Ω·m y n=8,5×10^{28} electrones/m³, hallar R, I, J, la movilidad y la velocidad de deriva. ✓ Ver solución paso a paso S=π(10^{-3})^{2}=3,1416×10^{-6} m². Y la tercera: R=(1,7×10^{-8}·50)/(3,1416×10^{-6})=0,271 Ω ⇒ I=1,5/0,271=5,54 A."
+"say": "La primera idea es esta: enunciado (Problema resuelto del bloque IV) Un hilo de cobre de 2 mm de diámetro y 50 m de longitud se conecta a 1,5 V. La segunda: con ρ = 1,7·10⁻⁸ Ω·m y n=8,5×10^{28} electrones/m³, hallar R, I, J, la movilidad y la velocidad de deriva. ✓ Ver solución paso a paso S=π(10^{-3})^{2}=3,1416×10^{-6} m². Y la tercera: R=(1,7×10^{-8}·50)/(3,1416×10^{-6})=0,271 Ω ⇒ I=1,5/0,271=5,54 A.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Problema resuelto del bloque IV) Un hilo de cobre de 2 mm de diámetro y 50 m de…",
+"Con ρ = 1,7·10⁻⁸ Ω·m y n=8,5×10^{28} electrones/m³, hallar R, I, J, la movilidad y la…",
+"R=(1,7×10^{-8}·50)/(3,1416×10^{-6})=0,271 Ω ⇒ I=1,5/0,271=5,54 A."
+]
 },
 {
 "t": "end",
@@ -3732,16 +4285,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de semiconductividad. Objetivo: Distinguir semiconductores intrínsecos y extrínsecos, calcular conductividad con electrones y huecos, situar el nivel de Fermi y explicar la unión p-n y el efecto Hall. Semiconductor intrínseco: (Si, Ge, GaAs puros): los portadores se crean por excitación térmica a través del gap, siempre en pares electrón-hueco : n=p=n_{i}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Semiconductividad",
 "items": [
-"Objetivo: Distinguir semiconductores intrínsecos y extrínsecos, calcular conductividad con…",
-"Semiconductor intrínseco: (Si, Ge, GaAs puros): los portadores se crean por excitación térmica…",
+"Objetivo: Distinguir semiconductores intrínsecos y extrínsecos, calcular…",
+"Semiconductor intrínseco: (Si, Ge, GaAs puros): los portadores se crean por…",
 "σ=n_{i}e(μ_{e}+μ_{h}), con n_{i}∝exp(-(E_{g})/2kT)."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Distinguir semiconductores intrínsecos y extrínsecos, calcular conductividad con electrones y huecos, situar el nivel de Fermi y explicar la unión p-n y el efecto Hall. La segunda: semiconductor intrínseco: (Si, Ge, GaAs puros): los portadores se crean por excitación térmica a través del gap, siempre en pares electrón-hueco : n=p=n_{i}. Y la tercera: σ=n_{i}e(μ_{e}+μ_{h}), con n_{i}∝exp(-(E_{g})/2kT)."
+"say": "La primera idea es esta: objetivo: Distinguir semiconductores intrínsecos y extrínsecos, calcular conductividad con electrones y huecos, situar el nivel de Fermi y explicar la unión p-n y el efecto Hall. La segunda: semiconductor intrínseco: (Si, Ge, GaAs puros): los portadores se crean por excitación térmica a través del gap, siempre en pares electrón-hueco : n=p=n_{i}. Y la tercera: σ=n_{i}e(μ_{e}+μ_{h}), con n_{i}∝exp(-(E_{g})/2kT).",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Distinguir semiconductores intrínsecos y extrínsecos, calcular conductividad con…",
+"Semiconductor intrínseco: (Si, Ge, GaAs puros): los portadores se crean por excitación térmica…",
+"σ=n_{i}e(μ_{e}+μ_{h}), con n_{i}∝exp(-(E_{g})/2kT)."
+]
 },
 {
 "t": "end",
@@ -3771,16 +4330,22 @@ window.REELS = [
 "say": "Vamos con bandas, huecos y electrones. En un semiconductor, la banda de valencia está llena y la de conducción vacía a 0 K, separadas por una pequeña banda prohibida E_{g} (Si: 1,1 eV; Ge: 0,67; GaAs: 1,42). Al aumentar la temperatura, algunos electrones saltan a la banda de conducción y dejan un hueco : ambos transportan corriente."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Bandas, huecos y electrones",
 "items": [
-"En un semiconductor, la banda de valencia está llena y la de conducción vacía a 0 K, separadas…",
-"Al aumentar la temperatura, algunos electrones saltan a la banda de conducción y dejan un…",
-"En un semiconductor intrínseco, n=p=n_{i} y σ=n_{i}e(μ_{e}+μ_{h}), con n_{i}∝ e^{-E_{g}/2kT}…"
+"En un semiconductor, la banda de valencia está llena y la de conducción vacía a…",
+"Al aumentar la temperatura, algunos electrones saltan a la banda de conducción…",
+"En un semiconductor intrínseco, n=p=n_{i} y σ=n_{i}e(μ_{e}+μ_{h}), con n_{i}∝…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en un semiconductor, la banda de valencia está llena y la de conducción vacía a 0 K, separadas por una pequeña banda prohibida E_{g} (Si: 1,1 eV; Ge: 0,67; GaAs: 1,42). La segunda: al aumentar la temperatura, algunos electrones saltan a la banda de conducción y dejan un hueco : ambos transportan corriente. Y la tercera: en un semiconductor intrínseco, n=p=n_{i} y σ=n_{i}e(μ_{e}+μ_{h}), con n_{i}∝ e^{-E_{g}/2kT}: la conductividad aumenta con la temperatura (al revés que en un metal)."
+"say": "La primera idea es esta: en un semiconductor, la banda de valencia está llena y la de conducción vacía a 0 K, separadas por una pequeña banda prohibida E_{g} (Si: 1,1 eV; Ge: 0,67; GaAs: 1,42). La segunda: al aumentar la temperatura, algunos electrones saltan a la banda de conducción y dejan un hueco : ambos transportan corriente. Y la tercera: en un semiconductor intrínseco, n=p=n_{i} y σ=n_{i}e(μ_{e}+μ_{h}), con n_{i}∝ e^{-E_{g}/2kT}: la conductividad aumenta con la temperatura (al revés que en un metal).",
+"_head": "En pocas ideas",
+"_items": [
+"En un semiconductor, la banda de valencia está llena y la de conducción vacía a 0 K, separadas…",
+"Al aumentar la temperatura, algunos electrones saltan a la banda de conducción y dejan un…",
+"En un semiconductor intrínseco, n=p=n_{i} y σ=n_{i}e(μ_{e}+μ_{h}), con n_{i}∝ e^{-E_{g}/2kT}…"
+]
 },
 {
 "t": "end",
@@ -3810,16 +4375,22 @@ window.REELS = [
 "say": "Vamos con dopado y efecto Hall. Se añaden impurezas para controlar la conductividad: donadoras (P, As en Si) dan electrones (tipo n, σ≈ N_{d}eμ_{e}); aceptoras (B, Al) dan huecos (tipo p, σ≈ N_{a}eμ_{h}). Siempre se cumple la ley de acción de masas np=n_{i}^{2}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Dopado y efecto Hall",
 "items": [
-"Se añaden impurezas para controlar la conductividad: donadoras (P, As en Si) dan electrones…",
+"Se añaden impurezas para controlar la conductividad: donadoras (P, As en Si)…",
 "Siempre se cumple la ley de acción de masas np=n_{i}^{2}.",
-"El efecto Hall (campo magnético perpendicular a la corriente) crea una tensión V_{H}=IB/(nqt)…"
+"El efecto Hall (campo magnético perpendicular a la corriente) crea una tensión…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: se añaden impurezas para controlar la conductividad: donadoras (P, As en Si) dan electrones (tipo n, σ≈ N_{d}eμ_{e}); aceptoras (B, Al) dan huecos (tipo p, σ≈ N_{a}eμ_{h}). La segunda: siempre se cumple la ley de acción de masas np=n_{i}^{2}. Y la tercera: el efecto Hall (campo magnético perpendicular a la corriente) crea una tensión V_{H}=IB/(nqt) cuyo signo dice si los portadores son electrones o huecos y cuyo valor da su concentración."
+"say": "La primera idea es esta: se añaden impurezas para controlar la conductividad: donadoras (P, As en Si) dan electrones (tipo n, σ≈ N_{d}eμ_{e}); aceptoras (B, Al) dan huecos (tipo p, σ≈ N_{a}eμ_{h}). La segunda: siempre se cumple la ley de acción de masas np=n_{i}^{2}. Y la tercera: el efecto Hall (campo magnético perpendicular a la corriente) crea una tensión V_{H}=IB/(nqt) cuyo signo dice si los portadores son electrones o huecos y cuyo valor da su concentración.",
+"_head": "En pocas ideas",
+"_items": [
+"Se añaden impurezas para controlar la conductividad: donadoras (P, As en Si) dan electrones…",
+"Siempre se cumple la ley de acción de masas np=n_{i}^{2}.",
+"El efecto Hall (campo magnético perpendicular a la corriente) crea una tensión V_{H}=IB/(nqt)…"
+]
 },
 {
 "t": "end",
@@ -3847,6 +4418,14 @@ window.REELS = [
 "d": 6,
 "cap": "Lo que importa es cómo están llenas la banda de valencia y la de conducción , y la separación E_{g} entre ellas.",
 "say": "Vamos con las bandas de energía. Al juntar muchos átomos, los niveles de energía se agrupan en bandas. Lo que importa es cómo están llenas la banda de valencia y la de conducción, y la separación E_{g} entre ellas."
+},
+{
+"t": "img",
+"src": "reels-img/t13-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Un metal no tiene hueco entre bandas; un semiconductor lo tiene pequeño; un aislante, muy grande.",
+"say": "Mira esta figura del tema. Un metal no tiene hueco entre bandas; un semiconductor lo tiene pequeño; un aislante, muy grande."
 },
 {
 "t": "steps",
@@ -3947,6 +4526,14 @@ window.REELS = [
 "say": "Vamos con la unión p-n. Es el diodo, y la base de transistores, LED y células solares."
 },
 {
+"t": "img",
+"src": "reels-img/t13-7.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "En la unión se forma una zona vacía de portadores con un campo eléctrico que solo deja pasar la corriente en un sentido.",
+"say": "Mira esta figura del tema. En la unión se forma una zona vacía de portadores con un campo eléctrico que solo deja pasar la corriente en un sentido."
+},
+{
 "t": "tex",
 "label": "La fórmula clave",
 "tex": [
@@ -4045,16 +4632,30 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Problemas resueltos del bloque IV) a) Si intrínseco a 300 K con n_{i}=1,5×10^{16} m⁻³, μ_{e} = 0,135 y μ_{h} = 0,048 m²/V·s: conductividad. b) El mismo Si dopado con 10^{22} átomos/m³ de fósforo: conductividad y posición relativa del nivel de Fermi. c) En una placa de 1 mm de espesor con I = 10 mA y B = 0,5 T se mide V_{H} = +2,5 mV: ¿tipo y densidad de portadores? ✓ Ver solución paso a paso a) σ=1,5×10^{16}·1,602×10^{-19}(0,135+0,048)=4,40×10^{-4} S/m (ρ ≈ 2270 Ω·m: muy mal conductor en estado puro). b) Tipo n con n≈ N_{d}=10^{22}: σ=10^{22}·1,602×10^{-19}·0,135=216 S/m. ¡ 500 000 veces más con una impureza de 1 átomo por cada 5 millones!"
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t13-10.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Problemas resueltos del bloque IV) a) Si intrínseco a 300 K con n_{i}=1,5×10^{16}…",
+"Enunciado (Problemas resueltos del bloque IV) a) Si intrínseco a 300 K con…",
 "¡ 500 000 veces más con una impureza de 1 átomo por cada 5 millones!",
-"Los huecos caen a p=n_{i}^{2}/n=((1,5×10^{16})^{2})/(10^{22})=2,25×10^{10} m⁻³ (despreciables)."
+"Los huecos caen a p=n_{i}^{2}/n=((1,5×10^{16})^{2})/(10^{22})=2,25×10^{10} m⁻³…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Problemas resueltos del bloque IV) a) Si intrínseco a 300 K con n_{i}=1,5×10^{16} m⁻³, μ_{e} = 0,135 y μ_{h} = 0,048 m²/V·s: conductividad. b) El mismo Si dopado con 10^{22} átomos/m³ de fósforo: conductividad y posición relativa del nivel de Fermi. c) En una placa de 1 mm de espesor con I = 10 mA y B = 0,5 T se mide V_{H} = +2,5 mV: ¿tipo y densidad de portadores? ✓ Ver solución paso a paso a) σ=1,5×10^{16}·1,602×10^{-19}(0,135+0,048)=4,40×10^{-4} S/m (ρ ≈ 2270 Ω·m: muy mal conductor en estado puro). b) Tipo n con n≈ N_{d}=10^{22}: σ=10^{22}·1,602×10^{-19}·0,135=216 S/m. La segunda: ¡ 500 000 veces más con una impureza de 1 átomo por cada 5 millones! Y la tercera: los huecos caen a p=n_{i}^{2}/n=((1,5×10^{16})^{2})/(10^{22})=2,25×10^{10} m⁻³ (despreciables)."
+"say": "La primera idea es esta: enunciado (Problemas resueltos del bloque IV) a) Si intrínseco a 300 K con n_{i}=1,5×10^{16} m⁻³, μ_{e} = 0,135 y μ_{h} = 0,048 m²/V·s: conductividad. b) El mismo Si dopado con 10^{22} átomos/m³ de fósforo: conductividad y posición relativa del nivel de Fermi. c) En una placa de 1 mm de espesor con I = 10 mA y B = 0,5 T se mide V_{H} = +2,5 mV: ¿tipo y densidad de portadores? ✓ Ver solución paso a paso a) σ=1,5×10^{16}·1,602×10^{-19}(0,135+0,048)=4,40×10^{-4} S/m (ρ ≈ 2270 Ω·m: muy mal conductor en estado puro). b) Tipo n con n≈ N_{d}=10^{22}: σ=10^{22}·1,602×10^{-19}·0,135=216 S/m. La segunda: ¡ 500 000 veces más con una impureza de 1 átomo por cada 5 millones! Y la tercera: los huecos caen a p=n_{i}^{2}/n=((1,5×10^{16})^{2})/(10^{22})=2,25×10^{10} m⁻³ (despreciables).",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Problemas resueltos del bloque IV) a) Si intrínseco a 300 K con n_{i}=1,5×10^{16}…",
+"¡ 500 000 veces más con una impureza de 1 átomo por cada 5 millones!",
+"Los huecos caen a p=n_{i}^{2}/n=((1,5×10^{16})^{2})/(10^{22})=2,25×10^{10} m⁻³ (despreciables)."
+]
 },
 {
 "t": "end",
@@ -4084,16 +4685,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de aislantes y materiales dieléctricos. Objetivo: Manejar permitividad y constante dieléctrica, los mecanismos de polarización, la rigidez dieléctrica y las pérdidas, y conocer ferroeléctricos y piezoeléctricos. Dieléctrico: material sin portadores libres que se polariza con el campo."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Aislantes y materiales…",
 "items": [
-"Objetivo: Manejar permitividad y constante dieléctrica, los mecanismos de polarización, la…",
+"Objetivo: Manejar permitividad y constante dieléctrica, los mecanismos de…",
 "Dieléctrico: material sin portadores libres que se polariza con el campo.",
-"En un condensador con dieléctrico: C=ε_{r}ε_{0}A/d, es decir, la capacidad se multiplica por…"
+"En un condensador con dieléctrico: C=ε_{r}ε_{0}A/d, es decir, la capacidad se…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: Manejar permitividad y constante dieléctrica, los mecanismos de polarización, la rigidez dieléctrica y las pérdidas, y conocer ferroeléctricos y piezoeléctricos. La segunda: dieléctrico: material sin portadores libres que se polariza con el campo. Y la tercera: en un condensador con dieléctrico: C=ε_{r}ε_{0}A/d, es decir, la capacidad se multiplica por la constante dieléctrica ε_{r} (aire ≈ 1, papel 3, mica 6, agua 80, cerámicos de titanato de bario > 1000)."
+"say": "La primera idea es esta: objetivo: Manejar permitividad y constante dieléctrica, los mecanismos de polarización, la rigidez dieléctrica y las pérdidas, y conocer ferroeléctricos y piezoeléctricos. La segunda: dieléctrico: material sin portadores libres que se polariza con el campo. Y la tercera: en un condensador con dieléctrico: C=ε_{r}ε_{0}A/d, es decir, la capacidad se multiplica por la constante dieléctrica ε_{r} (aire ≈ 1, papel 3, mica 6, agua 80, cerámicos de titanato de bario > 1000).",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: Manejar permitividad y constante dieléctrica, los mecanismos de polarización, la…",
+"Dieléctrico: material sin portadores libres que se polariza con el campo.",
+"En un condensador con dieléctrico: C=ε_{r}ε_{0}A/d, es decir, la capacidad se multiplica por…"
+]
 },
 {
 "t": "end",
@@ -4123,16 +4730,30 @@ window.REELS = [
 "say": "Vamos con dieléctricos: aislantes que se polarizan. Un dieléctrico no conduce, pero sus cargas se desplazan ligeramente bajo un campo eléctrico ( polarización ): esto reduce el campo dentro y permite almacenar más carga. La permitividad relativa ε_{r} mide cuánto: en un condensador plano C=ε_{0}ε_{r}A/d."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t14-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Las cargas del dieléctrico se desplazan y crean un campo opuesto al aplicado: el condensador cabe más carga a igual tensión.",
+"say": "Mira esta figura del tema. Las cargas del dieléctrico se desplazan y crean un campo opuesto al aplicado: el condensador cabe más carga a igual tensión."
+},
+{
+"t": "mapa",
+"head": "Dieléctricos: aislantes que se…",
 "items": [
-"Un dieléctrico no conduce, pero sus cargas se desplazan ligeramente bajo un campo eléctrico (…",
-"La permitividad relativa ε_{r} mide cuánto: en un condensador plano C=ε_{0}ε_{r}A/d.",
-"Mecanismos de polarización: electrónica, iónica, orientacional y de carga espacial; cada uno…"
+"Un dieléctrico no conduce, pero sus cargas se desplazan ligeramente bajo un…",
+"La permitividad relativa ε_{r} mide cuánto: en un condensador plano…",
+"Mecanismos de polarización: electrónica, iónica, orientacional y de carga…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un dieléctrico no conduce, pero sus cargas se desplazan ligeramente bajo un campo eléctrico ( polarización ): esto reduce el campo dentro y permite almacenar más carga. La segunda: la permitividad relativa ε_{r} mide cuánto: en un condensador plano C=ε_{0}ε_{r}A/d. Y la tercera: mecanismos de polarización: electrónica, iónica, orientacional y de carga espacial; cada uno actúa hasta cierta frecuencia, por eso ε_{r} baja al aumentar f."
+"say": "La primera idea es esta: un dieléctrico no conduce, pero sus cargas se desplazan ligeramente bajo un campo eléctrico ( polarización ): esto reduce el campo dentro y permite almacenar más carga. La segunda: la permitividad relativa ε_{r} mide cuánto: en un condensador plano C=ε_{0}ε_{r}A/d. Y la tercera: mecanismos de polarización: electrónica, iónica, orientacional y de carga espacial; cada uno actúa hasta cierta frecuencia, por eso ε_{r} baja al aumentar f.",
+"_head": "En pocas ideas",
+"_items": [
+"Un dieléctrico no conduce, pero sus cargas se desplazan ligeramente bajo un campo eléctrico (…",
+"La permitividad relativa ε_{r} mide cuánto: en un condensador plano C=ε_{0}ε_{r}A/d.",
+"Mecanismos de polarización: electrónica, iónica, orientacional y de carga espacial; cada uno…"
+]
 },
 {
 "t": "end",
@@ -4162,16 +4783,22 @@ window.REELS = [
 "say": "Vamos con rigidez dieléctrica y pérdidas. Si el campo supera la rigidez dieléctrica E_{b} (V/m), el aislante se perfora («ruptura»): la tensión máxima es V_{max}=E_{b}d. Con corriente alterna, parte de la energía se disipa en calor: el factor de pérdidas tanδ mide la relación entre energía perdida y almacenada, con potencia disipada P=V^{2}ω Ctanδ."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Rigidez dieléctrica y pérdidas",
 "items": [
-"Si el campo supera la rigidez dieléctrica E_{b} (V/m), el aislante se perfora («ruptura»): la…",
-"Con corriente alterna, parte de la energía se disipa en calor: el factor de pérdidas tanδ mide…",
+"Si el campo supera la rigidez dieléctrica E_{b} (V/m), el aislante se perfora…",
+"Con corriente alterna, parte de la energía se disipa en calor: el factor de…",
 "Para aislar, interesa tanδ pequeño; para condensadores, ε_{r} alto."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: si el campo supera la rigidez dieléctrica E_{b} (V/m), el aislante se perfora («ruptura»): la tensión máxima es V_{max}=E_{b}d. La segunda: con corriente alterna, parte de la energía se disipa en calor: el factor de pérdidas tanδ mide la relación entre energía perdida y almacenada, con potencia disipada P=V^{2}ω Ctanδ. Y la tercera: para aislar, interesa tanδ pequeño; para condensadores, ε_{r} alto."
+"say": "La primera idea es esta: si el campo supera la rigidez dieléctrica E_{b} (V/m), el aislante se perfora («ruptura»): la tensión máxima es V_{max}=E_{b}d. La segunda: con corriente alterna, parte de la energía se disipa en calor: el factor de pérdidas tanδ mide la relación entre energía perdida y almacenada, con potencia disipada P=V^{2}ω Ctanδ. Y la tercera: para aislar, interesa tanδ pequeño; para condensadores, ε_{r} alto.",
+"_head": "En pocas ideas",
+"_items": [
+"Si el campo supera la rigidez dieléctrica E_{b} (V/m), el aislante se perfora («ruptura»): la…",
+"Con corriente alterna, parte de la energía se disipa en calor: el factor de pérdidas tanδ mide…",
+"Para aislar, interesa tanδ pequeño; para condensadores, ε_{r} alto."
+]
 },
 {
 "t": "end",
@@ -4286,6 +4913,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t14-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Conforme sube la frecuencia, los mecanismos más lentos no logran seguir la oscilación y la permitividad cae por escalones.",
+"say": "Mira esta figura del tema. Conforme sube la frecuencia, los mecanismos más lentos no logran seguir la oscilación y la permitividad cae por escalones."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -4333,16 +4968,30 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Tipo examen) Un condensador plano de placas de 25 cm² separadas 0,1 mm con un dieléctrico de ε_{r} = 4,5 y rigidez 30 kV/mm trabaja a 100 V y 50 Hz con tanδ = 0,002. Calcular C, la energía almacenada, el campo aplicado (¿hay riesgo de ruptura?) y las pérdidas. ✓ Ver solución paso a paso C=(4,5·8,854×10^{-12}·25×10^{-4})/(10^{-4})=9,96×10^{-10} F≈1 nF."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t14-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Tipo examen) Un condensador plano de placas de 25 cm² separadas 0,1 mm con un…",
-"Calcular C, la energía almacenada, el campo aplicado (¿hay riesgo de ruptura?) y las pérdidas.…",
+"Enunciado (Tipo examen) Un condensador plano de placas de 25 cm² separadas 0,1…",
+"Calcular C, la energía almacenada, el campo aplicado (¿hay riesgo de ruptura?)…",
 "U=1/2CV^{2}=1/2·9,96×10^{-10}·100^{2}=4,98 μ J."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Tipo examen) Un condensador plano de placas de 25 cm² separadas 0,1 mm con un dieléctrico de ε_{r} = 4,5 y rigidez 30 kV/mm trabaja a 100 V y 50 Hz con tanδ = 0,002. La segunda: calcular C, la energía almacenada, el campo aplicado (¿hay riesgo de ruptura?) y las pérdidas. ✓ Ver solución paso a paso C=(4,5·8,854×10^{-12}·25×10^{-4})/(10^{-4})=9,96×10^{-10} F≈1 nF. Y la tercera: U=1/2CV^{2}=1/2·9,96×10^{-10}·100^{2}=4,98 μ J."
+"say": "La primera idea es esta: enunciado (Tipo examen) Un condensador plano de placas de 25 cm² separadas 0,1 mm con un dieléctrico de ε_{r} = 4,5 y rigidez 30 kV/mm trabaja a 100 V y 50 Hz con tanδ = 0,002. La segunda: calcular C, la energía almacenada, el campo aplicado (¿hay riesgo de ruptura?) y las pérdidas. ✓ Ver solución paso a paso C=(4,5·8,854×10^{-12}·25×10^{-4})/(10^{-4})=9,96×10^{-10} F≈1 nF. Y la tercera: U=1/2CV^{2}=1/2·9,96×10^{-10}·100^{2}=4,98 μ J.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Tipo examen) Un condensador plano de placas de 25 cm² separadas 0,1 mm con un…",
+"Calcular C, la energía almacenada, el campo aplicado (¿hay riesgo de ruptura?) y las pérdidas.…",
+"U=1/2CV^{2}=1/2·9,96×10^{-10}·100^{2}=4,98 μ J."
+]
 },
 {
 "t": "end",
@@ -4370,6 +5019,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: Distinguir dia, para, ferro, antiferro y ferrimagnetismo, interpretar el ciclo de histéresis y diferenciar materiales magnéticos blandos y…",
 "say": "En un minuto, lo esencial de propiedades magnéticas. Objetivo: Distinguir dia, para, ferro, antiferro y ferrimagnetismo, interpretar el ciclo de histéresis y diferenciar materiales magnéticos blandos y duros. Magnitudes: campo H (A/m), inducción B=μ_{0}(H+M)=μ H, permeabilidad relativa μ_{r}=μ/μ_{0} y susceptibilidad χ_{m}=μ_{r}-1."
+},
+{
+"t": "img",
+"src": "reels-img/t15-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Al invertir el campo, la inducción no vuelve por el mismo camino: la diferencia es energía que se disipa como calor.",
+"say": "Mira esta figura del tema. Al invertir el campo, la inducción no vuelve por el mismo camino: la diferencia es energía que se disipa como calor."
 },
 {
 "t": "steps",
@@ -4412,16 +5069,30 @@ window.REELS = [
 "say": "Vamos con magnetización y tipos de materiales. Un campo H induce una densidad de flujo B=μ_{0}μ_{r}H=μ_{0}(H+M), con M=χ H la magnetización y μ_{r}=1+χ. Según χ: diamagnéticos (χ<0 pequeño, repelen débilmente), paramagnéticos (χ>0 pequeño), y los ferromagnéticos (Fe, Co, Ni), con μ_{r} de miles porque sus momentos magnéticos atómicos se alinean en dominios."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t15-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Solo en los ferromagnéticos los momentos se alinean espontáneamente en dominios; son la base de imanes y transformadores.",
+"say": "Mira esta figura del tema. Solo en los ferromagnéticos los momentos se alinean espontáneamente en dominios; son la base de imanes y transformadores."
+},
+{
+"t": "mapa",
+"head": "Magnetización y tipos de…",
 "items": [
-"Un campo H induce una densidad de flujo B=μ_{0}μ_{r}H=μ_{0}(H+M), con M=χ H la magnetización y…",
-"Según χ: diamagnéticos (χ<0 pequeño, repelen débilmente), paramagnéticos (χ>0 pequeño), y los…",
+"Un campo H induce una densidad de flujo B=μ_{0}μ_{r}H=μ_{0}(H+M), con M=χ H la…",
+"Según χ: diamagnéticos (χ<0 pequeño, repelen débilmente), paramagnéticos (χ>0…",
 "Por encima de la temperatura de Curie (Fe: 770 °C) pierden el ferromagnetismo."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un campo H induce una densidad de flujo B=μ_{0}μ_{r}H=μ_{0}(H+M), con M=χ H la magnetización y μ_{r}=1+χ. La segunda: según χ: diamagnéticos (χ<0 pequeño, repelen débilmente), paramagnéticos (χ>0 pequeño), y los ferromagnéticos (Fe, Co, Ni), con μ_{r} de miles porque sus momentos magnéticos atómicos se alinean en dominios. Y la tercera: por encima de la temperatura de Curie (Fe: 770 °C) pierden el ferromagnetismo."
+"say": "La primera idea es esta: un campo H induce una densidad de flujo B=μ_{0}μ_{r}H=μ_{0}(H+M), con M=χ H la magnetización y μ_{r}=1+χ. La segunda: según χ: diamagnéticos (χ<0 pequeño, repelen débilmente), paramagnéticos (χ>0 pequeño), y los ferromagnéticos (Fe, Co, Ni), con μ_{r} de miles porque sus momentos magnéticos atómicos se alinean en dominios. Y la tercera: por encima de la temperatura de Curie (Fe: 770 °C) pierden el ferromagnetismo.",
+"_head": "En pocas ideas",
+"_items": [
+"Un campo H induce una densidad de flujo B=μ_{0}μ_{r}H=μ_{0}(H+M), con M=χ H la magnetización y…",
+"Según χ: diamagnéticos (χ<0 pequeño, repelen débilmente), paramagnéticos (χ>0 pequeño), y los…",
+"Por encima de la temperatura de Curie (Fe: 770 °C) pierden el ferromagnetismo."
+]
 },
 {
 "t": "end",
@@ -4451,16 +5122,22 @@ window.REELS = [
 "say": "Vamos con histéresis: blandos y duros. La curva B(H) de un ferromagnético es un lazo (histéresis): al desimantar queda una inducción remanente, y hace falta un campo coercitivo para anularla. El área del lazo es la energía perdida por ciclo y por unidad de volumen."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Histéresis: blandos y duros",
 "items": [
-"La curva B(H) de un ferromagnético es un lazo (histéresis): al desimantar queda una inducción…",
+"La curva B(H) de un ferromagnético es un lazo (histéresis): al desimantar queda…",
 "El área del lazo es la energía perdida por ciclo y por unidad de volumen.",
-"Materiales blandos (hierro-silicio, ferritas): lazo estrecho, bajas pérdidas, para…"
+"Materiales blandos (hierro-silicio, ferritas): lazo estrecho, bajas pérdidas…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la curva B(H) de un ferromagnético es un lazo (histéresis): al desimantar queda una inducción remanente, y hace falta un campo coercitivo para anularla. La segunda: el área del lazo es la energía perdida por ciclo y por unidad de volumen. Y la tercera: materiales blandos (hierro-silicio, ferritas): lazo estrecho, bajas pérdidas, para transformadores y motores."
+"say": "La primera idea es esta: la curva B(H) de un ferromagnético es un lazo (histéresis): al desimantar queda una inducción remanente, y hace falta un campo coercitivo para anularla. La segunda: el área del lazo es la energía perdida por ciclo y por unidad de volumen. Y la tercera: materiales blandos (hierro-silicio, ferritas): lazo estrecho, bajas pérdidas, para transformadores y motores.",
+"_head": "En pocas ideas",
+"_items": [
+"La curva B(H) de un ferromagnético es un lazo (histéresis): al desimantar queda una inducción…",
+"El área del lazo es la energía perdida por ciclo y por unidad de volumen.",
+"Materiales blandos (hierro-silicio, ferritas): lazo estrecho, bajas pérdidas, para…"
+]
 },
 {
 "t": "end",
@@ -4635,15 +5312,28 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Tipo examen) Un núcleo de Fe-Si de 1,5·10⁻³ m³ trabaja a 50 Hz con un ciclo de histéresis de área equivalente a 120 J/m³. a) Pérdidas por histéresis. b) Si μ_{r} = 4000, ¿qué H hace falta para B = 1,2 T? c) ¿Por qué el núcleo se construye con chapas y no macizo? ✓ Ver solución paso a paso a) P_{h}=f· A· V=50·120·1,5×10^{-3}=9 W. b) H=B/(μ_{0}μ_{r})=1,2/(4π×10^{-7}·4000)=238,7 A/m (un valor pequeñísimo: eso es ser magnéticamente blando). c) Porque las corrientes de Foucault inducidas en el hierro crecen con el cuadrado del espesor: laminando en chapas finas aisladas entre sí (y añadiendo Si, que aumenta la resistividad) se cortan los caminos de esas corrientes y las pérdidas caen drásticamente. El ciclo estrecho reduce la otra componente, la de histéresis."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t15-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Tipo examen) Un núcleo de Fe-Si de 1,5·10⁻³ m³ trabaja a 50 Hz con un ciclo de…",
+"Enunciado (Tipo examen) Un núcleo de Fe-Si de 1,5·10⁻³ m³ trabaja a 50 Hz con…",
 "El ciclo estrecho reduce la otra componente, la de histéresis."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Tipo examen) Un núcleo de Fe-Si de 1,5·10⁻³ m³ trabaja a 50 Hz con un ciclo de histéresis de área equivalente a 120 J/m³. a) Pérdidas por histéresis. b) Si μ_{r} = 4000, ¿qué H hace falta para B = 1,2 T? c) ¿Por qué el núcleo se construye con chapas y no macizo? ✓ Ver solución paso a paso a) P_{h}=f· A· V=50·120·1,5×10^{-3}=9 W. b) H=B/(μ_{0}μ_{r})=1,2/(4π×10^{-7}·4000)=238,7 A/m (un valor pequeñísimo: eso es ser magnéticamente blando). c) Porque las corrientes de Foucault inducidas en el hierro crecen con el cuadrado del espesor: laminando en chapas finas aisladas entre sí (y añadiendo Si, que aumenta la resistividad) se cortan los caminos de esas corrientes y las pérdidas caen drásticamente. La segunda: el ciclo estrecho reduce la otra componente, la de histéresis."
+"say": "La primera idea es esta: enunciado (Tipo examen) Un núcleo de Fe-Si de 1,5·10⁻³ m³ trabaja a 50 Hz con un ciclo de histéresis de área equivalente a 120 J/m³. a) Pérdidas por histéresis. b) Si μ_{r} = 4000, ¿qué H hace falta para B = 1,2 T? c) ¿Por qué el núcleo se construye con chapas y no macizo? ✓ Ver solución paso a paso a) P_{h}=f· A· V=50·120·1,5×10^{-3}=9 W. b) H=B/(μ_{0}μ_{r})=1,2/(4π×10^{-7}·4000)=238,7 A/m (un valor pequeñísimo: eso es ser magnéticamente blando). c) Porque las corrientes de Foucault inducidas en el hierro crecen con el cuadrado del espesor: laminando en chapas finas aisladas entre sí (y añadiendo Si, que aumenta la resistividad) se cortan los caminos de esas corrientes y las pérdidas caen drásticamente. La segunda: el ciclo estrecho reduce la otra componente, la de histéresis.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Tipo examen) Un núcleo de Fe-Si de 1,5·10⁻³ m³ trabaja a 50 Hz con un ciclo de…",
+"El ciclo estrecho reduce la otra componente, la de histéresis."
+]
 },
 {
 "t": "end",
@@ -4712,16 +5402,22 @@ window.REELS = [
 "say": "Vamos con la corrosión es una pila. Corroerse es oxidarse: el metal pierde electrones (M→M^{n+}+ne^{-}) en el ánodo, mientras en el cátodo otra especie los consume (reducción de O₂ o de H⁺). Hacen falta además un electrolito y un camino eléctrico."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "La corrosión es una pila",
 "items": [
-"Corroerse es oxidarse: el metal pierde electrones (M→M^{n+}+ne^{-}) en el ánodo , mientras en…",
+"Corroerse es oxidarse: el metal pierde electrones (M→M^{n+}+ne^{-}) en el ánodo…",
 "Hacen falta además un electrolito y un camino eléctrico.",
 "Si falta alguno de estos cuatro elementos, no hay corrosión."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: corroerse es oxidarse: el metal pierde electrones (M→M^{n+}+ne^{-}) en el ánodo, mientras en el cátodo otra especie los consume (reducción de O₂ o de H⁺). La segunda: hacen falta además un electrolito y un camino eléctrico. Y la tercera: si falta alguno de estos cuatro elementos, no hay corrosión."
+"say": "La primera idea es esta: corroerse es oxidarse: el metal pierde electrones (M→M^{n+}+ne^{-}) en el ánodo, mientras en el cátodo otra especie los consume (reducción de O₂ o de H⁺). La segunda: hacen falta además un electrolito y un camino eléctrico. Y la tercera: si falta alguno de estos cuatro elementos, no hay corrosión.",
+"_head": "En pocas ideas",
+"_items": [
+"Corroerse es oxidarse: el metal pierde electrones (M→M^{n+}+ne^{-}) en el ánodo , mientras en…",
+"Hacen falta además un electrolito y un camino eléctrico.",
+"Si falta alguno de estos cuatro elementos, no hay corrosión."
+]
 },
 {
 "t": "end",
@@ -4751,16 +5447,22 @@ window.REELS = [
 "say": "Vamos con velocidad y protección. Por la ley de Faraday, la masa perdida es m=MIt/nF (con F=96500 C/mol). La velocidad de penetración es proporcional a la densidad de corriente i_{corr}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Velocidad y protección",
 "items": [
 "Por la ley de Faraday, la masa perdida es m=MIt/nF (con F=96500 C/mol).",
 "La velocidad de penetración es proporcional a la densidad de corriente i_{corr}.",
-"Los peores casos: ánodo pequeño y cátodo grande (toda la corriente se concentra en poco metal)."
+"Los peores casos: ánodo pequeño y cátodo grande (toda la corriente se concentra…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: por la ley de Faraday, la masa perdida es m=MIt/nF (con F=96500 C/mol). La segunda: la velocidad de penetración es proporcional a la densidad de corriente i_{corr}. Y la tercera: los peores casos: ánodo pequeño y cátodo grande (toda la corriente se concentra en poco metal)."
+"say": "La primera idea es esta: por la ley de Faraday, la masa perdida es m=MIt/nF (con F=96500 C/mol). La segunda: la velocidad de penetración es proporcional a la densidad de corriente i_{corr}. Y la tercera: los peores casos: ánodo pequeño y cátodo grande (toda la corriente se concentra en poco metal).",
+"_head": "En pocas ideas",
+"_items": [
+"Por la ley de Faraday, la masa perdida es m=MIt/nF (con F=96500 C/mol).",
+"La velocidad de penetración es proporcional a la densidad de corriente i_{corr}.",
+"Los peores casos: ánodo pequeño y cátodo grande (toda la corriente se concentra en poco metal)."
+]
 },
 {
 "t": "end",
@@ -4788,6 +5490,14 @@ window.REELS = [
 "d": 6,
 "cap": "La corrosión de un metal en un medio acuoso es una reacción electroquímica : necesita un ánodo, un cátodo, un conductor…",
 "say": "Vamos con la corrosión es una pila. La corrosión de un metal en un medio acuoso es una reacción electroquímica : necesita un ánodo, un cátodo, un conductor eléctrico y un electrolito."
+},
+{
+"t": "img",
+"src": "reels-img/t16-5.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "El metal más activo cede electrones y se disuelve; el menos activo queda protegido. Es el principio de la corrosión galvánica.",
+"say": "Mira esta figura del tema. El metal más activo cede electrones y se disuelve; el menos activo queda protegido. Es el principio de la corrosión galvánica."
 },
 {
 "t": "steps",
@@ -4876,6 +5586,14 @@ window.REELS = [
 "say": "Vamos con cómo se resuelve."
 },
 {
+"t": "img",
+"src": "reels-img/t16-8.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Reconocer la forma ayuda a diagnosticar la causa: una picadura localizada es más peligrosa que una pérdida uniforme de espesor.",
+"say": "Mira esta figura del tema. Reconocer la forma ayuda a diagnosticar la causa: una picadura localizada es más peligrosa que una pérdida uniforme de espesor."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -4924,16 +5642,30 @@ window.REELS = [
 "say": "Vamos con problema tipo. Enunciado (Tipo examen) Un depósito de acero galvanizado lleva accesorios de latón y se instala en ambiente marino. a) ¿Qué se corroe en cada par y por qué? b) ¿Qué ocurre si se raya el galvanizado? c) ¿Cómo se protege el casco de acero de un barco? d) Un pequeño tornillo de acero en una chapa de cobre: ¿buena o mala idea? ✓ Ver solución paso a paso a) En el par Zn-latón, el Zn es más activo : se corroe el recubrimiento de cinc y el latón queda protegido como cátodo. Es la razón de galvanizar: el Zn se sacrifica. b) Si se raya, el acero queda expuesto pero el Zn que lo rodea sigue siendo el ánodo y lo protege catódicamente : no hay ataque localizado."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t16-9.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y lee el recuadro: la figura calcula lo mismo que tú harías a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Problema tipo",
 "items": [
-"Enunciado (Tipo examen) Un depósito de acero galvanizado lleva accesorios de latón y se…",
-"Es la razón de galvanizar: el Zn se sacrifica. b) Si se raya, el acero queda expuesto pero el…",
-"Con un recubrimiento noble (Cr, Ni, Cu) el resultado sería el opuesto: el acero expuesto, con…"
+"Enunciado (Tipo examen) Un depósito de acero galvanizado lleva accesorios de…",
+"Es la razón de galvanizar: el Zn se sacrifica. b) Si se raya, el acero queda…",
+"Con un recubrimiento noble (Cr, Ni, Cu) el resultado sería el opuesto: el acero…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: enunciado (Tipo examen) Un depósito de acero galvanizado lleva accesorios de latón y se instala en ambiente marino. a) ¿Qué se corroe en cada par y por qué? b) ¿Qué ocurre si se raya el galvanizado? c) ¿Cómo se protege el casco de acero de un barco? d) Un pequeño tornillo de acero en una chapa de cobre: ¿buena o mala idea? ✓ Ver solución paso a paso a) En el par Zn-latón, el Zn es más activo : se corroe el recubrimiento de cinc y el latón queda protegido como cátodo. La segunda: es la razón de galvanizar: el Zn se sacrifica. b) Si se raya, el acero queda expuesto pero el Zn que lo rodea sigue siendo el ánodo y lo protege catódicamente : no hay ataque localizado. Y la tercera: con un recubrimiento noble (Cr, Ni, Cu) el resultado sería el opuesto: el acero expuesto, con área pequeña frente a un cátodo grande, se perforaría rápido. c) Con ánodos de sacrificio de Zn o Mg soldados al casco (o con corriente impresa), más pintura como barrera: el ánodo se consume y se reemplaza periódicamente. d) Mala idea : el acero es más activo que el cobre, así que el tornillo será el ánodo, y además tiene área pequeña frente a un cátodo grande: la densidad de corriente será enorme y el tornillo se corroerá muy rápido, justo en el punto crítico de la unión."
+"say": "La primera idea es esta: enunciado (Tipo examen) Un depósito de acero galvanizado lleva accesorios de latón y se instala en ambiente marino. a) ¿Qué se corroe en cada par y por qué? b) ¿Qué ocurre si se raya el galvanizado? c) ¿Cómo se protege el casco de acero de un barco? d) Un pequeño tornillo de acero en una chapa de cobre: ¿buena o mala idea? ✓ Ver solución paso a paso a) En el par Zn-latón, el Zn es más activo : se corroe el recubrimiento de cinc y el latón queda protegido como cátodo. La segunda: es la razón de galvanizar: el Zn se sacrifica. b) Si se raya, el acero queda expuesto pero el Zn que lo rodea sigue siendo el ánodo y lo protege catódicamente : no hay ataque localizado. Y la tercera: con un recubrimiento noble (Cr, Ni, Cu) el resultado sería el opuesto: el acero expuesto, con área pequeña frente a un cátodo grande, se perforaría rápido. c) Con ánodos de sacrificio de Zn o Mg soldados al casco (o con corriente impresa), más pintura como barrera: el ánodo se consume y se reemplaza periódicamente. d) Mala idea : el acero es más activo que el cobre, así que el tornillo será el ánodo, y además tiene área pequeña frente a un cátodo grande: la densidad de corriente será enorme y el tornillo se corroerá muy rápido, justo en el punto crítico de la unión.",
+"_head": "En pocas ideas",
+"_items": [
+"Enunciado (Tipo examen) Un depósito de acero galvanizado lleva accesorios de latón y se…",
+"Es la razón de galvanizar: el Zn se sacrifica. b) Si se raya, el acero queda expuesto pero el…",
+"Con un recubrimiento noble (Cr, Ni, Cu) el resultado sería el opuesto: el acero expuesto, con…"
+]
 },
 {
 "t": "end",
