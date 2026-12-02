@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Métodos de examen · Ciencia e Ingeniería de Materiales</title>
+<meta content="Las recetas para resolver los problemas de la asignatura, juntas y ordenadas por tema, paso a paso y con ejemplo." name="description"/>
+<script>window.MathJax={loader:{load:['ui/lazy']},tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'local'}};</script>
+<script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+<link href="style.css?v=20261201d" rel="stylesheet"/>
+<style>html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<script defer="" src="asig-nav.js?v=20261201d"></script>
+<style id="lectura">
+@media screen{
+:root{--body:"Caladea","Cambria",Georgia,"Times New Roman",serif}
+body{font-family:var(--body);font-size:19.5px;line-height:1.6;letter-spacing:.004em;word-spacing:.02em;font-optical-sizing:auto}
+p{margin:0 0 1.5em;max-width:80ch;text-align:justify;hyphens:auto;-webkit-hyphens:auto;
+ text-wrap:pretty;overflow-wrap:break-word;hanging-punctuation:first last}
+li{margin:.72em 0;max-width:80ch;text-align:justify;hyphens:auto;-webkit-hyphens:auto;text-wrap:pretty}
+.box p:last-child,.box ul:last-child,.box ol:last-child{margin-bottom:0}
+h2{margin-top:64px;margin-bottom:18px;line-height:1.25}
+h3{font-size:23px;margin:50px 0 16px;line-height:1.3}
+h4{margin:38px 0 12px;line-height:1.4}
+/* ---- entradilla con capitular ---- */
+.zero .lede{font-size:1.05em;line-height:1.65;text-align:justify}
+.zero[style] .lede::first-line{font-weight:600;letter-spacing:.03em}
+.zero:not([style]) .lede::first-letter{float:left;font-size:3.05em;line-height:.84;font-weight:700;padding:.06em .14em 0 0;color:var(--tc,var(--accent))}
+/* ---- sumario del tema ---- */
+p.obj{max-width:none;text-align:left;margin:0 0 1.7em;padding:14px 20px;border-radius:10px;
+ background:color-mix(in srgb,var(--surface) 62%,transparent);
+ border-left:3px solid var(--tc,var(--accent));font-size:.95em;line-height:1.75}
+p.obj>b:first-child{display:block;font-weight:700;font-size:.9em;line-height:1.7;
+ letter-spacing:.04em;color:var(--tc,var(--accent))}
+/* ---- términos con entrada, al modo de un manual ---- */
+p.run{margin:0 0 1.38em}
+p.run>b:first-child{display:block;font-weight:700;font-size:.95em;line-height:1.7;
+ letter-spacing:.03em;color:var(--tc,var(--accent))}
+/* ---- rótulos internos ---- */
+.zero>.ft{font:700 11.5px/1.6 var(--mono,monospace);letter-spacing:.1em;text-transform:uppercase}
+.zero>.ft:not(:first-child){margin-top:2.1em;font-family:var(--body);font-size:1em;
+ font-weight:700;letter-spacing:.01em;text-transform:none;color:var(--fg);opacity:.9}
+/* ---- desarrollo teórico ---- */
+.deep h4{position:relative;padding-left:2.35em;font-size:1.03em}
+.deep h4 .hn{position:absolute;left:0;top:.06em;font:700 .84em/1.7 var(--mono,monospace);
+ color:var(--tc,var(--accent));opacity:.8}
+.deep>h4:not(:first-child){border-top:1px solid var(--line);padding-top:30px;margin-top:42px}
+/* ---- formulas aparte: bloque propio, con aire ---- */
+.eqd{margin:2.1em 0;padding:24px 26px;border-radius:12px;text-align:center;
+ max-width:none;overflow-x:auto;overflow-y:hidden;
+ background:color-mix(in srgb,var(--surface) 66%,transparent);
+ border-left:3px solid var(--tc,var(--accent))}
+/* ---- formulas dentro del texto: que no se apelotonen ---- */
+mjx-container{font-size:1.05em}
+/* el recuadro envuelve la formula entera: sin line-height forzado, con relleno
+   proporcional a su altura y sin cortes al partir de linea */
+mjx-container:not([display="true"]){
+ display:inline;padding:.18em .35em;margin:0 .05em;border-radius:6px;vertical-align:baseline;
+ box-decoration-break:clone;-webkit-box-decoration-break:clone;
+ background:color-mix(in srgb,var(--tc,var(--accent)) 9%,transparent)}
+mjx-container:not([display="true"]) svg{overflow:visible}
+.box mjx-container:not([display="true"]),
+.inner mjx-container:not([display="true"]){
+ background:color-mix(in srgb,var(--tc,var(--accent)) 13%,transparent)}
+/* la formula aparte manda sobre el panel: ni se recorta ni se encoge */
+.eqd mjx-container{margin:0!important;padding:0;background:none;
+ max-width:100%;min-width:0!important;display:inline-block}
+.eqd mjx-container svg{max-width:100%;height:auto}
+p code,li code,td code{padding:.14em .4em;margin:0 .08em;border-radius:6px;font-size:.95em;
+ background:color-mix(in srgb,var(--tc,var(--accent)) 10%,transparent)}
+/* las listas y pasos con formula, con mas aire entre renglones */
+li{line-height:2}
+/* ---- notas al margen, sin duplicar el rótulo ---- */
+.box.deepnote{padding:15px 20px;margin:1.5em 0;border-radius:0 10px 10px 0;
+ background:color-mix(in srgb,var(--surface) 76%,transparent)}
+.box.key.deepnote::before,.box.trap.deepnote::before{content:none}
+.box.deepnote>b:first-child{display:block;font-weight:700;font-size:.92em;line-height:1.7;
+ letter-spacing:.03em;color:var(--tc,var(--accent))}
+.box.trap.deepnote>b:first-child{color:var(--warn)}
+/* ---- resto ---- */
+.box{padding:22px 28px;margin:30px 0}
+table{font-size:18px;line-height:1.6}
+td,th{padding-top:.8em;padding-bottom:.8em}
+figure.fig figcaption{font-size:18.5px;line-height:1.78;margin-top:12px}
+figure.fig{margin-block:34px}
+.toc a{font-size:16.5px;padding:8px 0 8px 10px}
+svg,svg text,canvas,.katex,mjx-container{letter-spacing:normal;word-spacing:normal}
+mjx-container[display]{margin:0!important}
+details>summary{line-height:1.7;padding-block:.5em}
+@media (max-width:600px){
+body{font-size:18px;line-height:1.6}
+.eqd{padding:16px 12px;font-size:.94em}
+mjx-container:not([display="true"]){padding:.2em .32em}
+.zero:not([style]) .lede::first-letter{font-size:2.6em}
+.deep h4{padding-left:0}
+.deep h4 .hn{position:static;margin-right:.5em}
+}
+}
+mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]::-webkit-scrollbar{display:none}
+.box p,.box li,.box dd,.grid2 p,.grid2 li{text-align:left;hyphens:none;-webkit-hyphens:none}
+</style>
+<script>(function(){try{var d=document.documentElement,s=localStorage,p=s.getItem("apuntes-piel");if(p==="min")d.setAttribute("data-piel","min");var t=s.getItem("apuntes-tema");if(t==="dark"||t==="light")d.setAttribute("data-theme",t);var f=s.getItem("apuntes-fondo");if(f)d.setAttribute("data-fondo",f);}catch(e){}})();</script>
+<link href="piel.css?v=4" rel="stylesheet"/>
+<script defer="" src="piel.js?v=4"></script>
+<script defer="" src="sugerencias.js?v=7"></script>
+<link href="manifest.webmanifest" rel="manifest"/>
+<meta content="#3f6f7a" name="theme-color"/>
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="default" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="Materiales" name="apple-mobile-web-app-title"/>
+<link href="apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<script>if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});</script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" id="lectura-font" rel="stylesheet"/>
+<style id="fold-css">
+.min1{border:2px solid var(--tc,var(--accent));border-radius:14px;padding:16px 20px;margin:18px 0 22px;background:color-mix(in srgb,var(--tc,var(--accent)) 7%,var(--surface))}
+.min1 .ft{margin:0 0 8px}.min1 ul{margin:0;padding-left:1.2em}.min1 li{margin:.35em 0;line-height:1.7;max-width:none}
+.min1 .go{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.min1 .go a{border:1px solid var(--tc,var(--accent));border-radius:999px;padding:7px 13px;text-decoration:none;font-weight:600;font-size:15px}
+details.fold{border:1px solid var(--line);border-radius:12px;margin:18px 0;background:var(--surface)}
+details.fold>summary{cursor:pointer;padding:12px 16px;font-weight:700;list-style:none;display:flex;gap:10px;align-items:center}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
+details.fold>.fold-in{padding:0 16px 14px}
+@media print{details.fold>.fold-in{display:block!important}}
+</style><style id="reels-css">
+.reel-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.reel-chip{font:600 14px/1 var(--body,inherit);border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:9px 14px;cursor:pointer;min-height:40px}
+.reel-chip.on{background:var(--tc,var(--accent));color:var(--surface);border-color:transparent}
+.reels{display:flex;flex-direction:column;align-items:center;gap:28px;scroll-snap-type:y proximity}
+.reel{scroll-snap-align:center;width:min(100%,calc((100vh - 170px)*.5625),460px)}
+.reel-frame{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 8px 30px rgba(0,0,0,.25);cursor:pointer}
+.reel-frame canvas{display:block;width:100%;height:auto;aspect-ratio:9/16}
+.reel-play{position:absolute;inset:0;margin:auto;width:84px;height:84px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:34px;cursor:pointer}
+.reel-play[hidden]{display:none}
+.reel-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:8px 4px 0}
+.reel-bar a,.reel-bar button{font:600 14px/1 var(--body,inherit);border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:9px 14px;min-height:40px;text-decoration:none;cursor:pointer;display:inline-flex;align-items:center}
+@media (max-width:600px){.reel{width:100%}}
+</style>
+<style>
+.met{border:1px solid var(--line);border-left:5px solid var(--tc);background:var(--tcs);border-radius:16px;padding:14px 16px;margin:0 0 18px;overflow-x:auto}
+.met>h3{margin:.1em 0 .5em}.met .lt{font:700 12px var(--mono,monospace);letter-spacing:.05em;text-transform:uppercase;color:var(--tc)}
+.met img,.met svg{max-width:100%;height:auto}.mtema{margin:26px 0 10px}
+.mtoc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.mtoc a{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 12px;text-decoration:none;color:var(--fg);font-weight:600;font-size:.95em}
+.chu{columns:2 300px;column-gap:18px}.chu .chc{break-inside:avoid;border:1px solid var(--line);border-left:4px solid var(--tc);background:var(--tcs);border-radius:10px;padding:8px 10px;margin:0 0 10px;font-size:.92em}
+.chu .chc h4{font:700 1em var(--head,inherit);margin:0 0 4px}.chu .chc h4::before,.chu .chc h4::after{display:none}.chu ul{margin:0;padding-left:1.1em}.chu li{margin:2px 0}
+@media print{body:has(#chuleta) *:has(#chuleta) > *:not(:has(#chuleta)):not(#chuleta),body:has(#chuleta) > *:not(:has(#chuleta)),body:has(#chuleta) .no-print,body:has(#chuleta) .sh{display:none!important}body:has(#chuleta) *:has(#chuleta){padding:0!important;margin:0!important;border:0!important;box-shadow:none!important;background:#fff!important;max-width:none!important;width:auto!important}
+body:has(#chuleta){background:#fff!important;color:#000!important}body:has(#chuleta) main,body:has(#chuleta) #chuleta{padding:0!important;margin:0!important;border:0!important;box-shadow:none!important;background:#fff!important}.chu{columns:3;column-gap:8px;font-size:8.4pt;line-height:1.3}.chu .chc{background:#fff;border-color:#999;padding:3px 6px;margin:0 0 5px}@page{size:A4;margin:8mm}}
+.xr{max-width:720px;margin:0 auto}.xr-top{display:flex;gap:10px;align-items:center;justify-content:space-between;margin:0 0 14px}.xr-t{font:700 20px var(--mono,monospace)}
+.xr button,.bt{font:700 15px var(--body,inherit);border:0;border-radius:12px;padding:11px 16px;min-height:44px;cursor:pointer;background:var(--tc);color:var(--surface)}.xr button.sec2{background:var(--surface);color:var(--fg);border:1px solid var(--line)}
+.xq{border:1px solid var(--line);background:var(--tcs);border-radius:16px;padding:14px 16px;margin:0 0 14px}.xq p{margin:0 0 10px}.xq b.n{display:inline-block;min-width:28px;color:var(--tc)}
+.xq label{display:flex;gap:10px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:6px 0;cursor:pointer;min-height:44px}
+.xq label.ok{border-color:#22a06b;background:color-mix(in srgb,#22a06b 14%,var(--surface))}.xq label.ko{border-color:#e5484d;background:color-mix(in srgb,#e5484d 12%,var(--surface))}
+.xq .why{display:none;margin:8px 0 0;color:var(--muted)}.xr.fin .why{display:block}.xnota{font:800 44px var(--mono,monospace);color:var(--tc);text-align:center;margin:6px 0}
+</style>
+</head>
+<body>
+<div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados en el curso <time datetime="2021-09">2021/22</time> (guía docente, cuestiones, problemas y exámenes de 2011 a 2020) · página creada en noviembre de 2026</p></div>
+<div class="crumb"><a href="index.html">Ciencia e Ingeniería de Materiales</a><span class="sep">›</span><span>Bloque I · Estructura de los materiales</span><span class="sep">›</span><span>T1 · Introducción a la ciencia e ingeniería de materiales</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
+<div class="wrap" id="top">
+<nav aria-label="Índice" class="toc">
+<div class="grp">Empezar</div>
+<a href="index.html" style="--tc:var(--c0)">Portada</a>
+<a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
+<a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
+<div class="grp">Bloque I · Estructura de los materiales</div>
+<a class="cur" href="tema-01.html" style="--tc:var(--c2)">T1 Introducción a la ciencia e ingeniería de materiales</a>
+<a href="tema-02.html" style="--tc:var(--c3)">T2 Estructura cristalina</a>
+<a href="tema-03.html" style="--tc:var(--c4)">T3 Solidificación, defectos y mecanismos de endurecimiento</a>
+<a href="tema-04.html" style="--tc:var(--c5)">T4 Difusión en estado sólido</a>
+<div class="grp">Bloque II · Transformaciones y tratamientos</div>
+<a href="tema-05.html" style="--tc:var(--c6)">T5 Propiedades mecánicas</a>
+<a href="tema-06.html" style="--tc:var(--c7)">T6 Aleaciones metálicas y diagramas de fase</a>
+<a href="tema-07.html" style="--tc:var(--c8)">T7 Diagrama hierro-carbono</a>
+<a href="tema-08.html" style="--tc:var(--c1)">T8 Tratamientos térmicos</a>
+<div class="grp">Bloque III · Materiales de ingeniería</div>
+<a href="tema-09.html" style="--tc:var(--c2)">T9 Aleaciones férreas: aceros y fundiciones</a>
+<a href="tema-10.html" style="--tc:var(--c3)">T10 Aleaciones no férreas</a>
+<a href="tema-11.html" style="--tc:var(--c4)">T11 Polímeros, cerámicos y materiales compuestos</a>
+<div class="grp">Bloque IV · Propiedades funcionales</div>
+<a href="tema-12.html" style="--tc:var(--c5)">T12 Conductividad eléctrica en metales</a>
+<a href="tema-13.html" style="--tc:var(--c6)">T13 Semiconductividad</a>
+<a href="tema-14.html" style="--tc:var(--c7)">T14 Aislantes y materiales dieléctricos</a>
+<a href="tema-15.html" style="--tc:var(--c8)">T15 Propiedades magnéticas</a>
+<a href="tema-16.html" style="--tc:var(--c1)">T16 Corrosión y degradación de materiales</a>
+<div class="grp">Ver y repasar</div>
+<a href="reels.html" style="--tc:var(--c3)">▶ Reels de 30 s</a>
+<a href="lecciones.html" style="--tc:var(--c3)">▶ Lecciones con preguntas</a>
+<a aria-current="page" href="metodos.html" style="--tc:var(--c3)">★ Métodos de examen</a>
+<a href="chuleta.html" style="--tc:var(--c3)">✎ Chuleta</a>
+<a href="examen-rapido.html" style="--tc:var(--c3)">⏱ Examen rápido</a>
+<a href="formulario.html" style="--tc:var(--c8)">Formulario</a>
+<div class="grp">Practicar</div>
+<a href="cuestiones.html" style="--tc:var(--c8)">Cuestiones de teoría respondidas</a>
+<a href="problemas.html" style="--tc:var(--c8)">Los boletines oficiales</a>
+<div class="grp">Exámenes resueltos</div>
+<a href="examenes.html" style="--tc:var(--c8)">Problemas tipo resueltos</a>
+<div class="grp">Laboratorio</div>
+<a href="laboratorio.html" style="--tc:var(--c7)">Prácticas de laboratorio</a>
+</nav>
+<main>
+<section class="sec" style="--tc:var(--c3);--tcs:var(--c3s)">
+<div class="sh"><span class="badge" aria-hidden="true">★</span><div class="shx"><p class="kick">Ver y repasar</p><h2 id="metodos">Métodos de examen</h2><p class="sub2">Todas las recetas para resolver problemas, juntas y ordenadas por tema: cómo se resuelve cada tipo, paso a paso y con su ejemplo.</p></div></div>
+<nav class="mtoc" aria-label="Métodos"><a href="#m1">T1 · Introducción a la ciencia e ingeniería…</a><a href="#m2">T1 · Problema tipo</a><a href="#m3">T2 · Estructura cristalina</a><a href="#m4">T2 · Problema tipo</a><a href="#m5">T3 · Solidificación, defectos y mecanismos…</a><a href="#m6">T3 · Problema tipo</a><a href="#m7">T4 · Difusión en estado sólido</a><a href="#m8">T4 · Problema tipo</a><a href="#m9">T5 · Propiedades mecánicas</a><a href="#m10">T5 · Problema tipo</a><a href="#m11">T6 · Aleaciones metálicas y diagramas de fase</a><a href="#m12">T6 · Regla de la palanca paso a paso</a><a href="#m13">T6 · Problema tipo</a><a href="#m14">T7 · Diagrama hierro-carbono</a><a href="#m15">T7 · Problema tipo</a><a href="#m16">T8 · Tratamientos térmicos</a><a href="#m17">T8 · Problema tipo</a><a href="#m18">T9 · Aleaciones férreas: aceros y fundiciones</a><a href="#m19">T9 · Problema tipo</a><a href="#m20">T10 · Aleaciones no férreas</a><a href="#m21">T10 · Problema tipo</a><a href="#m22">T11 · Polímeros, cerámicos y materiales…</a><a href="#m23">T11 · Problema tipo</a><a href="#m24">T12 · Conductividad eléctrica en metales</a><a href="#m25">T12 · Problema tipo</a><a href="#m26">T13 · Semiconductividad</a><a href="#m27">T13 · Problema tipo</a><a href="#m28">T14 · Aislantes y materiales dieléctricos</a><a href="#m29">T14 · Problema tipo</a><a href="#m30">T15 · Propiedades magnéticas</a><a href="#m31">T15 · Problema tipo</a><a href="#m32">T16 · Corrosión y degradación de materiales</a><a href="#m33">T16 · Problema tipo</a></nav><h3 class="mtema">T1 · Introducción a la ciencia e ingeniería de materiales</h3>
+<div class="met" id="m1" style="--tc:var(--c2);--tcs:var(--c2s)"><span class="lt">T1</span><h3>Cómo se resuelve: Introducción a la ciencia e ingeniería de materiales</h3><ol class="steps"><li>Identifica la familia por el enlace: metálico (electrones libres), iónico-covalente (cerámico), cadenas (polímero), matriz+refuerzo (compuesto).</li><li>Para ordenar por densidad, E o T de servicio, apóyate en los valores de referencia de arriba.</li><li>En selección: escribe primero la función y las restricciones, después el índice de mérito (p. ej. \(E^{1/2}/\rho\) para una viga rígida y ligera).</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Decir que los cerámicos tienen E bajo: lo tienen ALTO (son rígidos); lo que tienen bajo es la tenacidad.</li><li>Confundir el vidrio (cerámico amorfo) con un polímero.</li><li>Olvidar que una aleación es más densa y más resistente que el metal puro, pero peor conductora.</li></ul></div><p><a href="tema-01.html">Ver en el tema →</a></p></div>
+<div class="met" id="m2" style="--tc:var(--c2);--tcs:var(--c2s)"><span class="lt">T1</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Cuestiones 6 y 7 del tema 1)</b> Ordenar de mayor a menor densidad: Al puro, aleación Al-Cu, aleación de Mg, PE de baja densidad, policarbonato, acero al carbono, aleación Cu-Ni. Y ordenar por temperatura máxima de servicio.</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p><b>Densidad</b>: Cu-Ni (≈8,9) &gt; acero al C (7,85) &gt; Al-Cu (2,8) &gt; Al puro (2,70) &gt; Mg (1,74) &gt; policarbonato (1,20) &gt; PE-BD (0,92). Regla: metales pesados &gt; ligeros &gt; polímeros.</p>
+<p><b>Temperatura de servicio</b>: acero al C (≈500 °C) &gt; Cu-Ni (≈400) &gt; Al-Cu ≈ Al (≈150-200) &gt; Mg (≈150) &gt; policarbonato (≈125) &gt; PE-BD (≈80). Los polímeros pierden rigidez al acercarse a su \(T_g\) y ahí acaba su uso estructural.</p></div></details></div><p><a href="tema-01.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T2 · Estructura cristalina</h3>
+<div class="met" id="m3" style="--tc:var(--c3);--tcs:var(--c3s)"><span class="lt">T2</span><h3>Cómo se resuelve: Estructura cristalina</h3><ol class="steps"><li>Identifica la celdilla y escribe n y la relación a-R.</li><li>Para densidades: \(\rho=nA/(V_cN_A)\); si piden R desde ρ, despeja \(V_c\) y de ahí a y R.</li><li>Cambios alotrópicos: compara SIEMPRE el volumen POR ÁTOMO (\(V_c/n\)), no el de la celdilla.</li><li>Miller: intersecciones → inversos → mínimo común denominador → enteros entre paréntesis (plano) o corchetes (dirección).</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Comparar volúmenes de celdilla de BCC y FCC sin dividir por el número de átomos (sale un disparate).</li><li>Usar \(a=2R\) (solo vale en la cúbica simple).</li><li>Confundir plano (hkl) con dirección [uvw].</li><li>Decir que el Fe-β es otra estructura: es Fe-α por encima de la temperatura de Curie.</li></ul></div><p><a href="tema-02.html">Ver en el tema →</a></p></div>
+<div class="met" id="m4" style="--tc:var(--c3);--tcs:var(--c3s)"><span class="lt">T2</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Problemas 11 y 12 del tema 2)</b> a) Calcular el cambio teórico de volumen por átomo en la transformación Fe-α → Fe-γ a 910 °C a partir de los parámetros de red (\(a_\alpha=0{,}291\) nm, \(a_\gamma=0{,}3647\) nm). b) Calcular el radio del iridio sabiendo que es FCC, con ρ = 22,4 g/cm³ y A = 192,2 g/mol.</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>a) Volumen por átomo: Fe-α (BCC, n = 2): \(\dfrac{0{,}291^3}{2}=0{,}01232\) nm³. Fe-γ (FCC, n = 4): \(\dfrac{0{,}3647^3}{4}=0{,}01213\) nm³.</p>
+<p>\(\dfrac{\Delta V}{V}=\dfrac{0{,}01213-0{,}01232}{0{,}01232}=\mathbf{-1{,}54\ \%}\): <b>se contrae</b> al calentar, porque la FCC empaqueta mejor (0,74 frente a 0,68). Con el modelo de esferas rígidas (mismo R) saldría −8,13 %.</p>
+<p>b) \(\rho=\dfrac{nA}{V_cN_A}\Rightarrow V_c=\dfrac{4\cdot192{,}2}{22{,}4\cdot6{,}022\times10^{23}}=5{,}70\times10^{-23}\) cm³ ⇒ \(a=3{,}84\times10^{-8}\) cm ⇒ \(R=\dfrac{a\sqrt2}{4}=\mathbf{1{,}345\times10^{-8}\ cm}\) (tabulado: 1,36·10⁻⁸ cm ✓).</p></div></details></div><p><a href="tema-02.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T3 · Solidificación, defectos y mecanismos de endurecimiento</h3>
+<div class="met" id="m5" style="--tc:var(--c4);--tcs:var(--c4s)"><span class="lt">T3</span><h3>Cómo se resuelve: Solidificación, defectos y mecanismos de endurecimiento</h3><ol class="steps"><li>Vacantes: pasa Q a J/mol, calcula N con ρ y A, aplica la exponencial (y comprueba que al subir T crecen varios órdenes de magnitud).</li><li>Hall-Petch: con dos parejas (σ, d) monta el sistema en \(d^{-1/2}\) y despeja; después interpola o extrapola.</li><li>Endurecimiento: identifica qué mecanismo permite el enunciado (¿se puede deformar en frío? ¿hay aleante? ¿se puede afinar el grano?) y mira las gráficas de los apuntes para ver si se cumple a la vez la ductilidad exigida.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Olvidar pasar Q de kJ a J (sale una exponencial absurda).</li><li>Usar el diámetro en µm sin convertir a metros en Hall-Petch (hay que ser coherente: si la k está en MPa·µm^½, trabaja en µm).</li><li>Decir que el trabajo en frío mejora todo: sube resistencia y dureza, pero BAJA la ductilidad y la conductividad.</li><li>Confundir embrión (r &lt; r*) con núcleo (r &gt; r*).</li></ul></div><p><a href="tema-03.html">Ver en el tema →</a></p></div>
+<div class="met" id="m6" style="--tc:var(--c4);--tcs:var(--c4s)"><span class="lt">T3</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Problemas 2, 10 y 11 del tema 3)</b> a) Vacantes por m³ en Fe puro a 1000 °C (ρ = 7,87 g/cm³, A = 55,85, \(Q_v\) = 205,5 kJ/mol). b) Si se cuentan 63 granos por pulgada² a 100×, ¿tamaño de grano ASTM? c) Un latón tiene \(\sigma_y\) = 160 MPa con d = 8 µm y 111 MPa con d = 20 µm: ¿cuánto valdría con 14 µm?</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>a) \(N=\dfrac{\rho N_A}{A}=\dfrac{7{,}87\times10^6\cdot6{,}022\times10^{23}}{55{,}85}=8{,}49\times10^{28}\) sitios/m³. \(N_v=8{,}49\times10^{28}e^{-205500/(8{,}314\cdot1273)}=\mathbf{3{,}14\times10^{20}}\) m⁻³. A 1539 °C sube a \(1{,}01\times10^{23}\) m⁻³: <b>320 veces más</b> por solo 540 °C.</p>
+<p>b) \(N=2^{n-1}\Rightarrow 63=2^{n-1}\Rightarrow n-1=\log_2 63=5{,}98\Rightarrow\mathbf{n=7}\).</p>
+<p>c) Hall-Petch con \(d^{-1/2}\): \(8^{-1/2}=0{,}3536\), \(20^{-1/2}=0{,}2236\). \(160=\sigma_0+0{,}3536k\) y \(111=\sigma_0+0{,}2236k\) ⇒ \(k=\dfrac{49}{0{,}130}=376{,}9\) MPa·µm^½ y \(\sigma_0=26{,}7\) MPa. Con \(d=14\): \(14^{-1/2}=0{,}2673\) ⇒ \(\sigma_y=26{,}7+0{,}2673\cdot376{,}9=\mathbf{127{,}5\ MPa}\) ✓.</p></div></details></div><p><a href="tema-03.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T4 · Difusión en estado sólido</h3>
+<div class="met" id="m7" style="--tc:var(--c5);--tcs:var(--c5s)"><span class="lt">T4</span><h3>Cómo se resuelve: Difusión en estado sólido</h3><ol class="steps"><li>¿Estacionario o no? Si piden flujo con perfil fijo, 1.ª ley; si hay tiempo y profundidad, 2.ª ley con erf.</li><li>Calcula el cociente de concentraciones, busca el argumento z en la tabla de erf (interpolando) y despeja t, x o D.</li><li>Si el problema compara dos tratamientos con el MISMO resultado, usa directamente \(D_1t_1=D_2t_2\) (a igual profundidad).</li><li>Para pasar de una temperatura a otra, Arrhenius en forma logarítmica.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Olvidar que el erf va con \(x/2\sqrt{Dt}\) (el 2 se cae muy a menudo).</li><li>No interpolar en la tabla de la función error.</li><li>Usar T en °C en la exponencial (¡kelvin!).</li><li>Mezclar unidades: x en mm con D en m²/s.</li></ul></div><p><a href="tema-04.html">Ver en el tema →</a></p></div>
+<div class="met" id="m8" style="--tc:var(--c5);--tcs:var(--c5s)"><span class="lt">T4</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Problemas 1 y 5 del tema 4)</b> a) Un acero con 0,25 %C se cementa a 450 °C manteniendo la superficie a 1,20 %C. ¿Cuánto tiempo hace falta para llegar al 0,80 %C a 0,5 mm (D = 1,6·10⁻¹¹ m²/s)? b) ¿A qué temperatura 4 horas de cementación del Fe-γ equivalen a 12 horas a 1000 °C (Q = 136 kJ/mol)?</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>a) \(\dfrac{C_x-C_0}{C_s-C_0}=\dfrac{0{,}80-0{,}25}{1{,}20-0{,}25}=0{,}5789=1-\operatorname{erf}(z)\Rightarrow\operatorname{erf}(z)=0{,}4211\Rightarrow z\approx0{,}392\).</p>
+<p>\(z=\dfrac{x}{2\sqrt{Dt}}\Rightarrow t=\dfrac{x^2}{4z^2D}=\dfrac{(5\times10^{-4})^2}{4\cdot0{,}392^2\cdot1{,}6\times10^{-11}}=2{,}54\times10^4\) s = <b>7 h 3 min</b> ✓.</p>
+<p>b) Mismo perfil a la misma profundidad ⇒ \(D_1t_1=D_2t_2\) ⇒ \(\dfrac{D_2}{D_1}=\dfrac{12}{4}=3\). Con Arrhenius: \(\ln3=\dfrac{Q}{R}\left(\dfrac1{1273}-\dfrac1{T_2}\right)\) ⇒ \(1{,}0986=\dfrac{136000}{8{,}314}\left(7{,}855\times10^{-4}-\dfrac1{T_2}\right)\) ⇒ \(\dfrac1{T_2}=7{,}184\times10^{-4}\) ⇒ \(T_2=1392\) K = <b>1119 °C</b> ✓.</p></div></details></div><p><a href="tema-04.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T5 · Propiedades mecánicas</h3>
+<div class="met" id="m9" style="--tc:var(--c6);--tcs:var(--c6s)"><span class="lt">T5</span><h3>Cómo se resuelve: Propiedades mecánicas</h3><ol class="steps"><li>Pasa SIEMPRE la fuerza a tensión dividiendo por \(S_0=\pi d_0^2/4\) (o b·h) y el alargamiento a deformación dividiendo por \(L_0\).</li><li>E: toma dos puntos claramente dentro de la recta inicial (no uses el origen ni puntos cercanos al codo).</li><li>\(R_{p0,2}\): traza la paralela desde ε = 0,002 y corta la curva; si te dan la tabla, interpola.</li><li>A y Z: con las medidas finales de la probeta rota.</li><li>Resiliencia: energía / sección de la entalla; cuidado con las unidades (J/m² → kJ/m²).</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Usar la sección final para calcular σ (la ingenieril va SIEMPRE con \(S_0\)).</li><li>Confundir \(R_m\) (máximo de la curva) con la tensión de rotura (donde parte, menor por la estricción).</li><li>Dar E en MPa cuando sale en GPa (10³).</li><li>Olvidar que la sección de la probeta Mesnager es 0,8 cm² = 8·10⁻⁵ m².</li></ul></div><p><a href="tema-05.html">Ver en el tema →</a></p></div>
+<div class="met" id="m10" style="--tc:var(--c6);--tcs:var(--c6s)"><span class="lt">T5</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Problema 3 del tema 5, estilo examen)</b> Probeta de acero de d = 13,8 mm y \(L_0\) = 100 mm. Con 58 400 N el alargamiento es 0,42 mm (0,21 mm permanente tras descargar); \(F_{max}\) = 107 500 N; tras la rotura \(L_f\) = 128,3 mm y \(d_f\) = 12,51 mm. Con el tramo elástico (5000 N → 0,016 mm). Calcular \(R_m\), E, \(R_{p0,2}\), A y Z.</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>\(S_0=\pi\cdot13{,}8^2/4=149{,}6\) mm².</p>
+<p>a) \(R_m=\dfrac{107500}{149{,}6}=\mathbf{718{,}7\ MPa}\).</p>
+<p>b) Zona elástica: \(\sigma=\dfrac{10000}{149{,}6}=66{,}8\) MPa con \(\varepsilon=\dfrac{0{,}03}{100}=3{,}0\times10^{-4}\) ⇒ \(E=\mathbf{205{,}7\ GPa}\) (valor típico del acero ✓).</p>
+<p>c) \(R_{p0,2}\): el punto con 0,21 mm de deformación permanente (0,21 % ≈ 0,2 %) corresponde a 58 400 N ⇒ \(\sigma=\dfrac{58400}{149{,}6}=\mathbf{390{,}4\ MPa}\).</p>
+<p>d) \(A=\dfrac{128{,}3-100}{100}\times100=\mathbf{28{,}3\ \%}\).</p>
+<p>e) \(S_f=\pi\cdot12{,}51^2/4=122{,}9\) mm² ⇒ \(Z=\dfrac{149{,}6-122{,}9}{149{,}6}\times100=\mathbf{17{,}8\ \%}\).</p></div></details></div><p><a href="tema-05.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T6 · Aleaciones metálicas y diagramas de fase</h3>
+<div class="met" id="m11" style="--tc:var(--c7);--tcs:var(--c7s)"><span class="lt">T6</span><h3>Cómo se resuelve: Aleaciones metálicas y diagramas de fase</h3><ol class="steps"><li>Sitúa la composición \(C_0\) y la temperatura: ¿cuántas fases hay?</li><li>Traza la isoterma, lee \(C_L\) y \(C_\alpha\) en los extremos y aplica la palanca (brazo OPUESTO a la fase que calculas).</li><li>Para constituyentes: justo por encima de la eutéctica calcula el primario; al cruzar, todo el líquido restante se convierte en eutéctico.</li><li>Para superficie: pasa de masa a volumen dividiendo por la densidad y normaliza a 100 %.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Usar el brazo del mismo lado (sale el porcentaje de la otra fase).</li><li>Confundir %fase con %constituyente: en el eutéctico hay α y β repartidos.</li><li>Olvidar que en una aleación con fases insolubles las composiciones de las fases son 0 % y 100 %.</li><li>Comparar superficies sin convertir masa en volumen cuando las densidades son distintas.</li></ul></div><p><a href="tema-06.html">Ver en el tema →</a></p></div>
+<div class="met" id="m12" style="--tc:var(--c7);--tcs:var(--c7s)"><span class="lt">T6</span><h3>Regla de la palanca paso a paso</h3><p>En la zona de dos fases, la línea de unión a la temperatura dada dice qué composición tiene cada fase. Las cantidades salen de la regla de la palanca: cada fase pesa lo que se aleja la composición global de la otra.</p><figure class="fig"><p class="ft">Figura interactiva · regla de la palanca en un diagrama de fases, paso a paso</p><div data-sim="palancaPaso"></div><figcaption>Sube el paso: aparece la línea de unión, la composición de cada fase y las fracciones W_L y W_α, que deben sumar 1.</figcaption></figure><div class="box trap"><h4>Trampas típicas</h4><ul><li>Dar la fracción de una fase como la distancia a esa misma fase: la fracción de α es la distancia al líquido, y al revés.</li><li>Usar la regla de la palanca fuera de la zona de dos fases.</li><li>Confundir fracción másica con fracción de volumen.</li></ul></div><p><a href="tema-06.html">Ver en el tema →</a></p></div>
+<div class="met" id="m13" style="--tc:var(--c7);--tcs:var(--c7s)"><span class="lt">T6</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Problemas 1 y 3 del tema 6)</b> a) Cu-Ni al 40 % Ni a 1250 °C: con \(C_L\) = 32 % y \(C_\alpha\) = 43 %, hallar fases y masa líquida en 600 kg. b) Pb-Ag (insolubles) con eutéctico a 304 °C y 2,5 % Ag: porcentaje de fases en la eutéctica, su densidad, y superficies en una aleación con 25 % Ag (\(\delta_{Pb}\) = 11340, \(\delta_{Ag}\) = 10500 kg/m³).</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>a) Palanca: \(\%L=\dfrac{43-40}{43-32}\times100=\mathbf{27{,}3\ \%}\) y \(\%\alpha=\dfrac{40-32}{11}\times100=\mathbf{72{,}7\ \%}\). En 600 kg: \(0{,}273\cdot600=\mathbf{164\ kg}\) de líquido ✓.</p>
+<p>b) En la eutéctica (2,5 % Ag) las fases son Pb y Ag puros: \(\%Ag=\mathbf{2{,}5\ \%}\), \(\%Pb=\mathbf{97{,}5\ \%}\). Densidad: \(\delta_E=0{,}975\cdot11340+0{,}025\cdot10500=\mathbf{11319\ kg/m^3}\) ✓.</p>
+<p>Con 25 % Ag (hipereutéctica): el primario es Ag y el resto eutéctico. \(\%Ag_{prim}=\dfrac{25-2{,}5}{100-2{,}5}\times100=23{,}1\ \%\) y \(\%E=76{,}9\ \%\). Pasando a superficie con \(\delta_{Ag}=10500\) y \(\delta_E=11319\): \(\dfrac{S_{Ag}}{S_E}=\dfrac{23{,}1/10500}{76{,}9/11319}=0{,}324\) ⇒ \(S_{Ag}=\mathbf{24\ \%}\) y \(S_E=\mathbf{76\ \%}\) ✓.</p></div></details></div><p><a href="tema-06.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T7 · Diagrama hierro-carbono</h3>
+<div class="met" id="m14" style="--tc:var(--c8);--tcs:var(--c8s)"><span class="lt">T7</span><h3>Cómo se resuelve: Diagrama hierro-carbono</h3><ol class="steps"><li>Clasifica el acero: hipo o hipereutectoide (frontera 0,77).</li><li>Dibuja la vertical y marca las temperaturas pedidas; para cada una, identifica las dos fases y sus composiciones límite.</li><li>Aplica la palanca con el brazo opuesto. Comprueba que las fracciones suman 100 %.</li><li>Para pasar de constituyentes a composición (problema inverso), plantea la palanca al revés y resuelve en \(C_0\); si te dan SUPERFICIES, convierte antes a masa con las densidades.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Usar 0,8 y 6,7 redondeando: en los exámenes de la asignatura se usan 0,77 (o 0,76) y 6,67 con 0,022.</li><li>Calcular fases cuando piden constituyentes (o al revés).</li><li>Olvidar que la ferrita proeutectoide se forma ENTRE las líneas A3 y A1, y que lo que queda en A1 se transforma íntegramente en perlita.</li><li>Decir que un acero con 1,2 %C es una fundición (lo es a partir de 2,11 %C).</li></ul></div><p><a href="tema-07.html">Ver en el tema →</a></p></div>
+<div class="met" id="m15" style="--tc:var(--c8);--tcs:var(--c8s)"><span class="lt">T7</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Problemas 3 y 4 del tema 7)</b> a) Acero hipoeutectoide de 0,4 %C enfriado desde 940 °C hasta justo por encima de 727 °C: % de austenita y de ferrita proeutectoide; y justo por debajo, % de ferrita eutectoide y de cementita. b) Acero hipereutectoide de 1,2 %C: cementita proeutectoide y austenita por encima de 727 °C.</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>a) Por ENCIMA de 727 °C (fases α y γ, extremos 0,022 y 0,77):</p>
+<p>\(\%\gamma=\dfrac{0{,}4-0{,}022}{0{,}77-0{,}022}\times100=\mathbf{50{,}5\ \%}\) (el enunciado da 51,2 % usando 0,76) y \(\%\alpha_{pro}=\mathbf{49{,}5\ \%}\) (48,8 %).</p>
+<p>Por DEBAJO: toda la austenita pasa a perlita. Fases totales: \(\%Fe_3C=\dfrac{0{,}4-0{,}022}{6{,}648}\times100=\mathbf{5{,}7\ \%}\) ✓ y \(\%\alpha_{total}=94{,}3\ \%\), de la cual la <b>eutectoide</b> (dentro de la perlita) es \(94{,}3-49{,}5=\mathbf{44{,}8\ \%}\) (45,5 % oficial).</p>
+<p>b) Hipereutectoide 1,2 %C por encima de 727 °C (extremos 0,77 y 6,67):</p>
+<p>\(\%Fe_3C_{pro}=\dfrac{1{,}2-0{,}77}{6{,}67-0{,}77}\times100=\mathbf{7{,}3\ \%}\) ✓ y \(\%\gamma=\mathbf{92{,}7\ \%}\) ✓. Por debajo, esa austenita da perlita: \(\alpha_{eut}=0{,}889\cdot92{,}7=\mathbf{82{,}4\ \%}\) y \(Fe_3C_{eut}=\mathbf{10{,}3\ \%}\) ✓.</p></div></details></div><p><a href="tema-07.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T8 · Tratamientos térmicos</h3>
+<div class="met" id="m16" style="--tc:var(--c1);--tcs:var(--c1s)"><span class="lt">T8</span><h3>Cómo se resuelve: Tratamientos térmicos</h3><ol class="steps"><li>Dibuja la curva TTT y superpón el camino del tratamiento (bajada rápida, meseta isoterma, bajada final).</li><li>Mira qué curvas corta y en qué tiempos: eso da los porcentajes y el tipo de microestructura en cada paso.</li><li>Si el camino llega a Ms con austenita sin transformar, esa austenita se convierte en MARTENSITA al seguir enfriando (error típico de diseño del tratamiento).</li><li>Termina siempre indicando la microestructura final y sus propiedades (dureza, tenacidad).</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Decir que la martensita es una fase de equilibrio: NO aparece en el diagrama Fe-C (es metaestable, sin difusión).</li><li>Templar sin revenir después.</li><li>Confundir templabilidad (profundidad) con dureza (valor máximo, que depende sobre todo del %C).</li><li>Usar la curva TTT (isoterma) para un enfriamiento continuo sin advertirlo.</li></ul></div><p><a href="tema-08.html">Ver en el tema →</a></p></div>
+<div class="met" id="m17" style="--tc:var(--c1);--tcs:var(--c1s)"><span class="lt">T8</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Problemas 1 y 2 del tema 8, con solución oficial)</b> a) Con la TTT de un acero eutectoide, describir el tratamiento isotérmico para obtener 32 HRc. b) Austenizar a 750 °C, enfriar rápido a 250 °C, mantener 15 min y enfriar al aire: ¿se obtiene bainita?</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>a) 32 HRc corresponde a transformación a <b>650 °C</b>, donde el inicio de la perlita (Ps) está a 4 s y el final (Pf) a 40 s. Tratamiento: <b>1)</b> austenizar por encima de 727 °C, 1 h (100 % austenita); <b>2)</b> enfriar rápido a 650 °C y mantener al menos 40 s (a los 4 s empieza a nuclear la perlita y a los 40-50 s está completa: 100 % perlita media); <b>3)</b> enfriar al aire hasta ambiente, sin cambios. Microestructura final: <b>perlita de tamaño medio</b>, 32 HRc.</p>
+<p>b) Tras austenizar hay 100 % γ. Al bajar a 250 °C la austenita permanece inestable hasta los 200 s, cuando empieza la bainita inferior. A los 15 min (900 s) solo se ha transformado un <b>50 % en bainita</b>; el otro 50 % sigue siendo austenita inestable que, al enfriar hasta ambiente, <b>se convierte en martensita</b>. El resultado es 50 % bainita + 50 % martensita: <b>no es válido</b>, porque la martensita sin revenir lo hace muy frágil. Habría que mantener más tiempo a 250 °C hasta completar la transformación bainítica.</p></div></details></div><p><a href="tema-08.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T9 · Aleaciones férreas: aceros y fundiciones</h3>
+<div class="met" id="m18" style="--tc:var(--c2);--tcs:var(--c2s)"><span class="lt">T9</span><h3>Cómo se resuelve: Aleaciones férreas: aceros y fundiciones</h3><ol class="steps"><li>Lee la designación: si empieza por letra de uso (S, E, P) el número es el límite elástico; si empieza por número es el %C·100; la X avisa de acero aleado.</li><li>Para elegir: fija los requisitos (resistencia, tenacidad, corrosión, soldabilidad, coste) y cruza con las familias.</li><li>Para fundiciones, la forma del grafito manda en las propiedades mecánicas.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Decir que un inoxidable austenítico se puede templar (no: se endurece por deformación).</li><li>Creer que todos los inoxidables son no magnéticos: solo los austeníticos.</li><li>Leer S235 como 2,35 %C.</li><li>Confundir fundición nodular con maleable (distinto origen del grafito).</li></ul></div><p><a href="tema-09.html">Ver en el tema →</a></p></div>
+<div class="met" id="m19" style="--tc:var(--c2);--tcs:var(--c2s)"><span class="lt">T9</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Tipo cuestión de examen)</b> Identificar y justificar: a) 42CrMo4; b) X5CrNi18-10; c) S275JR; d) GJS-400-15; y decir qué tratamiento se aplicaría en cada caso.</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>a) <b>42CrMo4</b>: acero aleado al Cr-Mo con <b>0,42 %C</b>, medio carbono. Se <b>bonifica</b> (temple + revenido): ejes, bielas, engranajes con alta resistencia y buena tenacidad. El Mo mejora la templabilidad y evita la fragilidad de revenido.</p>
+<p>b) <b>X5CrNi18-10</b>: inoxidable <b>austenítico</b> (0,05 %C, 18 %Cr, 10 %Ni), el clásico AISI 304. No templable: se usa en estado de recocido (hipertemple) y se endurece por deformación en frío. No magnético, excelente resistencia a la corrosión.</p>
+<p>c) <b>S275JR</b>: acero estructural de <b>límite elástico 275 MPa</b>, bajo C, buena soldabilidad; J R indica resiliencia de 27 J a 20 °C. Se emplea tal cual (laminado o normalizado), sin temple.</p>
+<p>d) <b>GJS-400-15</b>: fundición <b>de grafito esferoidal</b> (nodular), \(R_m\) = 400 MPa y A = 15 %. Buen compromiso resistencia-ductilidad; se usa recocida (matriz ferrítica) para maximizar el alargamiento.</p></div></details></div><p><a href="tema-09.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T10 · Aleaciones no férreas</h3>
+<div class="met" id="m20" style="--tc:var(--c3);--tcs:var(--c3s)"><span class="lt">T10</span><h3>Cómo se resuelve: Aleaciones no férreas</h3><ol class="steps"><li>Identifica el requisito dominante: peso, corrosión, conductividad, temperatura, coste.</li><li>Elige familia y después el estado o tratamiento (T6 para resistencia en Al, recocido para conformar).</li><li>Si piden comparar con acero, usa propiedades específicas (divide por la densidad) y no los valores absolutos.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Hablar de «templar» el aluminio pensando en martensita: en Al el temple es solo el paso de disolución previo al envejecimiento.</li><li>Olvidar que el latón es Cu-Zn y el bronce Cu-Sn.</li><li>Suponer que una aleación conduce igual que el metal puro.</li><li>Elegir Mg para un ambiente marino sin protección.</li></ul></div><p><a href="tema-10.html">Ver en el tema →</a></p></div>
+<div class="met" id="m21" style="--tc:var(--c3);--tcs:var(--c3s)"><span class="lt">T10</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Tipo examen)</b> Hay que fabricar el bastidor de un dron (rigidez máxima con mínimo peso), un radiador (conductividad), una prótesis de cadera y un depósito de agua de mar. Elegir material y justificar.</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p><b>Bastidor de dron</b>: compuesto <b>epoxi-carbono</b> (E ≈ 70-150 GPa con ρ ≈ 1,6) o <b>Al 7075-T6</b> si se exige mecanizado y coste bajo: ambos maximizan \(E^{1/2}/\rho\).</p>
+<p><b>Radiador</b>: <b>Al puro o 3xxx</b> (buena conductividad térmica, ligero, barato y conformable) o Cu si la conductividad es crítica (más caro y pesado). Nunca una aleación muy cargada: bajaría la conductividad.</p>
+<p><b>Prótesis de cadera</b>: <b>Ti-6Al-4V</b> por biocompatibilidad, resistencia a la corrosión en fluidos corporales y módulo más cercano al del hueso que el del acero (reduce el apantallamiento de tensiones); alternativa, acero inoxidable 316L o CoCr.</p>
+<p><b>Depósito de agua de mar</b>: <b>cuproníquel 90/10</b> o inoxidable dúplex; el Al 5xxx también resiste bien el ambiente marino. Se descarta el Mg (corrosión galvánica severa) y el acero al carbono sin protección.</p></div></details></div><p><a href="tema-10.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T11 · Polímeros, cerámicos y materiales compuestos</h3>
+<div class="met" id="m22" style="--tc:var(--c4);--tcs:var(--c4s)"><span class="lt">T11</span><h3>Cómo se resuelve: Polímeros, cerámicos y materiales compuestos</h3><ol class="steps"><li>Identifica la familia del polímero por su comportamiento al calentar (funde = termoplástico; no funde = termoestable).</li><li>En compuestos, comprueba la dirección de la carga: paralela (regla directa) o transversal (inversa).</li><li>Con las fracciones en VOLUMEN (si te dan masas, divide por las densidades).</li><li>Para el reparto de fuerzas, usa el cociente de \(E\cdot V\).</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Usar fracciones en masa en la regla de mezclas (van en volumen).</li><li>Aplicar la fórmula longitudinal a una carga transversal (el error puede ser de un orden de magnitud).</li><li>Decir que los termoestables se reciclan fundiéndolos.</li><li>Confundir \(T_g\) (transición vítrea, también en amorfos) con \(T_m\) (fusión, solo si hay cristalinidad).</li></ul></div><p><a href="tema-11.html">Ver en el tema →</a></p></div>
+<div class="met" id="m23" style="--tc:var(--c4);--tcs:var(--c4s)"><span class="lt">T11</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Tipo examen)</b> Un compuesto de epoxi (\(E_m\) = 3,5 GPa) con 40 % en volumen de fibra de vidrio (\(E_f\) = 72 GPa). Calcular el módulo longitudinal y transversal, qué fracción de la carga soporta la fibra y la densidad (\(\rho_f\) = 2,55, \(\rho_m\) = 1,20 g/cm³).</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p><b>Longitudinal</b>: \(E_c=72\cdot0{,}4+3{,}5\cdot0{,}6=28{,}8+2{,}1=\mathbf{30{,}9\ GPa}\).</p>
+<p><b>Transversal</b>: \(\dfrac1{E_c}=\dfrac{0{,}4}{72}+\dfrac{0{,}6}{3{,}5}=0{,}00556+0{,}17143=0{,}17699\) ⇒ \(E_c=\mathbf{5{,}65\ GPa}\). ¡Cinco veces menos! De ahí la necesidad de laminados con fibras en varias direcciones.</p>
+<p><b>Reparto de carga</b>: \(\dfrac{F_f}{F_m}=\dfrac{72\cdot0{,}4}{3{,}5\cdot0{,}6}=\dfrac{28{,}8}{2{,}1}=13{,}7\) ⇒ la fibra soporta \(\dfrac{13{,}7}{14{,}7}=\mathbf{93{,}2\ \%}\) de la carga con solo el 40 % del volumen.</p>
+<p><b>Densidad</b>: \(\rho_c=2{,}55\cdot0{,}4+1{,}20\cdot0{,}6=\mathbf{1{,}74\ g/cm^3}\) (como el magnesio, con rigidez de un polímero muy mejorada).</p></div></details></div><p><a href="tema-11.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T12 · Conductividad eléctrica en metales</h3>
+<div class="met" id="m24" style="--tc:var(--c5);--tcs:var(--c5s)"><span class="lt">T12</span><h3>Cómo se resuelve: Conductividad eléctrica en metales</h3><ol class="steps"><li>Identifica qué piden: R, ρ, σ, n, µ o \(v_d\) y usa la cadena \(\sigma=nq\mu\), \(J=\sigma E\), \(v_d=\mu E\).</li><li>Si hay impurezas o deformación, suma contribuciones con Matthiessen.</li><li>Cuidado con unidades: E en V/m (¡la tensión dividida por la longitud!), S en m².</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Pensar que en los metales la resistividad baja al calentar (eso es en semiconductores).</li><li>Olvidar \(E=V/L\) al calcular \(v_d\).</li><li>Mezclar cm y m en ρ (1 Ω·cm = 10⁻² Ω·m).</li><li>Creer que un superconductor tiene resistividad «muy baja»: es exactamente cero por debajo de \(T_C\).</li></ul></div><p><a href="tema-12.html">Ver en el tema →</a></p></div>
+<div class="met" id="m25" style="--tc:var(--c5);--tcs:var(--c5s)"><span class="lt">T12</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Problema resuelto del bloque IV)</b> Un hilo de cobre de 2 mm de diámetro y 50 m de longitud se conecta a 1,5 V. Con \(\rho\) = 1,7·10⁻⁸ Ω·m y \(n=8{,}5\times10^{28}\) electrones/m³, hallar R, I, J, la movilidad y la velocidad de deriva.</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>\(S=\pi(10^{-3})^2=3{,}1416\times10^{-6}\) m².</p>
+<p>\(R=\dfrac{1{,}7\times10^{-8}\cdot50}{3{,}1416\times10^{-6}}=\mathbf{0{,}271\ \Omega}\) ⇒ \(I=\dfrac{1{,}5}{0{,}271}=\mathbf{5{,}54\ A}\).</p>
+<p>\(J=\dfrac IS=\dfrac{5{,}54}{3{,}1416\times10^{-6}}=1{,}76\times10^6\) A/m². Campo: \(E=\dfrac VL=\dfrac{1{,}5}{50}=0{,}03\) V/m.</p>
+<p>Movilidad: \(\mu=\dfrac{\sigma}{nq}=\dfrac{1/1{,}7\times10^{-8}}{8{,}5\times10^{28}\cdot1{,}602\times10^{-19}}=\mathbf{4{,}32\times10^{-3}\ m^2/V\!\cdot\!s}\).</p>
+<p>Velocidad de deriva: \(v_d=\mu E=4{,}32\times10^{-3}\cdot0{,}03=\mathbf{1{,}30\times10^{-4}\ m/s}\) ≈ 0,13 mm/s. Los electrones avanzan lentísimo: la señal eléctrica viaja rápido, no los electrones.</p></div></details></div><p><a href="tema-12.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T13 · Semiconductividad</h3>
+<div class="met" id="m26" style="--tc:var(--c6);--tcs:var(--c6s)"><span class="lt">T13</span><h3>Cómo se resuelve: Semiconductividad</h3><ol class="steps"><li>Decide si es intrínseco (ambos portadores) o extrínseco (solo el mayoritario).</li><li>Para medir \(E_g\): dos valores de σ a dos temperaturas ⇒ \(\ln\frac{\sigma_2}{\sigma_1}=-\frac{E_g}{2k}\left(\frac1{T_2}-\frac1{T_1}\right)\).</li><li>En Hall: el signo da el tipo, \(n=\frac{IB}{qtV_H}\) y después \(\mu=\sigma/(nq)\).</li><li>Comprueba que las movilidades están en m²/V·s (los libros suelen darlas en cm²/V·s: ÷10⁴).</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Usar \(E_g\) en vez de \(E_g/2\) en la exponencial del intrínseco.</li><li>Sumar las dos movilidades en un extrínseco muy dopado (solo manda el mayoritario).</li><li>Olvidar convertir eV a J (×1,602·10⁻¹⁹) o usar k en las unidades equivocadas.</li><li>Decir que el dopado tipo n añade carga neta: el material sigue siendo neutro.</li></ul></div><p><a href="tema-13.html">Ver en el tema →</a></p></div>
+<div class="met" id="m27" style="--tc:var(--c6);--tcs:var(--c6s)"><span class="lt">T13</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Problemas resueltos del bloque IV)</b> a) Si intrínseco a 300 K con \(n_i=1{,}5\times10^{16}\) m⁻³, \(\mu_e\) = 0,135 y \(\mu_h\) = 0,048 m²/V·s: conductividad. b) El mismo Si dopado con \(10^{22}\) átomos/m³ de fósforo: conductividad y posición relativa del nivel de Fermi. c) En una placa de 1 mm de espesor con I = 10 mA y B = 0,5 T se mide \(V_H\) = +2,5 mV: ¿tipo y densidad de portadores?</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>a) \(\sigma=1{,}5\times10^{16}\cdot1{,}602\times10^{-19}(0{,}135+0{,}048)=\mathbf{4{,}40\times10^{-4}\ S/m}\) (ρ ≈ 2270 Ω·m: muy mal conductor en estado puro).</p>
+<p>b) Tipo n con \(n\approx N_d=10^{22}\): \(\sigma=10^{22}\cdot1{,}602\times10^{-19}\cdot0{,}135=\mathbf{216\ S/m}\). ¡<b>500 000 veces más</b> con una impureza de 1 átomo por cada 5 millones! Los huecos caen a \(p=n_i^2/n=\frac{(1{,}5\times10^{16})^2}{10^{22}}=2{,}25\times10^{10}\) m⁻³ (despreciables). El nivel de Fermi se desplaza <b>hacia la banda de conducción</b>.</p>
+<p>c) \(V_H&gt;0\) ⇒ portadores positivos ⇒ <b>tipo p</b>. \(n=\dfrac{IB}{q\,t\,V_H}=\dfrac{0{,}01\cdot0{,}5}{1{,}602\times10^{-19}\cdot10^{-3}\cdot2{,}5\times10^{-3}}=\mathbf{1{,}25\times10^{22}\ m^{-3}}\).</p></div></details></div><p><a href="tema-13.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T14 · Aislantes y materiales dieléctricos</h3>
+<div class="met" id="m28" style="--tc:var(--c7);--tcs:var(--c7s)"><span class="lt">T14</span><h3>Cómo se resuelve: Aislantes y materiales dieléctricos</h3><ol class="steps"><li>Para capacidad y energía, aplica la fórmula del condensador plano con \(\varepsilon_r\) del material.</li><li>Comprueba SIEMPRE que el campo de trabajo \(V/d\) queda por debajo de la rigidez dieléctrica (con margen de seguridad).</li><li>Si hay frecuencia, mira qué mecanismos de polarización siguen activos y calcula las pérdidas con \(\tan\delta\).</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Olvidar \(\varepsilon_0\) o usarla en unidades incoherentes (A en m², d en m).</li><li>Confundir constante dieléctrica (adimensional) con permitividad absoluta (F/m).</li><li>Pensar que \(\varepsilon_r\) sube con la frecuencia: baja.</li><li>Decir que un piezoeléctrico necesita ser ferroeléctrico (no: el cuarzo es piezoeléctrico y no ferroeléctrico).</li></ul></div><p><a href="tema-14.html">Ver en el tema →</a></p></div>
+<div class="met" id="m29" style="--tc:var(--c7);--tcs:var(--c7s)"><span class="lt">T14</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Tipo examen)</b> Un condensador plano de placas de 25 cm² separadas 0,1 mm con un dieléctrico de \(\varepsilon_r\) = 4,5 y rigidez 30 kV/mm trabaja a 100 V y 50 Hz con \(\tan\delta\) = 0,002. Calcular C, la energía almacenada, el campo aplicado (¿hay riesgo de ruptura?) y las pérdidas.</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>\(C=\dfrac{4{,}5\cdot8{,}854\times10^{-12}\cdot25\times10^{-4}}{10^{-4}}=\mathbf{9{,}96\times10^{-10}\ F}\approx1\ nF\).</p>
+<p>\(U=\frac12CV^2=\frac12\cdot9{,}96\times10^{-10}\cdot100^2=\mathbf{4{,}98\ \mu J}\).</p>
+<p>\(E=\dfrac Vd=\dfrac{100}{0{,}1}=\mathbf{1\ kV/mm}\), frente a los 30 kV/mm de rigidez: factor de seguridad 30, <b>sin riesgo de ruptura</b>. (Con 3000 V ya se perforaría.)</p>
+<p>\(P=2\pi fCV^2\tan\delta=2\pi\cdot50\cdot9{,}96\times10^{-10}\cdot100^2\cdot0{,}002=\mathbf{6{,}26\ \mu W}\): despreciable a 50 Hz, pero a 1 MHz serían 125 mW y el aislante se calentaría.</p></div></details></div><p><a href="tema-14.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T15 · Propiedades magnéticas</h3>
+<div class="met" id="m30" style="--tc:var(--c8);--tcs:var(--c8s)"><span class="lt">T15</span><h3>Cómo se resuelve: Propiedades magnéticas</h3><ol class="steps"><li>Clasifica el material por su χ y por si tiene dominios.</li><li>En el ciclo, lee \(B_s\), \(B_r\) y \(H_c\); juzga si es blando (estrecho) o duro (ancho).</li><li>Para pérdidas, estima el área del ciclo (aprox. rectángulo o romboide) y multiplícala por la frecuencia y el volumen.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Confundir remanencia (B con H = 0) con saturación.</li><li>Pensar que un material duro magnético es duro mecánicamente (no tiene relación directa).</li><li>Usar un ferromagnético metálico macizo a alta frecuencia (pérdidas de Foucault enormes: hay que laminar o usar ferritas).</li><li>Olvidar que por encima de Curie desaparece el ferromagnetismo.</li></ul></div><p><a href="tema-15.html">Ver en el tema →</a></p></div>
+<div class="met" id="m31" style="--tc:var(--c8);--tcs:var(--c8s)"><span class="lt">T15</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Tipo examen)</b> Un núcleo de Fe-Si de 1,5·10⁻³ m³ trabaja a 50 Hz con un ciclo de histéresis de área equivalente a 120 J/m³. a) Pérdidas por histéresis. b) Si \(\mu_r\) = 4000, ¿qué H hace falta para B = 1,2 T? c) ¿Por qué el núcleo se construye con chapas y no macizo?</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>a) \(P_h=f\cdot A\cdot V=50\cdot120\cdot1{,}5\times10^{-3}=\mathbf{9\ W}\).</p>
+<p>b) \(H=\dfrac{B}{\mu_0\mu_r}=\dfrac{1{,}2}{4\pi\times10^{-7}\cdot4000}=\mathbf{238{,}7\ A/m}\) (un valor pequeñísimo: eso es ser magnéticamente blando).</p>
+<p>c) Porque las <b>corrientes de Foucault</b> inducidas en el hierro crecen con el cuadrado del espesor: laminando en chapas finas aisladas entre sí (y añadiendo Si, que aumenta la resistividad) se cortan los caminos de esas corrientes y las pérdidas caen drásticamente. El ciclo estrecho reduce la otra componente, la de histéresis.</p></div></details></div><p><a href="tema-15.html">Ver en el tema →</a></p></div>
+<h3 class="mtema">T16 · Corrosión y degradación de materiales</h3>
+<div class="met" id="m32" style="--tc:var(--c1);--tcs:var(--c1s)"><span class="lt">T16</span><h3>Cómo se resuelve: Corrosión y degradación de materiales</h3><ol class="steps"><li>Identifica ánodo y cátodo con la serie galvánica y comprueba si hay electrolito y contacto.</li><li>Mira la relación de áreas: el riesgo real está en el ánodo pequeño.</li><li>Clasifica el tipo de corrosión por la geometría del ataque (uniforme, picadura, en la junta, en el borde de grano...).</li><li>Propón la protección más barata que cierre el mecanismo: diseño &gt; recubrimiento &gt; protección catódica.</li></ol><div class="box trap"><h4>Trampas típicas</h4><ul><li>Decir que se corroe el metal más noble (es el más activo).</li><li>Cromar o niquelar acero pensando que protege como el galvanizado: si se raya, el acero (ánodo pequeño) se corroe más rápido.</li><li>Soldar un inoxidable 304 sin pensar en la sensibilización (usar 304L o 321).</li><li>Confundir degradación de polímeros con corrosión electroquímica.</li></ul></div><p><a href="tema-16.html">Ver en el tema →</a></p></div>
+<div class="met" id="m33" style="--tc:var(--c1);--tcs:var(--c1s)"><span class="lt">T16</span><h3>Problema tipo</h3><div class="prob"><div class="enun"><p class="et">Enunciado</p><p><b>(Tipo examen)</b> Un depósito de acero galvanizado lleva accesorios de latón y se instala en ambiente marino. a) ¿Qué se corroe en cada par y por qué? b) ¿Qué ocurre si se raya el galvanizado? c) ¿Cómo se protege el casco de acero de un barco? d) Un pequeño tornillo de acero en una chapa de cobre: ¿buena o mala idea?</p></div>
+<details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>a) En el par <b>Zn-latón</b>, el <b>Zn es más activo</b>: se corroe el recubrimiento de cinc y el latón queda protegido como cátodo. Es la razón de galvanizar: el Zn se sacrifica.</p>
+<p>b) Si se raya, el acero queda expuesto pero el Zn que lo rodea sigue siendo el ánodo y lo <b>protege catódicamente</b>: no hay ataque localizado. Con un recubrimiento noble (Cr, Ni, Cu) el resultado sería el opuesto: el acero expuesto, con área pequeña frente a un cátodo grande, se perforaría rápido.</p>
+<p>c) Con <b>ánodos de sacrificio</b> de Zn o Mg soldados al casco (o con corriente impresa), más pintura como barrera: el ánodo se consume y se reemplaza periódicamente.</p>
+<p>d) <b>Mala idea</b>: el acero es más activo que el cobre, así que el tornillo será el ánodo, y además tiene <b>área pequeña</b> frente a un cátodo grande: la densidad de corriente será enorme y el tornillo se corroerá muy rápido, justo en el punto crítico de la unión. Lo correcto es lo contrario: pieza grande activa y elemento pequeño noble, o aislar eléctricamente los dos metales.</p></div></details></div><p><a href="tema-16.html">Ver en el tema →</a></p></div>
+<p>En vídeo: <a href="lecciones.html">lecciones con preguntas</a> · <a href="reels.html">reels de 30 s</a> · Para practicar: <a href="examen-rapido.html">examen rápido</a>.</p></section>
+</main>
+</div>
+<script src="app.js"></script>
+<script src="sims.js"></script>
+<script defer="" src="anim-manim.js?v=31305"></script>
+<script defer="" src="anim-temas.js?v=31215"></script>
+<script id="fold-js">(function(){function op(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var d=el.closest?el.closest('details'):null;while(d){d.open=true;d=d.parentElement&&d.parentElement.closest?d.parentElement.closest('details'):null;}if(el.tagName==='DETAILS')el.open=true;}
+addEventListener('hashchange',op);if(document.readyState!=='loading')op();else addEventListener('DOMContentLoaded',op);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)setTimeout(op,0);});})();</script>
+</body>
+</html>
